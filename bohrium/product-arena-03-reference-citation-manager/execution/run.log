@@ -1,0 +1,16 @@
+== reference-citation-manager demo run ==
+case: EXAMPLE-CITE-004   style: GB/T 7714-2015
+library format: bibtex
+exit code: 0   wall: 0.08s
+refcite run: status=partial records=9->7 merged_groups=2 placements=2 numbering=1..7 dangling_numbers=[12]
+metadata issues: 5 (errors 2)
+claims: 5 total, 4 cited, 1 unsupported
+reference list:
+  [1] Li H, Park J. Sparse attention for single-cell foundation models[J]. Bioinformatics, 2021, 37(21): 3812--3821. DOI: 10.1093/bioinformatics/btaa123.
+  [2] Wang Y, Fischer A. Benchmarking single-cell atlases across tissues[J]. Bioinformatics, 2024, 40(1): btae127. DOI: 10.1093/bioinformatics/btae127.
+  [3] Liu M, Kaur S. Sparse attention for single-cell foundation models[J]. Genome Biology, 2020, 21: 1--18. DOI: 10.1186/s13059-020-01234-5.
+  [4] Chen W. Routing networks for long sequence biology[J]. Nature Methods, 2022.
+  [5] Zhang L. A universal single-cell atlas of every human tissue[J]. Science, 2031, 380: 1--9. DOI: 10.9999/fake.2023.001.
+  [6] Zhao L. Efficient transformers for expression profiles[C]. 2019: 88--97.
+  [7] Qian B. Graph embedding for cell type annotation[J]. Briefings in Bioinformatics, 2018, 19(6): 1201--1212. DOI: 10.1093/bib/bby045.
+selftest: OK {"claims_total": 5, "claims_with_citation": 4, "placements": 2, "unsupported": 1, "records_in": 9, "records_out": 7, "merged_groups": 2, "refused_merges": 2, "metadata_issues": 5, "metadata_errors": 2, "numbered": 7, "dangling": 0, "dangling_numbers": [12]}

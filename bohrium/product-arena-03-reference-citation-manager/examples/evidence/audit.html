@@ -1,0 +1,31 @@
+<!doctype html><meta charset="utf-8"><title>citation audit</title>
+<style>body{font:14px/1.6 system-ui,'Segoe UI',sans-serif;margin:2rem;color:#1a1a1a}
+table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid #ddd;padding:6px;vertical-align:top}
+.strong{color:#177245;font-weight:600}.weak{color:#8a6d00}.mismatch{color:#b00020;font-weight:600}
+.dangling{color:#b00020}.unsupported{color:#555}</style>
+<h1>Claim → reference audit</h1><p>15 rows, 2 merged group(s), 5 metadata issue(s).</p>
+<table><tr><th>#</th><th>Claim</th><th>Ref</th><th>Match</th><th>Score</th><th>Evidence</th></tr><tr><td>1</td><td># 稀疏路由注意力用于长序列单细胞建模
+
+## 摘要
+
+单细胞转录组图谱已成为研究组织异质性的基础资源。</td><td></td><td class='unsupported'>unsupported</td><td>0.0</td><td>no citation marker on this sentence</td></tr>
+<tr><td>2</td><td>然而，长序列建模中的注意力开销随细胞数呈二次增长，限制了图谱规模的进一步扩大。</td><td></td><td class='unsupported'>unsupported</td><td>0.0</td><td>no citation marker on this sentence</td></tr>
+<tr><td>3</td><td>本文提出稀疏路由注意力，在三个公开图谱上验证其效率与精度。</td><td></td><td class='unsupported'>unsupported</td><td>0.0</td><td>no citation marker on this sentence</td></tr>
+<tr><td>4</td><td>## 1 引言
+
+单细胞转录组图谱已成为研究组织异质性的基础资源，并支撑了大规模细胞类型注释工作[1]。</td><td>li2021</td><td class='undetermined'>undetermined</td><td>0.1066</td><td>token overlap 0.11 with title 'Sparse attention for single-cell foundation models' + DOI 10.1093/bioinformatics/btaa123</td></tr>
+<tr><td>5</td><td>然而，长序列建模中的注意力开销随细胞数呈二次增长，限制了图谱规模的进一步扩大。</td><td></td><td class='unsupported'>unsupported</td><td>0.0</td><td>no citation marker on this sentence</td></tr>
+<tr><td>6</td><td>已有研究表明[1]，稀疏注意力可将计算成本降低 41%。</td><td>li2021</td><td class='weak'>weak</td><td>0.3244</td><td>token overlap 0.32 with title 'Sparse attention for single-cell foundation models' + DOI 10.1093/bioinformatics/btaa123</td></tr>
+<tr><td>7</td><td>我们进一步在长序列设置下复现了该结论，并扩展到了十个图谱的联合训练。</td><td></td><td class='unsupported'>unsupported</td><td>0.0</td><td>no citation marker on this sentence</td></tr>
+<tr><td>8</td><td>## 2 结果
+
+我们在三个公开图谱上进行了评测，宏 F1 达到 0.</td><td></td><td class='unsupported'>unsupported</td><td>0.0</td><td>no citation marker on this sentence</td></tr>
+<tr><td>9</td><td>该结果优于此前报道的基线。</td><td></td><td class='unsupported'>unsupported</td><td>0.0</td><td>no citation marker on this sentence</td></tr>
+<tr><td>10</td><td>文献[12]报告了与本工作相反的结论，这一点仍待澄清。</td><td>[12]</td><td class='dangling'>dangling</td><td>0.0</td><td>numeric marker 12 is outside the reference list (1..7)</td></tr>
+<tr><td>11</td><td>文献[12]报告了与本工作相反的结论，这一点仍待澄清。</td><td></td><td class='unsupported'>unsupported</td><td>0.0</td><td>no citation marker on this sentence</td></tr>
+<tr><td>12</td><td>与已有工作相比，路由策略在小样本图谱上的提升更明显[2]。</td><td>wang2024</td><td class='mismatch'>mismatch</td><td>0.0</td><td>token overlap 0.00 with title 'Benchmarking single-cell atlases across tissues' + DOI 10.1093/bioinformatics/btae127; sentence and record share no content term - check the pairing</td></tr>
+<tr><td>13</td><td>综上，稀疏路由是长序列单细胞建模的可行方向。</td><td></td><td class='unsupported'>unsupported</td><td>0.0</td><td>no citation marker on this sentence</td></tr>
+<tr><td>14</td><td>## 3 讨论
+
+路由掩码的可解释性尚未得到系统评估，这限制了该方法在临床场景中的直接使用。</td><td></td><td class='unsupported'>unsupported</td><td>0.0</td><td>no citation marker on this sentence</td></tr>
+<tr><td>15</td><td>未来工作需要引入外部验证集，并对跨物种迁移进行更严格的检验。</td><td></td><td class='unsupported'>unsupported</td><td>0.0</td><td>no citation marker on this sentence</td></tr></table>

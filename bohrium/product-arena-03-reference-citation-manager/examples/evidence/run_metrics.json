@@ -1,0 +1,22 @@
+{
+  "case_id": "EXAMPLE-CITE-004",
+  "status_code": 0.5,
+  "records_in": 9,
+  "records_out": 7,
+  "merged_groups": 2,
+  "refused_merges": 2,
+  "claims_total": 5,
+  "claims_with_citation": 4,
+  "placements": 2,
+  "unsupported": 1,
+  "metadata_issues": 5,
+  "metadata_errors": 2,
+  "numbered": 7,
+  "numbering_continuous": 1,
+  "dangling_keys": 0,
+  "dangling_numbers": 1,
+  "brace_leaks_in_reference_list": 0,
+  "selftest_checks": 21,
+  "selftest_passed": 21,
+  "wall_time_s": 0.08
+}

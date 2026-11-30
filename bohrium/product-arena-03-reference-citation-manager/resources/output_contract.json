@@ -1,0 +1,38 @@
+{
+  "schema": "reference-citation-manager/result-1.0",
+  "top_level": {
+    "case_id": "string — copied from the case file",
+    "task_id": "string — challenge id",
+    "status": "success | partial | failed",
+    "results": "object — see results",
+    "sources": "array — evidence rows: {source_id, locator, locator_type, quote, note}",
+    "uncertainty": "array — {claim, reason, action_required}",
+    "changes": "array — {kind, target, detail}",
+    "artifacts": "array — {name, path, kind}",
+    "metadata": "object — {skill_name, skill_version, generated_at, manuscript_format, counts}"
+  },
+  "results": {
+    "citations": "array — {claim_span, ref_keys[], placement, numbers[], style}",
+    "reference_list": "array — {key, number, metadata, doi, type, source, status}",
+    "dedup": "array — {kept_key, merged_keys[], basis[], records[], field_provenance{}}",
+    "refused_merges": "array — {a, b, basis, reason}",
+    "consistency_checks": "array — {claim, ref_key, match, score, evidence}",
+    "metadata_issues": "array — {key, code, severity, detail?, fix}",
+    "renumbering": "object — {numbered[], dangling[], uncited[], continuous, dangling_numbers[]}",
+    "format_notes": "object — {target_style, converted_from, kept_fields[]}"
+  },
+  "placement_values": ["after-cue-clause", "moved-from-paragraph-end"],
+  "match_values": ["strong", "weak", "mismatch", "undetermined", "dangling", "unsupported"],
+  "status_values": ["success", "partial", "failed"],
+  "counts": [
+    "claims_total", "claims_with_citation", "placements", "unsupported",
+    "records_in", "records_out", "merged_groups", "refused_merges",
+    "metadata_issues", "metadata_errors", "numbered", "dangling", "dangling_numbers"
+  ],
+  "invariants": [
+    "every number in reference_list is unique and starts at 1 with no gap",
+    "every ref_key in citations resolves to a reference_list entry",
+    "dangling keys and out-of-range numbers appear in uncertainty, never silently dropped",
+    "status is partial whenever metadata_errors > 0 or dangling/dangling_numbers is non-empty"
+  ]
+}

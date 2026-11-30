@@ -1,0 +1,9 @@
+{
+  "_note": "示例案例（EXAMPLE ONLY）。演示输入形状；正式案例由平台提供。",
+  "case_id": "EXAMPLE-CITE-004",
+  "task_id": "product-arena-03-429cc14d",
+  "manuscript": "manuscript.md",
+  "library": "library.bib",
+  "target_style": "GB/T 7714-2015",
+  "library_format": "bibtex"
+}

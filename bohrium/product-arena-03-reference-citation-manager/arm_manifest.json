@@ -1,0 +1,165 @@
+{
+  "arm_version": "1.1",
+  "paper": {
+    "title": "Reference and citation management skill (Bohrium product-arena-03-429cc14d)",
+    "authors": "single agent + skill",
+    "challenge_id": "product-arena-03-429cc14d",
+    "year": 2026,
+    "target_claims": [
+      "a citation lands on the sentence that carries the claim, at its clause end, never mid-word and never blindly at paragraph end",
+      "after insert/delete/merge the body numbers and the reference list agree and run 1..N with no gap",
+      "duplicate records are merged with a stated basis (DOI / preprint / bilingual) and same-title different-first-author pairs are refused",
+      "each citation is scored against its claim with an evidence string, and records are flagged for suspect DOI prefix, impossible year and missing fields",
+      "deliverables are editable manuscript + numbered list + merged library + a contract-compliant result.json, reproducible by one command"
+    ]
+  },
+  "entrypoint": "scripts/refcite.py",
+  "environment": {
+    "python_version": "3.11+",
+    "dependencies": "python standard library only; no network access required",
+    "estimated_runtime_minutes": 0.02,
+    "gpu_required": false,
+    "docker_image": "python:3.11-slim",
+    "extra_packages": []
+  },
+  "execution": {
+    "ran_at": "2026-11-30T23:52:08+08:00",
+    "ran_by": "agent:doubao-work",
+    "wall_time_s": 0.08,
+    "exit_code": 0,
+    "log_path": "execution/run.log",
+    "case_id": "EXAMPLE-CITE-004",
+    "artifacts": [
+      {
+        "id": "result-json",
+        "path": "examples/example_result.json",
+        "type": "data",
+        "format": "json",
+        "checksum_sha256": "7e64d7a03193d60e5600d618b5903e8868768e77017bca00435a87621cb901a8",
+        "bytes": 14835,
+        "note": "EXAMPLE-ONLY contract result of the bundled demo run"
+      },
+      {
+        "id": "run-log",
+        "path": "examples/evidence/run.log",
+        "type": "log",
+        "format": "txt",
+        "checksum_sha256": "f66edd9edbf78840d7d088d02c66eb11a06abb768cb3d2383c5c8d81fca04274",
+        "bytes": 1492,
+        "note": "stdout of the demo run plus the rendered reference list"
+      },
+      {
+        "id": "selftest-log",
+        "path": "examples/evidence/selftest.log",
+        "type": "log",
+        "format": "txt",
+        "checksum_sha256": "ecd34a00a095707ef952403c3c455e435645b78b6e59d00f1c2d36aaaea167cf",
+        "bytes": 665,
+        "note": "assertions of tests/selftest.py on that run"
+      },
+      {
+        "id": "manuscript-revised",
+        "path": "examples/evidence/manuscript_revised.md",
+        "type": "data",
+        "format": "txt",
+        "checksum_sha256": "a15c40530332a851d3972d9965b3510050afedc6498adf3917f15b1a34e453e5",
+        "bytes": 1356,
+        "note": "deliverable manuscript with placements applied and markers renumbered"
+      },
+      {
+        "id": "reference-list",
+        "path": "examples/evidence/references.md",
+        "type": "data",
+        "format": "txt",
+        "checksum_sha256": "cad1fa608a363c608fc7694a18bc78eb8d82170a1ad99091edebb458899e6687",
+        "bytes": 859,
+        "note": "GB/T 7714-2015 reference list, numbers consistent with the body"
+      },
+      {
+        "id": "audit-html",
+        "path": "examples/evidence/audit.html",
+        "type": "data",
+        "format": "other",
+        "checksum_sha256": "74d13dd4ca8f1c81b6ebc990188d93d201bae47a91e815025b08a23bcab2288c",
+        "bytes": 4384,
+        "note": "claim x reference evidence table for human review"
+      },
+      {
+        "id": "run-metrics",
+        "path": "examples/evidence/run_metrics.json",
+        "type": "metric",
+        "format": "json",
+        "checksum_sha256": "2808388c074b37c5ab6cbc943bd977549dd0b8562120828bbe4e18623cac8c5a",
+        "bytes": 503,
+        "note": "flat numbers of the demo run, computed from result.json and the logs"
+      },
+      {
+        "id": "demo-result",
+        "path": "execution/results/demo/result.json",
+        "type": "data",
+        "format": "json",
+        "checksum_sha256": "7e64d7a03193d60e5600d618b5903e8868768e77017bca00435a87621cb901a8",
+        "bytes": 14835,
+        "note": "same contract result, kept under execution/results for the bundle"
+      }
+    ]
+  },
+  "expected_outputs": [
+    {
+      "name": "citation management metrics",
+      "type": "metric",
+      "produced_by": [
+        "run-metrics"
+      ],
+      "comparison_method": "numeric_tolerance",
+      "expected_value": {
+        "records_in": 9,
+        "records_out": 7,
+        "merged_groups": 2,
+        "refused_merges": 2,
+        "placements": 2,
+        "unsupported": 1,
+        "numbered": 7,
+        "numbering_continuous": 1,
+        "brace_leaks_in_reference_list": 0
+      },
+      "tolerance": 0
+    }
+  ],
+  "characterization": {
+    "path": "characterization.json"
+  },
+  "trace": {
+    "files": [
+      "trace/trace.jsonl"
+    ],
+    "step_count": 24
+  },
+  "skills_used": [
+    {
+      "skill_id": "reference-citation-manager",
+      "version": "1.0.0",
+      "parameters": {
+        "target_style": "GB/T 7714-2015",
+        "library_format": "bibtex",
+        "min_score": 0.16
+      }
+    }
+  ],
+  "provenance": {
+    "created_by": "agent",
+    "platform": "bohrium-playground"
+  },
+  "data_sources": [
+    {
+      "name": "bundled demo manuscript and library (synthetic, written for this skill)",
+      "source_id": "demo-case",
+      "license": "CC BY 4.0"
+    },
+    {
+      "name": "Bohrium Playground challenge statement product-arena-03-429cc14d",
+      "source_id": "challenge",
+      "url": "https://play.bohrium.com/challenge/product-arena-03-429cc14d"
+    }
+  ]
+}

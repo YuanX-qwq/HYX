@@ -1,0 +1,480 @@
+{
+  "case_id": "EXAMPLE-CITE-004",
+  "task_id": "product-arena-03-429cc14d",
+  "status": "partial",
+  "results": {
+    "citations": [
+      {
+        "claim_span": "已有研究表明，稀疏注意力可将计算成本降低 41%。",
+        "ref_keys": [
+          "li2021"
+        ],
+        "placement": "after-cue-clause",
+        "numbers": [
+          1
+        ],
+        "style": "GB/T 7714-2015"
+      },
+      {
+        "claim_span": "与已有工作相比，路由策略在小样本图谱上的提升更明显。",
+        "ref_keys": [
+          "wang2024"
+        ],
+        "placement": "moved-from-paragraph-end",
+        "numbers": [
+          2
+        ],
+        "style": "GB/T 7714-2015"
+      }
+    ],
+    "reference_list": [
+      {
+        "key": "li2021",
+        "number": 1,
+        "metadata": "Li H, Park J. Sparse attention for single-cell foundation models[J]. Bioinformatics, 2021, 37(21): 3812--3821. DOI: 10.1093/bioinformatics/btaa123.",
+        "doi": "10.1093/bioinformatics/btaa123",
+        "type": "J",
+        "source": "li2021",
+        "status": "verified_shape"
+      },
+      {
+        "key": "wang2024",
+        "number": 2,
+        "metadata": "Wang Y, Fischer A. Benchmarking single-cell atlases across tissues[J]. Bioinformatics, 2024, 40(1): btae127. DOI: 10.1093/bioinformatics/btae127.",
+        "doi": "10.1093/bioinformatics/btae127",
+        "type": "J",
+        "source": "wang2024",
+        "status": "verified_shape"
+      },
+      {
+        "key": "liu2020",
+        "number": 3,
+        "metadata": "Liu M, Kaur S. Sparse attention for single-cell foundation models[J]. Genome Biology, 2020, 21: 1--18. DOI: 10.1186/s13059-020-01234-5.",
+        "doi": "10.1186/s13059-020-01234-5",
+        "type": "J",
+        "source": "liu2020",
+        "status": "verified_shape"
+      },
+      {
+        "key": "chen2022",
+        "number": 4,
+        "metadata": "Chen W. Routing networks for long sequence biology[J]. Nature Methods, 2022.",
+        "doi": "",
+        "type": "J",
+        "source": "chen2022",
+        "status": "verified_shape"
+      },
+      {
+        "key": "zhang2023",
+        "number": 5,
+        "metadata": "Zhang L. A universal single-cell atlas of every human tissue[J]. Science, 2031, 380: 1--9. DOI: 10.9999/fake.2023.001.",
+        "doi": "10.9999/fake.2023.001",
+        "type": "J",
+        "source": "zhang2023",
+        "status": "needs_check"
+      },
+      {
+        "key": "zhao2019",
+        "number": 6,
+        "metadata": "Zhao L. Efficient transformers for expression profiles[C]. 2019: 88--97.",
+        "doi": "",
+        "type": "C",
+        "source": "zhao2019",
+        "status": "verified_shape"
+      },
+      {
+        "key": "qian2018",
+        "number": 7,
+        "metadata": "Qian B. Graph embedding for cell type annotation[J]. Briefings in Bioinformatics, 2018, 19(6): 1201--1212. DOI: 10.1093/bib/bby045.",
+        "doi": "10.1093/bib/bby045",
+        "type": "J",
+        "source": "qian2018",
+        "status": "verified_shape"
+      }
+    ],
+    "dedup": [
+      {
+        "kept_key": "li2021",
+        "merged_keys": [
+          "li2021_preprint"
+        ],
+        "basis": [
+          "R-PREPRINT"
+        ],
+        "records": [
+          {
+            "key": "li2021",
+            "title": "Sparse attention for single-cell foundation models",
+            "doi": "10.1093/bioinformatics/btaa123",
+            "source": "library.bib"
+          },
+          {
+            "key": "li2021_preprint",
+            "title": "Sparse attention for single-cell foundation models",
+            "doi": "",
+            "source": "library.bib"
+          }
+        ],
+        "field_provenance": {
+          "eprint": "li2021_preprint",
+          "howpublished": "li2021_preprint"
+        }
+      },
+      {
+        "kept_key": "wang2024",
+        "merged_keys": [
+          "wang2024_zh"
+        ],
+        "basis": [
+          "R-DOI"
+        ],
+        "records": [
+          {
+            "key": "wang2024",
+            "title": "Benchmarking single-cell atlases across tissues",
+            "doi": "10.1093/bioinformatics/btae127",
+            "source": "library.bib"
+          },
+          {
+            "key": "wang2024_zh",
+            "title": "跨组织的单细胞图谱基准评测",
+            "doi": "10.1093/bioinformatics/btae127",
+            "source": "library.bib"
+          }
+        ],
+        "field_provenance": {}
+      }
+    ],
+    "refused_merges": [
+      {
+        "a": "li2021",
+        "b": "liu2020",
+        "basis": "R-TITLE-SAME-AUTHOR-DIFF",
+        "reason": "same normalized title but first authors differ (li vs liu); treated as different works"
+      },
+      {
+        "a": "li2021_preprint",
+        "b": "liu2020",
+        "basis": "R-TITLE-SAME-AUTHOR-DIFF",
+        "reason": "same normalized title but first authors differ (li vs liu); treated as different works"
+      }
+    ],
+    "consistency_checks": [
+      {
+        "claim": "# 稀疏路由注意力用于长序列单细胞建模\n\n## 摘要\n\n单细胞转录组图谱已成为研究组织异质性的基础资源。",
+        "ref_key": "",
+        "match": "unsupported",
+        "score": 0.0,
+        "evidence": "no citation marker on this sentence"
+      },
+      {
+        "claim": "然而，长序列建模中的注意力开销随细胞数呈二次增长，限制了图谱规模的进一步扩大。",
+        "ref_key": "",
+        "match": "unsupported",
+        "score": 0.0,
+        "evidence": "no citation marker on this sentence"
+      },
+      {
+        "claim": "本文提出稀疏路由注意力，在三个公开图谱上验证其效率与精度。",
+        "ref_key": "",
+        "match": "unsupported",
+        "score": 0.0,
+        "evidence": "no citation marker on this sentence"
+      },
+      {
+        "claim": "## 1 引言\n\n单细胞转录组图谱已成为研究组织异质性的基础资源，并支撑了大规模细胞类型注释工作[1]。",
+        "ref_key": "li2021",
+        "match": "undetermined",
+        "score": 0.1066,
+        "evidence": "token overlap 0.11 with title 'Sparse attention for single-cell foundation models' + DOI 10.1093/bioinformatics/btaa123"
+      },
+      {
+        "claim": "然而，长序列建模中的注意力开销随细胞数呈二次增长，限制了图谱规模的进一步扩大。",
+        "ref_key": "",
+        "match": "unsupported",
+        "score": 0.0,
+        "evidence": "no citation marker on this sentence"
+      },
+      {
+        "claim": "已有研究表明[1]，稀疏注意力可将计算成本降低 41%。",
+        "ref_key": "li2021",
+        "match": "weak",
+        "score": 0.3244,
+        "evidence": "token overlap 0.32 with title 'Sparse attention for single-cell foundation models' + DOI 10.1093/bioinformatics/btaa123"
+      },
+      {
+        "claim": "我们进一步在长序列设置下复现了该结论，并扩展到了十个图谱的联合训练。",
+        "ref_key": "",
+        "match": "unsupported",
+        "score": 0.0,
+        "evidence": "no citation marker on this sentence"
+      },
+      {
+        "claim": "## 2 结果\n\n我们在三个公开图谱上进行了评测，宏 F1 达到 0.",
+        "ref_key": "",
+        "match": "unsupported",
+        "score": 0.0,
+        "evidence": "no citation marker on this sentence"
+      },
+      {
+        "claim": "该结果优于此前报道的基线。",
+        "ref_key": "",
+        "match": "unsupported",
+        "score": 0.0,
+        "evidence": "no citation marker on this sentence"
+      },
+      {
+        "claim": "文献[12]报告了与本工作相反的结论，这一点仍待澄清。",
+        "ref_key": "[12]",
+        "match": "dangling",
+        "score": 0.0,
+        "evidence": "numeric marker 12 is outside the reference list (1..7)"
+      },
+      {
+        "claim": "文献[12]报告了与本工作相反的结论，这一点仍待澄清。",
+        "ref_key": "",
+        "match": "unsupported",
+        "score": 0.0,
+        "evidence": "no citation marker on this sentence"
+      },
+      {
+        "claim": "与已有工作相比，路由策略在小样本图谱上的提升更明显[2]。",
+        "ref_key": "wang2024",
+        "match": "mismatch",
+        "score": 0.0,
+        "evidence": "token overlap 0.00 with title 'Benchmarking single-cell atlases across tissues' + DOI 10.1093/bioinformatics/btae127; sentence and record share no content term - check the pairing"
+      },
+      {
+        "claim": "综上，稀疏路由是长序列单细胞建模的可行方向。",
+        "ref_key": "",
+        "match": "unsupported",
+        "score": 0.0,
+        "evidence": "no citation marker on this sentence"
+      },
+      {
+        "claim": "## 3 讨论\n\n路由掩码的可解释性尚未得到系统评估，这限制了该方法在临床场景中的直接使用。",
+        "ref_key": "",
+        "match": "unsupported",
+        "score": 0.0,
+        "evidence": "no citation marker on this sentence"
+      },
+      {
+        "claim": "未来工作需要引入外部验证集，并对跨物种迁移进行更严格的检验。",
+        "ref_key": "",
+        "match": "unsupported",
+        "score": 0.0,
+        "evidence": "no citation marker on this sentence"
+      }
+    ],
+    "metadata_issues": [
+      {
+        "key": "chen2022",
+        "code": "FIELD_VOLUME_MISSING",
+        "severity": "warning",
+        "fix": "add volume"
+      },
+      {
+        "key": "chen2022",
+        "code": "FIELD_PAGES_MISSING",
+        "severity": "warning",
+        "fix": "add pages"
+      },
+      {
+        "key": "zhang2023",
+        "code": "DOI_SUSPECT_REGISTRANT",
+        "severity": "error",
+        "detail": "10.9999/fake.2023.001",
+        "fix": "registrant prefix looks like a placeholder; check the DOI against the publisher"
+      },
+      {
+        "key": "zhang2023",
+        "code": "YEAR_IMPLAUSIBLE",
+        "severity": "error",
+        "detail": "2031",
+        "fix": "year is in the future; check the record"
+      },
+      {
+        "key": "zhao2019",
+        "code": "FIELD_BOOKTITLE_MISSING",
+        "severity": "warning",
+        "fix": "add the proceedings title"
+      }
+    ],
+    "renumbering": {
+      "numbered": [
+        {
+          "key": "li2021",
+          "number": 1
+        },
+        {
+          "key": "wang2024",
+          "number": 2
+        },
+        {
+          "key": "liu2020",
+          "number": 3
+        },
+        {
+          "key": "chen2022",
+          "number": 4
+        },
+        {
+          "key": "zhang2023",
+          "number": 5
+        },
+        {
+          "key": "zhao2019",
+          "number": 6
+        },
+        {
+          "key": "qian2018",
+          "number": 7
+        }
+      ],
+      "dangling": [],
+      "uncited": [
+        "liu2020",
+        "chen2022",
+        "zhang2023",
+        "zhao2019",
+        "qian2018"
+      ],
+      "continuous": true,
+      "dangling_numbers": [
+        12
+      ]
+    },
+    "format_notes": {
+      "target_style": "GB/T 7714-2015",
+      "converted_from": "bibtex",
+      "kept_fields": [
+        "DOI",
+        "volume",
+        "number",
+        "pages",
+        "year"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "source_id": "manuscript",
+      "locator": "offset 219",
+      "locator_type": "paragraph",
+      "quote": "已有研究表明，稀疏注意力可将计算成本降低 41%。",
+      "note": "claim sentence carrying an assertion cue; receives the citation"
+    },
+    {
+      "source_id": "library.bib",
+      "locator": "record li2021",
+      "locator_type": "record",
+      "quote": "Sparse attention for single-cell foundation models",
+      "note": "type=article, year=2021, doi=10.1093/bioinformatics/btaa123"
+    },
+    {
+      "source_id": "library.bib",
+      "locator": "record li2021_preprint",
+      "locator_type": "record",
+      "quote": "Sparse attention for single-cell foundation models",
+      "note": "type=misc, year=2020, doi=-"
+    },
+    {
+      "source_id": "library.bib",
+      "locator": "merge li2021",
+      "locator_type": "record",
+      "quote": "li2021_preprint",
+      "note": "merged on R-PREPRINT"
+    },
+    {
+      "source_id": "library.bib",
+      "locator": "record chen2022",
+      "locator_type": "record",
+      "quote": "FIELD_VOLUME_MISSING",
+      "note": "add volume"
+    }
+  ],
+  "uncertainty": [
+    {
+      "claim": "该结果优于此前报道的基线。",
+      "reason": "assertion cue but no library record shares its topic",
+      "action_required": "add a source to the library or soften the claim"
+    },
+    {
+      "claim": "marker [12]",
+      "reason": "numeric citation marker outside the library (out of range)",
+      "action_required": "replace it with a real source or delete the sentence"
+    }
+  ],
+  "changes": [
+    {
+      "step": "1",
+      "action": "parse library",
+      "note": "9 records from library.bib (bibtex)"
+    },
+    {
+      "step": "2",
+      "action": "dedup",
+      "note": "2 group(s) merged, 2 refused"
+    },
+    {
+      "step": "3",
+      "action": "place citations",
+      "note": "2 inserted at claim clauses"
+    },
+    {
+      "step": "4",
+      "action": "renumber",
+      "note": "7 records, continuous=True"
+    },
+    {
+      "step": "5",
+      "action": "render",
+      "note": "7 entries in GB/T 7714-2015"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "output/manuscript_revised.md",
+      "type": "manuscript"
+    },
+    {
+      "path": "output/references.md",
+      "type": "references"
+    },
+    {
+      "path": "output/library_merged.bib",
+      "type": "bibliography"
+    },
+    {
+      "path": "output/references_formatted.json",
+      "type": "data"
+    },
+    {
+      "path": "output/audit.html",
+      "type": "report"
+    }
+  ],
+  "metadata": {
+    "skill_name": "reference-citation-manager",
+    "skill_version": "1.0.0",
+    "generated_at": "2026-11-30T15:52:09+00:00",
+    "manuscript_format": "md",
+    "counts": {
+      "claims_total": 5,
+      "claims_with_citation": 4,
+      "placements": 2,
+      "unsupported": 1,
+      "records_in": 9,
+      "records_out": 7,
+      "merged_groups": 2,
+      "refused_merges": 2,
+      "metadata_issues": 5,
+      "metadata_errors": 2,
+      "numbered": 7,
+      "dangling": 0,
+      "dangling_numbers": [
+        12
+      ]
+    }
+  }
+}
