@@ -1,0 +1,736 @@
+{
+  "case_id": "EXAMPLE-WRITE09-02",
+  "task_id": "writing-09-method-experiments",
+  "status": "success",
+  "results": {
+    "draft": {
+      "path": "methods_experiments.md",
+      "language": "zh",
+      "sections": [
+        "steps",
+        "setup",
+        "parameters",
+        "dataset",
+        "baselines",
+        "reproducibility",
+        "open_items"
+      ],
+      "words": 1067
+    },
+    "elements": {
+      "steps": [
+        {
+          "name": "build_dataloaders",
+          "inputs": "cfg.data.root, cfg.data.image_size, cfg.data.batch_size",
+          "outputs": "train_loader, val_loader",
+          "source": "code/train.py",
+          "line": 12
+        },
+        {
+          "name": "build_model",
+          "inputs": "cfg.model.name, cfg.model.num_classes",
+          "outputs": "model（已迁移到 device）",
+          "source": "code/train.py",
+          "line": 40
+        },
+        {
+          "name": "train_one_epoch",
+          "inputs": "model, DataLoader, 优化器, 损失函数, AMP scaler",
+          "outputs": "该 epoch 的平均训练损失",
+          "source": "code/train.py",
+          "line": 51
+        },
+        {
+          "name": "evaluate",
+          "inputs": "model, val DataLoader, device",
+          "outputs": "top1, top5（百分比）",
+          "source": "code/train.py",
+          "line": 73
+        },
+        {
+          "name": "main",
+          "inputs": "命令行 --config 指向的 YAML",
+          "outputs": "runs/exp1/best.pt 与评测日志",
+          "source": "code/train.py",
+          "line": 92
+        }
+      ],
+      "setup": {
+        "version.pytorch": {
+          "value": "2.1.0",
+          "source": "logs/run.log",
+          "line": 1
+        },
+        "version.python": {
+          "value": "3.10.13",
+          "source": "logs/run.log",
+          "line": 1
+        },
+        "version.cuda": {
+          "value": "12.1",
+          "source": "logs/run.log",
+          "line": 1
+        },
+        "hardware.gpu": {
+          "value": "4 x A100",
+          "source": "logs/run.log",
+          "line": 2
+        },
+        "seed": {
+          "value": "42",
+          "source": "logs/run.log",
+          "line": 3
+        },
+        "repetitions": {
+          "value": "3",
+          "source": "notes/experiment_notes.md",
+          "line": 38
+        }
+      },
+      "parameters": [
+        {
+          "name": "model",
+          "raw_name": "model.name",
+          "value": "resnet50",
+          "unit": "",
+          "scope": "model",
+          "source": "configs/train.yaml",
+          "line": 3
+        },
+        {
+          "name": "num_classes",
+          "raw_name": "model.num_classes",
+          "value": "1000",
+          "unit": "classes",
+          "scope": "model",
+          "source": "configs/train.yaml",
+          "line": 4
+        },
+        {
+          "name": "data_root",
+          "raw_name": "data.root",
+          "value": "/data/imagenet",
+          "unit": "",
+          "scope": "data",
+          "source": "configs/train.yaml",
+          "line": 6
+        },
+        {
+          "name": "batch_size",
+          "raw_name": "data.batch_size",
+          "value": "256",
+          "unit": "samples",
+          "scope": "data",
+          "source": "configs/train.yaml",
+          "line": 7
+        },
+        {
+          "name": "num_workers",
+          "raw_name": "data.num_workers",
+          "value": "8",
+          "unit": "workers",
+          "scope": "data",
+          "source": "configs/train.yaml",
+          "line": 8
+        },
+        {
+          "name": "image_size",
+          "raw_name": "data.image_size",
+          "value": "224",
+          "unit": "px",
+          "scope": "data",
+          "source": "configs/train.yaml",
+          "line": 9
+        },
+        {
+          "name": "optimizer",
+          "raw_name": "optim.optimizer",
+          "value": "sgd",
+          "unit": "",
+          "scope": "optim",
+          "source": "configs/train.yaml",
+          "line": 11
+        },
+        {
+          "name": "learning_rate",
+          "raw_name": "optim.lr",
+          "value": "0.01",
+          "unit": "-",
+          "scope": "optim",
+          "source": "configs/train.yaml",
+          "line": 12
+        },
+        {
+          "name": "momentum",
+          "raw_name": "optim.momentum",
+          "value": "0.9",
+          "unit": "-",
+          "scope": "optim",
+          "source": "configs/train.yaml",
+          "line": 13
+        },
+        {
+          "name": "weight_decay",
+          "raw_name": "optim.weight_decay",
+          "value": "0.0001",
+          "unit": "-",
+          "scope": "optim",
+          "source": "configs/train.yaml",
+          "line": 14
+        },
+        {
+          "name": "warmup_epochs",
+          "raw_name": "optim.warmup_epochs",
+          "value": "5",
+          "unit": "epochs",
+          "scope": "optim",
+          "source": "configs/train.yaml",
+          "line": 15
+        },
+        {
+          "name": "epochs",
+          "raw_name": "train.epochs",
+          "value": "90",
+          "unit": "epochs",
+          "scope": "train",
+          "source": "configs/train.yaml",
+          "line": 17
+        },
+        {
+          "name": "label_smoothing",
+          "raw_name": "train.label_smoothing",
+          "value": "0.1",
+          "unit": "-",
+          "scope": "train",
+          "source": "configs/train.yaml",
+          "line": 18
+        },
+        {
+          "name": "amp",
+          "raw_name": "train.amp",
+          "value": "true",
+          "unit": "",
+          "scope": "train",
+          "source": "configs/train.yaml",
+          "line": 19
+        },
+        {
+          "name": "output_dir",
+          "raw_name": "output.dir",
+          "value": "runs/exp1",
+          "unit": "",
+          "scope": "global",
+          "source": "configs/train.yaml",
+          "line": 21
+        },
+        {
+          "name": "config",
+          "raw_name": "config",
+          "value": "configs/train.yaml",
+          "unit": "",
+          "scope": "cli",
+          "source": "code/train.py",
+          "line": 99
+        },
+        {
+          "name": "epochs",
+          "raw_name": "epochs",
+          "value": "90",
+          "unit": "epochs",
+          "scope": "cli",
+          "source": "code/train.py",
+          "line": 100
+        },
+        {
+          "name": "batch_size",
+          "raw_name": "batch-size",
+          "value": "256",
+          "unit": "samples",
+          "scope": "cli",
+          "source": "code/train.py",
+          "line": 101
+        },
+        {
+          "name": "learning_rate",
+          "raw_name": "lr",
+          "value": "0.01",
+          "unit": "-",
+          "scope": "cli",
+          "source": "code/train.py",
+          "line": 102
+        },
+        {
+          "name": "seed",
+          "raw_name": "seed",
+          "value": "42",
+          "unit": "-",
+          "scope": "cli",
+          "source": "code/train.py",
+          "line": 103
+        },
+        {
+          "name": "output",
+          "raw_name": "output",
+          "value": "runs/exp1",
+          "unit": "",
+          "scope": "cli",
+          "source": "code/train.py",
+          "line": 104
+        },
+        {
+          "name": "model",
+          "raw_name": "model",
+          "value": "resnet50",
+          "unit": "",
+          "scope": "model",
+          "source": "logs/run.log",
+          "line": 3
+        },
+        {
+          "name": "optimizer",
+          "raw_name": "optimizer",
+          "value": "sgd",
+          "unit": "",
+          "scope": "run",
+          "source": "logs/run.log",
+          "line": 3
+        },
+        {
+          "name": "learning_rate",
+          "raw_name": "lr",
+          "value": "0.01",
+          "unit": "-",
+          "scope": "run",
+          "source": "logs/run.log",
+          "line": 3
+        },
+        {
+          "name": "batch_size",
+          "raw_name": "batch_size",
+          "value": "256",
+          "unit": "samples",
+          "scope": "run",
+          "source": "logs/run.log",
+          "line": 3
+        },
+        {
+          "name": "seed",
+          "raw_name": "seed",
+          "value": "42",
+          "unit": "-",
+          "scope": "run",
+          "source": "logs/run.log",
+          "line": 3
+        },
+        {
+          "name": "epochs",
+          "raw_name": "epochs",
+          "value": "90",
+          "unit": "epochs",
+          "scope": "run",
+          "source": "logs/run.log",
+          "line": 3
+        }
+      ],
+      "datasets": {
+        "name": {
+          "value": "ImageNet-1k",
+          "source": "notes/experiment_notes.md",
+          "line": 5
+        },
+        "version": {
+          "value": "ILSVRC2012（2012 年发布，torchvision 自带划分）",
+          "source": "notes/experiment_notes.md",
+          "line": 6
+        },
+        "size": {
+          "value": "1,281,167 训练 / 50,000 验证",
+          "source": "notes/experiment_notes.md",
+          "line": 7
+        },
+        "split": {
+          "value": "训练 0.98 / 验证 0.02",
+          "source": "notes/experiment_notes.md",
+          "line": 8
+        },
+        "preprocessing": {
+          "value": "resize 256 后 center crop 224，mean 0.485/0.456/0.406，std 0.229/0.224/0.225",
+          "source": "notes/experiment_notes.md",
+          "line": 9
+        },
+        "usage": {
+          "value": "训练用 train 子集，评测用 val 子集",
+          "source": "notes/experiment_notes.md",
+          "line": 10
+        },
+        "access": {
+          "value": "通过 torchvision.datasets.ImageFolder 读取本地目录",
+          "source": "notes/experiment_notes.md",
+          "line": 11
+        }
+      },
+      "baselines": [
+        {
+          "name": "ResNet-50 (torchvision 预训练权重)",
+          "metric": "",
+          "value": "76.1",
+          "budget": "90 epoch",
+          "source": "notes/experiment_notes.md",
+          "line": 21
+        },
+        {
+          "name": "ViT-B/16",
+          "metric": "",
+          "value": "77.9",
+          "budget": "300 epoch",
+          "source": "notes/experiment_notes.md",
+          "line": 22
+        }
+      ],
+      "reproducibility": {
+        "commands": [
+          {
+            "cmd": "python train.py --config configs/train.yaml --output runs/exp1",
+            "source": "notes/experiment_notes.md",
+            "line": 33
+          }
+        ],
+        "seed": "42",
+        "repetitions": "3"
+      },
+      "limitations": [
+        {
+          "text": "只在 ImageNet 验证，未测其他数据分布与更小分辨率",
+          "source": "notes/experiment_notes.md",
+          "line": 27
+        },
+        {
+          "text": "训练用 4 卡 A100，单卡复现需要下调 batch size 并重设学习率",
+          "source": "notes/experiment_notes.md",
+          "line": 28
+        }
+      ],
+      "metrics": [
+        {
+          "name": "top-1 accuracy",
+          "value": "76.4%",
+          "source": "logs/run.log",
+          "line": 9
+        }
+      ]
+    },
+    "coverage": {
+      "steps": 5,
+      "setup_fields": 6,
+      "parameters": 18,
+      "dataset_fields": 7,
+      "baselines": 2,
+      "commands": 1,
+      "limitations": 2
+    },
+    "counts": {
+      "sources": 4,
+      "parameters": 27,
+      "unique_parameters": 18,
+      "steps": 5,
+      "evidence": 29,
+      "derived": 2,
+      "gaps_high": 0,
+      "gaps_medium": 0,
+      "gaps_low": 0,
+      "conflicts": 0,
+      "words": 1067
+    },
+    "alignment": {
+      "prose_vs_table": {
+        "checked": 18,
+        "mismatch": 0,
+        "method": "prose values are inserted from the same records as the table; a mismatch is impossible unless the renderer changes"
+      }
+    },
+    "checks": [
+      {
+        "code": "SW-PARAM-ALIGNED",
+        "severity": "info",
+        "detail": "27 条参数记录跨材料取值一致",
+        "item": "",
+        "source": "",
+        "line": 0
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "path": "configs/train.yaml",
+      "kind": "config",
+      "sha256": "cb188d16e0c4c032d10ff2b268e1ac9db23648ee698671259b0442b14e37a36d",
+      "chars": 357
+    },
+    {
+      "id": "S2",
+      "path": "code/train.py",
+      "kind": "code",
+      "sha256": "6c4177f4532e817b01526b52e773f976967995029e798876642ed600dad8b8eb",
+      "chars": 4708
+    },
+    {
+      "id": "S3",
+      "path": "logs/run.log",
+      "kind": "log",
+      "sha256": "9fb0cf517f99be1fb146d201832313fe4e56fcf2fceb748ecd8088cb9d94bd99",
+      "chars": 685
+    },
+    {
+      "id": "S4",
+      "path": "notes/experiment_notes.md",
+      "kind": "notes",
+      "sha256": "f6ca8dd95ff75d86705a22f2cbc0d3408b419b547c2fc5ca92dcc1813c5871a6",
+      "chars": 786
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source": "code/train.py",
+      "line": 12,
+      "quote": "def build_dataloaders(cfg):",
+      "kind": "code"
+    },
+    {
+      "id": "E2",
+      "source": "code/train.py",
+      "line": 40,
+      "quote": "def build_model(cfg):",
+      "kind": "code"
+    },
+    {
+      "id": "E3",
+      "source": "code/train.py",
+      "line": 51,
+      "quote": "def train_one_epoch(model, loader, optimizer, criterion, scaler, device):",
+      "kind": "code"
+    },
+    {
+      "id": "E4",
+      "source": "code/train.py",
+      "line": 73,
+      "quote": "def evaluate(model, loader, device):",
+      "kind": "code"
+    },
+    {
+      "id": "E5",
+      "source": "code/train.py",
+      "line": 92,
+      "quote": "def main():",
+      "kind": "code"
+    },
+    {
+      "id": "E6",
+      "source": "logs/run.log",
+      "line": 2,
+      "quote": "2026-06-01 09:12:02 [INFO] device: GPU: 4 x A100 80GB",
+      "kind": "log"
+    },
+    {
+      "id": "E7",
+      "source": "logs/run.log",
+      "line": 1,
+      "quote": "2026-06-01 09:12:01 [INFO] env: torch=2.1.0 python=3.10.13 cuda=12.1",
+      "kind": "log"
+    },
+    {
+      "id": "E8",
+      "source": "logs/run.log",
+      "line": 3,
+      "quote": "2026-06-01 09:12:03 [INFO] start run: model=resnet50 optimizer=sgd lr=0.01 batch_size=256 seed=42 epochs=90",
+      "kind": "log"
+    },
+    {
+      "id": "E9",
+      "source": "notes/experiment_notes.md",
+      "line": 38,
+      "quote": "- 重复: 每个设置 3 次，报告均值",
+      "kind": "notes"
+    },
+    {
+      "id": "E10",
+      "source": "configs/train.yaml",
+      "line": 11,
+      "quote": "optimizer: sgd",
+      "kind": "config"
+    },
+    {
+      "id": "E11",
+      "source": "configs/train.yaml",
+      "line": 12,
+      "quote": "lr: 0.01",
+      "kind": "config"
+    },
+    {
+      "id": "E12",
+      "source": "configs/train.yaml",
+      "line": 7,
+      "quote": "batch_size: 256",
+      "kind": "config"
+    },
+    {
+      "id": "E13",
+      "source": "configs/train.yaml",
+      "line": 17,
+      "quote": "epochs: 90",
+      "kind": "config"
+    },
+    {
+      "id": "E14",
+      "source": "configs/train.yaml",
+      "line": 14,
+      "quote": "weight_decay: 0.0001",
+      "kind": "config"
+    },
+    {
+      "id": "E15",
+      "source": "configs/train.yaml",
+      "line": 13,
+      "quote": "momentum: 0.9",
+      "kind": "config"
+    },
+    {
+      "id": "E16",
+      "source": "configs/train.yaml",
+      "line": 3,
+      "quote": "name: resnet50",
+      "kind": "config"
+    },
+    {
+      "id": "E17",
+      "source": "configs/train.yaml",
+      "line": 9,
+      "quote": "image_size: 224",
+      "kind": "config"
+    },
+    {
+      "id": "E18",
+      "source": "notes/experiment_notes.md",
+      "line": 5,
+      "quote": "- 名称: ImageNet-1k",
+      "kind": "notes"
+    },
+    {
+      "id": "E19",
+      "source": "notes/experiment_notes.md",
+      "line": 6,
+      "quote": "- 版本: ILSVRC2012（2012 年发布，torchvision 自带划分）",
+      "kind": "notes"
+    },
+    {
+      "id": "E20",
+      "source": "notes/experiment_notes.md",
+      "line": 7,
+      "quote": "- 规模: 1,281,167 训练 / 50,000 验证",
+      "kind": "notes"
+    },
+    {
+      "id": "E21",
+      "source": "notes/experiment_notes.md",
+      "line": 8,
+      "quote": "- 划分: 训练 0.98 / 验证 0.02",
+      "kind": "notes"
+    },
+    {
+      "id": "E22",
+      "source": "notes/experiment_notes.md",
+      "line": 9,
+      "quote": "- 预处理: resize 256 后 center crop 224，mean 0.485/0.456/0.406，std 0.229/0.224/0.225",
+      "kind": "notes"
+    },
+    {
+      "id": "E23",
+      "source": "notes/experiment_notes.md",
+      "line": 10,
+      "quote": "- 用途: 训练用 train 子集，评测用 val 子集",
+      "kind": "notes"
+    },
+    {
+      "id": "E24",
+      "source": "notes/experiment_notes.md",
+      "line": 11,
+      "quote": "- 下载: 通过 torchvision.datasets.ImageFolder 读取本地目录",
+      "kind": "notes"
+    },
+    {
+      "id": "E25",
+      "source": "notes/experiment_notes.md",
+      "line": 21,
+      "quote": "- ResNet-50 (torchvision 预训练权重): 76.1 (90 epoch)",
+      "kind": "notes"
+    },
+    {
+      "id": "E26",
+      "source": "notes/experiment_notes.md",
+      "line": 22,
+      "quote": "- ViT-B/16: 77.9 (300 epoch)",
+      "kind": "notes"
+    },
+    {
+      "id": "E27",
+      "source": "notes/experiment_notes.md",
+      "line": 33,
+      "quote": "python train.py --config configs/train.yaml --output runs/exp1",
+      "kind": "notes"
+    },
+    {
+      "id": "E28",
+      "source": "notes/experiment_notes.md",
+      "line": 27,
+      "quote": "- 只在 ImageNet 验证，未测其他数据分布与更小分辨率",
+      "kind": "notes"
+    },
+    {
+      "id": "E29",
+      "source": "notes/experiment_notes.md",
+      "line": 28,
+      "quote": "- 训练用 4 卡 A100，单卡复现需要下调 batch size 并重设学习率",
+      "kind": "notes"
+    }
+  ],
+  "gaps": [],
+  "conflicts": [],
+  "uncertainty": [],
+  "changes": [
+    {
+      "action": "generated",
+      "what": "methods_experiments.md",
+      "basis": "materials only; no external facts added"
+    },
+    {
+      "action": "generated",
+      "what": "params.csv",
+      "basis": "one row per extracted parameter, with source line"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "methods_experiments.md",
+      "kind": "draft"
+    },
+    {
+      "path": "params.csv",
+      "kind": "table"
+    },
+    {
+      "path": "evidence.jsonl",
+      "kind": "evidence"
+    },
+    {
+      "path": "gaps.md",
+      "kind": "open_items"
+    }
+  ],
+  "metadata": {
+    "tool": "method-writer",
+    "version": "1.0.0",
+    "generated_at": "",
+    "out_dir": "C:\\Users\\Mio\\Doubao\\chats\\2026-11-26\\new-chat\\method-writer\\examples\\demo-complete\\out"
+  }
+}

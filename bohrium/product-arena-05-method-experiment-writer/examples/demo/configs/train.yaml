@@ -1,0 +1,21 @@
+# EXAMPLE ONLY —— 训练配置（演示用，不是正式案例材料）
+model:
+  name: resnet50
+  num_classes: 1000
+data:
+  root: /data/imagenet
+  batch_size: 256
+  num_workers: 8
+  image_size: 224
+optim:
+  optimizer: sgd
+  lr: 0.1
+  momentum: 0.9
+  weight_decay: 0.0001
+  warmup_epochs: 5
+train:
+  epochs: 90
+  label_smoothing: 0.1
+  amp: true
+output:
+  dir: runs/exp1

@@ -1,0 +1,23 @@
+{
+  "case_id": "EXAMPLE-WRITE09-02",
+  "task_id": "writing-09-method-experiments",
+  "title": "方法与实验章节：材料齐全时的成稿（示例）",
+  "language": "zh",
+  "target": "methods_and_experiments",
+  "elements_required": [
+    "steps",
+    "setup",
+    "parameters",
+    "dataset",
+    "baselines",
+    "reproducibility",
+    "limitations"
+  ],
+  "materials": [
+    "configs/train.yaml",
+    "code/train.py",
+    "logs/run.log",
+    "notes/experiment_notes.md"
+  ],
+  "note": "EXAMPLE ONLY：与 example 1 同一套材料，但补齐了版本/预算/重复次数并把 lr 对齐，用于展示成功路径。"
+}

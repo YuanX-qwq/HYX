@@ -1,0 +1,6 @@
+== method-experiment-writer runs ==
+demo: partial | steps=5 params=18 evidence=27 conflicts=1 | 0.21s
+complete: success | steps=5 params=18 evidence=29 gaps=0 | 0.21s
+pdf-only: partial | params=0 gaps=12 | 0.58s
+method-writer run: demo status=partial params=18 evidence=27 conflicts=1 gaps=5
+selftest: {"ok": true, "checks": 197, "status": "partial"}

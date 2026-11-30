@@ -1,0 +1,2 @@
+# stdlib only. Optional, only to read a PDF material:
+#   pymupdf  (import fitz / pymupdf)  or  pypdf  or  poppler-utils (pdftotext)

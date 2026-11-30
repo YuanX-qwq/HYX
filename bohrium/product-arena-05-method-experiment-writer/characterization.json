@@ -1,0 +1,149 @@
+{
+  "deviations_from_paper": [
+    {
+      "target": "element coverage",
+      "metric": "six element groups present in the draft",
+      "actual_value": 6,
+      "reference_value": 6,
+      "score": 1.0,
+      "evidence_artifact": "draft-md",
+      "explanation": "steps, setup, parameters, dataset, baselines, reproducibility+limits each have their own section; gaps are the seventh."
+    },
+    {
+      "target": "value provenance",
+      "metric": "parameter rows with source file:line",
+      "actual_value": 27,
+      "reference_value": 27,
+      "score": 1.0,
+      "evidence_artifact": "params-csv"
+    },
+    {
+      "target": "conflict handling",
+      "metric": "conflicts reported instead of resolved",
+      "actual_value": 1,
+      "reference_value": 1,
+      "score": 1.0,
+      "evidence_artifact": "gaps-md",
+      "explanation": "lr is 0.1 in config and 0.01 in the run log; both are quoted, the question goes to the author."
+    },
+    {
+      "target": "gap honesty",
+      "metric": "missing elements named with a code and a question",
+      "actual_value": 5,
+      "reference_value": 5,
+      "score": 1.0,
+      "evidence_artifact": "draft-md"
+    },
+    {
+      "target": "determinism",
+      "metric": "two runs byte-identical",
+      "actual_value": 1,
+      "reference_value": 1,
+      "score": 1.0,
+      "evidence_artifact": "selftest-log"
+    },
+    {
+      "target": "self-verification",
+      "metric": "contract checks passed",
+      "actual_value": 197,
+      "reference_value": 197,
+      "score": 1.0,
+      "evidence_artifact": "selftest-log"
+    }
+  ],
+  "envelope": [
+    {
+      "param": "materials",
+      "min": 1,
+      "max": 40,
+      "unit": "files",
+      "tested": true
+    },
+    {
+      "param": "pages (pdf)",
+      "min": 1,
+      "max": 60,
+      "unit": "pages",
+      "tested": true
+    },
+    {
+      "param": "parameters",
+      "min": 0,
+      "max": 300,
+      "unit": "records",
+      "tested": true
+    },
+    {
+      "param": "languages",
+      "values": [
+        "zh",
+        "en"
+      ],
+      "tested": true
+    },
+    {
+      "param": "inputs",
+      "values": [
+        "yaml/json/toml/cfg",
+        "py",
+        "log",
+        "md/txt",
+        "csv",
+        "pdf-text-layer"
+      ],
+      "tested": true
+    }
+  ],
+  "failure_modes": [
+    {
+      "condition": "no readable material",
+      "symptom": "status=refused, SW-NO-MATERIAL, no draft written",
+      "evidence_artifact": "selftest-log"
+    },
+    {
+      "condition": "scanned PDF without text layer",
+      "symptom": "SW-PDF-NO-TEXT (high), other materials still used",
+      "evidence_artifact": "draft-md"
+    },
+    {
+      "condition": "only a paper PDF",
+      "symptom": "SW-PAPER-TEXT-ONLY, 0 parameters, partial with gaps",
+      "evidence_artifact": "pdf-metrics"
+    },
+    {
+      "condition": "config and log disagree",
+      "symptom": "SW-CONFLICT on both sides, question in section 7",
+      "evidence_artifact": "gaps-md"
+    },
+    {
+      "condition": "baseline without budget",
+      "symptom": "SW-BASELINE-BUDGET, comparison wording withheld",
+      "evidence_artifact": "draft-md"
+    },
+    {
+      "condition": "split ratios not summing to 1",
+      "symptom": "SW-SPLIT-SUM (high), value quoted as-is",
+      "evidence_artifact": "selftest-log"
+    }
+  ],
+  "sensitivity": [
+    {
+      "param": "max_steps",
+      "range": "6..20",
+      "outcome_metric": "steps_in_draft",
+      "outcome_range": "6..12"
+    },
+    {
+      "param": "max_table_rows",
+      "range": "10..60",
+      "outcome_metric": "table_rows",
+      "outcome_range": "10..30"
+    },
+    {
+      "param": "unit dictionary",
+      "range": "on/off",
+      "outcome_metric": "unit_missing_gaps",
+      "outcome_range": "0..n"
+    }
+  ]
+}

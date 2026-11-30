@@ -1,0 +1,179 @@
+{
+  "arm_version": "1.1",
+  "paper": {
+    "title": "Methods and Experiments section writing from configs, code, logs and notes (Bohrium product-arena-05-64faa4a2)",
+    "authors": "single agent + skill",
+    "challenge_id": "product-arena-05-64faa4a2",
+    "year": 2026,
+    "target_claims": [
+      "every step in the draft comes from a function or a note item, with inputs and outputs",
+      "every parameter carries name, value, unit, scope and the source file:line it came from",
+      "prose and table are rendered from the same records, so they cannot disagree",
+      "a parameter with two different values across materials is reported as a conflict, not resolved",
+      "missing hardware, seed, dataset version, baseline budget or command becomes a named gap with a question",
+      "a paper PDF is registered as a check source but never mined for parameter values"
+    ]
+  },
+  "entrypoint": "tools/method_writer.py",
+  "environment": {
+    "python_version": "3.11+",
+    "dependencies": "stdlib only; pymupdf / pypdf / poppler-utils only if a PDF material is given",
+    "estimated_runtime_minutes": 0.02,
+    "gpu_required": false,
+    "docker_image": "python:3.11-slim + poppler-utils",
+    "extra_packages": [
+      "poppler-utils"
+    ]
+  },
+  "execution": {
+    "ran_at": "2026-12-01T00:29:14+08:00",
+    "ran_by": "agent:doubao-work",
+    "wall_time_s": 0.21,
+    "exit_code": 0,
+    "log_path": "execution/run.log",
+    "case_id": "EXAMPLE-WRITE09-01",
+    "artifacts": [
+      {
+        "id": "draft-md",
+        "path": "execution/results/demo/methods_experiments.md",
+        "type": "data",
+        "format": "other",
+        "checksum_sha256": "ad7e224804d671bc2b66d4e2748da0cba9408928aa0bedceb5b17064a57f0ed9",
+        "bytes": 7820,
+        "note": "seven-section draft generated from the bundled demo materials"
+      },
+      {
+        "id": "result-json",
+        "path": "examples/example_result.json",
+        "type": "data",
+        "format": "json",
+        "checksum_sha256": "718c1a43f4f93799b542ce323d0b1985c5bedbf4291c72acd42556e1c242af4b",
+        "bytes": 22739,
+        "note": "EXAMPLE-ONLY contract result of the demo run"
+      },
+      {
+        "id": "params-csv",
+        "path": "execution/results/demo/params.csv",
+        "type": "data",
+        "format": "csv",
+        "checksum_sha256": "be69edda99d5f4dbba89cf30db13a5f443d6e529d60048036c8a3490ad0c34f8",
+        "bytes": 1545,
+        "note": "one row per parameter record with source file and line"
+      },
+      {
+        "id": "gaps-md",
+        "path": "execution/results/demo/gaps.md",
+        "type": "data",
+        "format": "other",
+        "checksum_sha256": "df056c99c9e4c1ef24f788b9b6e2eac612bd142eb1eb130e09032344bccf6c77",
+        "bytes": 1616,
+        "note": "gap and conflict report with rule codes and questions"
+      },
+      {
+        "id": "evidence-jsonl",
+        "path": "examples/demo/out/evidence.jsonl",
+        "type": "data",
+        "format": "json",
+        "checksum_sha256": "633a031d55a3cd5b70e8a0dcffef7d1e56c61d2a1741e57c95bde428ac25cad3",
+        "bytes": 3516,
+        "note": "locator table for every [E#] in the draft"
+      },
+      {
+        "id": "demo-metrics",
+        "path": "examples/evidence/demo_metrics.json",
+        "type": "metric",
+        "format": "json",
+        "checksum_sha256": "4ea449d4976fdbd55ffcd7cdc17dcf3508b8a3c2e8be860224e78950efcee33a",
+        "bytes": 614,
+        "note": "counts of both demo runs"
+      },
+      {
+        "id": "pdf-metrics",
+        "path": "examples/evidence/pdf_metrics.json",
+        "type": "metric",
+        "format": "json",
+        "checksum_sha256": "1875e019f5e10d5372640d398d1921f09aef627764ac7cc7f8e4e98c625b8b0b",
+        "bytes": 353,
+        "note": "12-page PDF used as text-only source"
+      },
+      {
+        "id": "selftest-log",
+        "path": "examples/evidence/selftest.log",
+        "type": "log",
+        "format": "txt",
+        "checksum_sha256": "0c697ae4494d07ce7ea8150a6c4ffbe055994d8a492adac1c0a1e4e1479789b6",
+        "bytes": 50,
+        "note": "contract assertions on the demo"
+      },
+      {
+        "id": "run-log",
+        "path": "examples/evidence/run.log",
+        "type": "log",
+        "format": "txt",
+        "checksum_sha256": "e028974f5226827ec82a0477d671f8edc0b6753d6b4354fdf58e25a22364e050",
+        "bytes": 357,
+        "note": "all runs and the anchor line"
+      }
+    ]
+  },
+  "expected_outputs": [
+    {
+      "name": "extraction counts on the demo case",
+      "type": "metric",
+      "produced_by": [
+        "demo-metrics"
+      ],
+      "comparison_method": "numeric_tolerance",
+      "expected_value": {
+        "steps": 5,
+        "unique_parameters": 18,
+        "evidence": 27,
+        "conflicts": 1,
+        "gaps": 5,
+        "selftest_checks": 197
+      },
+      "tolerance": 0
+    }
+  ],
+  "characterization": {
+    "path": "characterization.json"
+  },
+  "trace": {
+    "files": [
+      "trace/trace.jsonl"
+    ],
+    "step_count": 24
+  },
+  "skills_used": [
+    {
+      "skill_id": "method-experiment-writer",
+      "version": "1.0.0",
+      "parameters": {
+        "language": "zh|en",
+        "max_steps": 12,
+        "max_table_rows": 30
+      }
+    }
+  ],
+  "provenance": {
+    "created_by": "agent",
+    "platform": "bohrium-playground"
+  },
+  "data_sources": [
+    {
+      "name": "Bundled demo materials (config/code/log/notes) marked EXAMPLE ONLY, authored for this skill",
+      "source_id": "demo-materials",
+      "license": "own"
+    },
+    {
+      "name": "He et al., Deep Residual Learning for Image Recognition, arXiv 1512.03385 (12-page PDF, used locally as a text-only source, not bundled)",
+      "source_id": "resnet-pdf",
+      "license": "arXiv non-exclusive distribution licence"
+    },
+    {
+      "name": "Bohrium Playground challenge statement product-arena-05-64faa4a2",
+      "source_id": "challenge",
+      "url": "https://play.bohrium.com/challenge/product-arena-05-64faa4a2"
+    }
+  ]
+}

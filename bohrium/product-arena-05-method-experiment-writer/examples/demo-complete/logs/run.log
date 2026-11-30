@@ -1,0 +1,10 @@
+2026-06-01 09:12:01 [INFO] env: torch=2.1.0 python=3.10.13 cuda=12.1
+2026-06-01 09:12:02 [INFO] device: GPU: 4 x A100 80GB
+2026-06-01 09:12:03 [INFO] start run: model=resnet50 optimizer=sgd lr=0.01 batch_size=256 seed=42 epochs=90
+2026-06-01 09:12:04 [INFO] train samples: 1281167  val samples: 50000
+2026-06-01 09:20:31 [INFO] epoch=1 loss=4.1021 acc1=0.1523 acc5=0.3412
+2026-06-01 09:29:02 [INFO] epoch=2 loss=3.4210 acc1=0.2211 acc5=0.4415
+2026-06-01 09:37:40 [INFO] epoch=3 loss=3.1024 acc1=0.2587 acc5=0.4890
+2026-06-01 12:40:11 [INFO] epoch=90 loss=1.9012 acc1=0.7640 acc5=0.9288
+2026-06-01 12:40:11 [INFO] best top-1 accuracy=76.4%
+2026-06-01 12:40:12 [INFO] total time: 3h 28m

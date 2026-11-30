@@ -1,0 +1,384 @@
+{
+  "case_id": "EVID-PDF-01",
+  "task_id": "writing-09-method-experiments",
+  "status": "partial",
+  "results": {
+    "draft": {
+      "path": "methods_experiments.md",
+      "language": "en",
+      "sections": [
+        "steps",
+        "setup",
+        "parameters",
+        "dataset",
+        "baselines",
+        "reproducibility",
+        "open_items"
+      ],
+      "words": 795
+    },
+    "elements": {
+      "steps": [],
+      "setup": {},
+      "parameters": [],
+      "datasets": {},
+      "baselines": [],
+      "reproducibility": {
+        "commands": [],
+        "seed": "",
+        "repetitions": ""
+      },
+      "limitations": [],
+      "metrics": []
+    },
+    "coverage": {
+      "steps": 0,
+      "setup_fields": 0,
+      "parameters": 0,
+      "dataset_fields": 0,
+      "baselines": 0,
+      "commands": 0,
+      "limitations": 0
+    },
+    "counts": {
+      "sources": 1,
+      "parameters": 0,
+      "unique_parameters": 0,
+      "steps": 0,
+      "evidence": 0,
+      "derived": 1,
+      "gaps_high": 6,
+      "gaps_medium": 5,
+      "gaps_low": 1,
+      "conflicts": 0,
+      "words": 795
+    },
+    "alignment": {
+      "prose_vs_table": {
+        "checked": 0,
+        "mismatch": 0,
+        "method": "prose values are inserted from the same records as the table; a mismatch is impossible unless the renderer changes"
+      }
+    },
+    "checks": [
+      {
+        "code": "SW-HW-MISSING",
+        "severity": "high",
+        "detail": "材料中没有可核对的硬件信息（GPU 型号）",
+        "item": "",
+        "source": "",
+        "line": 0
+      },
+      {
+        "code": "SW-FW-VERSION-MISSING",
+        "severity": "high",
+        "detail": "材料中没有框架版本（PyTorch/torch）",
+        "item": "",
+        "source": "",
+        "line": 0
+      },
+      {
+        "code": "SW-PY-MISSING",
+        "severity": "medium",
+        "detail": "材料中没有 Python 版本",
+        "item": "",
+        "source": "",
+        "line": 0
+      },
+      {
+        "code": "SW-CUDA-MISSING",
+        "severity": "medium",
+        "detail": "材料中没有 CUDA 版本",
+        "item": "",
+        "source": "",
+        "line": 0
+      },
+      {
+        "code": "SW-SEED-MISSING",
+        "severity": "high",
+        "detail": "材料中没有随机种子，复跑无法保证同分布",
+        "item": "",
+        "source": "",
+        "line": 0
+      },
+      {
+        "code": "SW-REPEAT-MISSING",
+        "severity": "medium",
+        "detail": "材料中没有说明每组设置重复几次",
+        "item": "",
+        "source": "",
+        "line": 0
+      },
+      {
+        "code": "SW-DATASET-MISSING",
+        "severity": "high",
+        "detail": "材料中没有数据集说明",
+        "item": "",
+        "source": "",
+        "line": 0
+      },
+      {
+        "code": "SW-BASELINE-MISSING",
+        "severity": "medium",
+        "detail": "材料中没有基线或对照结果",
+        "item": "",
+        "source": "",
+        "line": 0
+      },
+      {
+        "code": "SW-CMD-MISSING",
+        "severity": "high",
+        "detail": "材料中没有可直接执行的复现命令",
+        "item": "",
+        "source": "",
+        "line": 0
+      },
+      {
+        "code": "SW-LIMIT-MISSING",
+        "severity": "medium",
+        "detail": "材料中没有作者给出的限制条件，本章只能按缺口推导",
+        "item": "",
+        "source": "",
+        "line": 0
+      },
+      {
+        "code": "SW-STEP-THIN",
+        "severity": "high",
+        "detail": "可还原的步骤只有 0 个，不足以覆盖方法流程",
+        "item": "",
+        "source": "",
+        "line": 0
+      },
+      {
+        "code": "SW-PAPER-TEXT-ONLY",
+        "severity": "low",
+        "detail": "paper.pdf 只作为核对来源登记，正文参数不从论文散文抽取；参数取值以配置、日志、代码为准",
+        "item": "paper.pdf",
+        "source": "",
+        "line": 0
+      },
+      {
+        "code": "SW-PARAM-ALIGNED",
+        "severity": "info",
+        "detail": "0 条参数记录跨材料取值一致",
+        "item": "",
+        "source": "",
+        "line": 0
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "path": "paper.pdf",
+      "kind": "paper",
+      "sha256": "1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a",
+      "chars": 59447
+    }
+  ],
+  "evidence": [],
+  "gaps": [
+    {
+      "code": "SW-HW-MISSING",
+      "severity": "high",
+      "item": "硬件（GPU 型号与数量）",
+      "why": "材料中没有可核对的硬件信息（GPU 型号）",
+      "question": "需要作者确认：训练与评测使用的 GPU 型号、数量与显存；缺此无法估计算力预算。",
+      "source": "",
+      "line": 0
+    },
+    {
+      "code": "SW-FW-VERSION-MISSING",
+      "severity": "high",
+      "item": "框架版本",
+      "why": "材料中没有框架版本（PyTorch/torch）",
+      "question": "需要作者确认：PyTorch（或所用框架）的精确版本号；不同版本默认算子实现不同。",
+      "source": "",
+      "line": 0
+    },
+    {
+      "code": "SW-PY-MISSING",
+      "severity": "medium",
+      "item": "Python 版本",
+      "why": "材料中没有 Python 版本",
+      "question": "需要作者确认：Python 版本，以及是否使用虚拟环境/conda 文件。",
+      "source": "",
+      "line": 0
+    },
+    {
+      "code": "SW-CUDA-MISSING",
+      "severity": "medium",
+      "item": "CUDA 版本",
+      "why": "材料中没有 CUDA 版本",
+      "question": "需要作者确认：CUDA/cuDNN 版本；影响可复现的算子与混合精度行为。",
+      "source": "",
+      "line": 0
+    },
+    {
+      "code": "SW-SEED-MISSING",
+      "severity": "high",
+      "item": "随机种子",
+      "why": "材料中没有随机种子，复跑无法保证同分布",
+      "question": "需要作者确认：随机种子取值与设置位置（脚本、配置还是命令行），以及是否固定 cudnn.deterministic。",
+      "source": "",
+      "line": 0
+    },
+    {
+      "code": "SW-REPEAT-MISSING",
+      "severity": "medium",
+      "item": "重复次数",
+      "why": "材料中没有说明每组设置重复几次",
+      "question": "需要作者确认：每组设置重复几次、报告均值还是单次最好结果。",
+      "source": "",
+      "line": 0
+    },
+    {
+      "code": "SW-DATASET-MISSING",
+      "severity": "high",
+      "item": "数据集说明",
+      "why": "材料中没有数据集说明",
+      "question": "需要作者确认：数据集名称、版本、规模与获取方式。",
+      "source": "",
+      "line": 0
+    },
+    {
+      "code": "SW-BASELINE-MISSING",
+      "severity": "medium",
+      "item": "基线结果",
+      "why": "材料中没有基线或对照结果",
+      "question": "需要作者确认：对照基线及其在相同数据与指标下的结果。",
+      "source": "",
+      "line": 0
+    },
+    {
+      "code": "SW-CMD-MISSING",
+      "severity": "high",
+      "item": "复现命令",
+      "why": "材料中没有可直接执行的复现命令",
+      "question": "需要作者确认：一条可执行的训练命令（含配置文件路径与输出目录）。",
+      "source": "",
+      "line": 0
+    },
+    {
+      "code": "SW-LIMIT-MISSING",
+      "severity": "medium",
+      "item": "限制条件",
+      "why": "材料中没有作者给出的限制条件，本章只能按缺口推导",
+      "question": "需要作者确认：该方法的失效场景（数据规模、分布偏移、硬件上限）与适用范围。",
+      "source": "",
+      "line": 0
+    },
+    {
+      "code": "SW-STEP-THIN",
+      "severity": "high",
+      "item": "方法步骤",
+      "why": "可还原的步骤只有 0 个，不足以覆盖方法流程",
+      "question": "需要作者确认：完整流程步骤（含数据准备、训练、评测三段）与每步输入输出。",
+      "source": "",
+      "line": 0
+    },
+    {
+      "code": "SW-PAPER-TEXT-ONLY",
+      "severity": "low",
+      "item": "论文只作核对（paper.pdf）",
+      "why": "paper.pdf 只作为核对来源登记，正文参数不从论文散文抽取；参数取值以配置、日志、代码为准",
+      "question": "需要作者确认：能否提供该论文对应的配置、日志或代码；只有论文正文时，参数取值无法核对。",
+      "source": "",
+      "line": 0
+    }
+  ],
+  "conflicts": [],
+  "uncertainty": [
+    {
+      "code": "SW-HW-MISSING",
+      "item": "硬件（GPU 型号与数量）",
+      "severity": "high"
+    },
+    {
+      "code": "SW-FW-VERSION-MISSING",
+      "item": "框架版本",
+      "severity": "high"
+    },
+    {
+      "code": "SW-PY-MISSING",
+      "item": "Python 版本",
+      "severity": "medium"
+    },
+    {
+      "code": "SW-CUDA-MISSING",
+      "item": "CUDA 版本",
+      "severity": "medium"
+    },
+    {
+      "code": "SW-SEED-MISSING",
+      "item": "随机种子",
+      "severity": "high"
+    },
+    {
+      "code": "SW-REPEAT-MISSING",
+      "item": "重复次数",
+      "severity": "medium"
+    },
+    {
+      "code": "SW-DATASET-MISSING",
+      "item": "数据集说明",
+      "severity": "high"
+    },
+    {
+      "code": "SW-BASELINE-MISSING",
+      "item": "基线结果",
+      "severity": "medium"
+    },
+    {
+      "code": "SW-CMD-MISSING",
+      "item": "复现命令",
+      "severity": "high"
+    },
+    {
+      "code": "SW-LIMIT-MISSING",
+      "item": "限制条件",
+      "severity": "medium"
+    },
+    {
+      "code": "SW-STEP-THIN",
+      "item": "方法步骤",
+      "severity": "high"
+    }
+  ],
+  "changes": [
+    {
+      "action": "generated",
+      "what": "methods_experiments.md",
+      "basis": "materials only; no external facts added"
+    },
+    {
+      "action": "generated",
+      "what": "params.csv",
+      "basis": "one row per extracted parameter, with source line"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "methods_experiments.md",
+      "kind": "draft"
+    },
+    {
+      "path": "params.csv",
+      "kind": "table"
+    },
+    {
+      "path": "evidence.jsonl",
+      "kind": "evidence"
+    },
+    {
+      "path": "gaps.md",
+      "kind": "open_items"
+    }
+  ],
+  "metadata": {
+    "tool": "method-writer",
+    "version": "1.0.0",
+    "generated_at": "",
+    "out_dir": "C:\\Users\\Mio\\Doubao\\chats\\2026-11-26\\new-chat\\method-writer\\examples\\evidence\\pdf-run"
+  }
+}

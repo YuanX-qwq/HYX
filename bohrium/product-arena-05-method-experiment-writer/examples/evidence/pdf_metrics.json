@@ -1,0 +1,16 @@
+{
+  "case_id": "EVID-PDF-01",
+  "status": "partial",
+  "sources": [
+    {
+      "path": "paper.pdf",
+      "chars": 59447,
+      "sha256": "1e0651b6810ecba3"
+    }
+  ],
+  "parameters": 0,
+  "evidence": 0,
+  "gaps": 12,
+  "wall_s": 0.58,
+  "note": "12-page arXiv 1512.03385 PDF used as a text-only source; not bundled (819 KB > 500 KB)."
+}

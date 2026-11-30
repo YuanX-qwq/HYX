@@ -1,0 +1,35 @@
+{
+  "demo": {
+    "status": "partial",
+    "sources": 4,
+    "steps": 5,
+    "parameters": 18,
+    "parameter_records": 27,
+    "evidence": 27,
+    "conflicts": 1,
+    "gaps": {
+      "high": 2,
+      "medium": 3,
+      "low": 0
+    },
+    "words": 1388,
+    "wall_s": 0.21
+  },
+  "complete": {
+    "status": "success",
+    "sources": 4,
+    "steps": 5,
+    "parameters": 18,
+    "parameter_records": 27,
+    "evidence": 29,
+    "conflicts": 0,
+    "gaps": {
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "words": 1067,
+    "wall_s": 0.21
+  },
+  "pdf": "partial"
+}

@@ -1,0 +1,15 @@
+{
+  "case_id": "EXAMPLE-WRITE09-01",
+  "task_id": "writing-09-method-experiments",
+  "title": "方法与实验章节：ImageNet 上的 ResNet-50 训练与评测",
+  "language": "zh",
+  "target": "methods_and_experiments",
+  "elements_required": ["steps", "setup", "parameters", "dataset", "baselines", "reproducibility", "limitations"],
+  "materials": [
+    "configs/train.yaml",
+    "code/train.py",
+    "logs/run.log",
+    "notes/experiment_notes.md"
+  ],
+  "note": "EXAMPLE ONLY. 四份材料是本题的接口示例，用于演示抽取、对齐与缺口标注；不是平台正式案例，其中的数值仅作示例。"
+}
