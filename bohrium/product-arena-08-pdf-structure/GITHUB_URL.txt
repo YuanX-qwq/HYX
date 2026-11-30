@@ -1,3 +1,3 @@
 https://github.com/YuanX-qwq/HYX
 SKILL.md
-本作品在同题公开仓库中的目录：pdf-literature-parser/（同题不同实现的公开镜像）。
+本作品在本仓库的目录：bohrium/product-arena-08-pdf-structure/

@@ -122,12 +122,11 @@ tables, or fewer than 3 sections. `tools/batch_check.py` prints `gates=pass` whe
 the entry file of this bundle (`SKILL.md`) on its second.
 
 - Repository: <https://github.com/YuanX-qwq/HYX> (public, opens without a login)
-- Same-challenge public mirror inside it: `pdf-literature-parser/` — an independent
-  implementation of this challenge, kept for reference; the code in **this** bundle is
-  `tools/*.py` and is the version the manifest points at.
-
-To mirror this exact bundle, copy `submission/` into
-`bohrium/product-arena-08-pdf-structure/` in that repository.
+- This bundle: <https://github.com/YuanX-qwq/HYX/tree/main/bohrium/product-arena-08-pdf-structure>
+  — the same files as this directory, committed as is.
+- Same-challenge sibling: `pdf-literature-parser/` — an independent implementation of
+  `product-arena-08-3027d350`, kept for comparison. The code graded here is
+  `tools/*.py` in this directory.
 
 ## Limits, stated on purpose
 
