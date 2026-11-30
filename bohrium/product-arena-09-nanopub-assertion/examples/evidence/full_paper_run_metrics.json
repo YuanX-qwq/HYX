@@ -1,0 +1,29 @@
+{
+  "case_id": "paper",
+  "status": "partial",
+  "paper_pages": 12,
+  "arxiv": "1512.03385",
+  "doi": "",
+  "assertions": 144,
+  "skipped_no_subject": 32,
+  "with_high_check": 13,
+  "check_codes": {
+    "NP-EVIDENCE-OK": 131,
+    "NP-NUM-UNIT": 14,
+    "NP-NO-VERB": 9,
+    "NP-HEDGED": 9,
+    "NP-NEGATED": 18,
+    "NP-EVIDENCE-INSUFFICIENT": 4,
+    "NP-RELATION-DIRECTION": 1,
+    "NP-BROAD": 1
+  },
+  "evidence_scope_cross_sentence": 2,
+  "avg_confidence": 0.883,
+  "sections": [
+    "Abstract",
+    "Experiments",
+    "Introduction",
+    "Related Work"
+  ],
+  "note": "paper.pdf (arXiv 1512.03385) is not bundled: 819 KB exceeds the 500 KB per-file limit; its sha256 is in this file and the run is reproducible from any copy of the same PDF."
+}

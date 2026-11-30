@@ -1,0 +1,8 @@
+== nanopub-assertion demo run ==
+input: examples/demo/paper_excerpt.txt (ResNet CVPR16, 2 pages, arXiv 1512.03385)
+exit code: 0   wall: 0.1s
+nanopub run: status=partial assertions=39 dropped_no_subject=10 high_check=5 trig_nanopubs=39
+full paper run: partial, 144 assertions, 32 fragments dropped, 0.3s
+check distribution (demo): {"NP-EVIDENCE-OK": 34, "NP-NUM-UNIT": 1, "NP-NO-VERB": 3, "NP-HEDGED": 4, "NP-NEGATED": 3, "NP-EVIDENCE-INSUFFICIENT": 2}
+exports: result.json, nanopubs.trig, nanopublications.csv, assertions.jsonl, audit.md
+selftest: {"ok": true, "assertions": 39, "with_high_check": 5, "status": "partial", "checks": 560}

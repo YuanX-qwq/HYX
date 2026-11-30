@@ -1,0 +1,176 @@
+{
+  "arm_version": "1.1",
+  "paper": {
+    "title": "Atomic assertion decomposition with evidence-bound nanopublications (Bohrium product-arena-09-0e8befd4)",
+    "authors": "single agent + skill",
+    "challenge_id": "product-arena-09-0e8befd4",
+    "year": 2026,
+    "target_claims": [
+      "each paragraph is split into clauses that can be judged one by one, not stored as one blob",
+      "every assertion carries the shortest quoted span that holds its subject, verb, object and numbers",
+      "the span has a page and a character range that resolve back into the source text",
+      "provenance reaches paper sha256, section, authors, year, DOI/arXiv for every assertion",
+      "exports are machine-readable: TriG with three nanopub graphs, plus CSV and JSONL",
+      "quality checks name their rule id, and unresolvable evidence lowers the status instead of being hidden"
+    ]
+  },
+  "entrypoint": "tools/nanopub.py",
+  "environment": {
+    "python_version": "3.11+",
+    "dependencies": "stdlib only; one of pymupdf / pdfminer.six / pypdf / poppler pdftotext for PDF input",
+    "estimated_runtime_minutes": 0.05,
+    "gpu_required": false,
+    "docker_image": "python:3.11-slim + poppler-utils",
+    "extra_packages": [
+      "poppler-utils"
+    ]
+  },
+  "execution": {
+    "ran_at": "2026-12-01T00:06:40+08:00",
+    "ran_by": "agent:doubao-work",
+    "wall_time_s": 0.1,
+    "exit_code": 0,
+    "log_path": "execution/run.log",
+    "case_id": "EXAMPLE-NANOPUB-01",
+    "artifacts": [
+      {
+        "id": "result-json",
+        "path": "examples/example_result.json",
+        "type": "data",
+        "format": "json",
+        "checksum_sha256": "be0e0f30779ca55197c4295bf99aa3f1f27cd0f287aa4996c0ff26c374c2ab29",
+        "bytes": 113286,
+        "note": "EXAMPLE-ONLY contract result of the bundled 2-page demo"
+      },
+      {
+        "id": "trig",
+        "path": "execution/results/demo/nanopubs.trig",
+        "type": "data",
+        "format": "other",
+        "checksum_sha256": "cdac7c78e956885f39a4c8f51d6fad5c8fc30d716589118497b6d8ecff736718",
+        "bytes": 82275,
+        "note": "TriG export of that demo run (assertion / provenance / pubinfo graphs)"
+      },
+      {
+        "id": "csv",
+        "path": "examples/demo/out/nanopublications.csv",
+        "type": "data",
+        "format": "csv",
+        "checksum_sha256": "137b98b63e08abc549dddae8115a460e3f4545a0873f42f2c1c30b4431f1f00c",
+        "bytes": 19773,
+        "note": "one row per assertion: triple, value, unit, page, char span"
+      },
+      {
+        "id": "jsonl",
+        "path": "examples/demo/out/assertions.jsonl",
+        "type": "data",
+        "format": "json",
+        "checksum_sha256": "8996bab9366cff25fe78abfa54cb9742c0b1f25e2ac4698673c679a919d5ba33",
+        "bytes": 36328,
+        "note": "streaming export: id + assertion + evidence"
+      },
+      {
+        "id": "audit-md",
+        "path": "examples/evidence/demo_audit.md",
+        "type": "data",
+        "format": "other",
+        "checksum_sha256": "38148d459ebb1e111aeeb67d74e57149a0db68864fe695b121c65df08b742b0d",
+        "bytes": 8680,
+        "note": "human audit table with relation, page, quote, confidence, check codes"
+      },
+      {
+        "id": "demo-metrics",
+        "path": "examples/evidence/demo_run_metrics.json",
+        "type": "metric",
+        "format": "json",
+        "checksum_sha256": "b13318307112a117a13a7f8575175b8b81bffb26d032ec7fc5943949b95dfc97",
+        "bytes": 286,
+        "note": "flat numbers of the demo run"
+      },
+      {
+        "id": "full-metrics",
+        "path": "examples/evidence/full_paper_run_metrics.json",
+        "type": "metric",
+        "format": "json",
+        "checksum_sha256": "1d170bf111395114e18b8a03a29ca53b30e2e450c44c7be848774be4792dd3e9",
+        "bytes": 776,
+        "note": "12-page ResNet run: counts, check distribution, confidence, dropped fragments"
+      },
+      {
+        "id": "selftest-log",
+        "path": "examples/evidence/selftest.log",
+        "type": "log",
+        "format": "txt",
+        "checksum_sha256": "302b56bc521b3056a2b13c42583667e9d92bb6f16fe71810aab570753d5e8055",
+        "bytes": 90,
+        "note": "contract assertions on the demo run"
+      },
+      {
+        "id": "run-log",
+        "path": "examples/evidence/run.log",
+        "type": "log",
+        "format": "txt",
+        "checksum_sha256": "437368f765c151b204fcb5a43a660fa326beca4b0602260121c3291a4f4c0c75",
+        "bytes": 645,
+        "note": "both runs and the export list"
+      }
+    ]
+  },
+  "expected_outputs": [
+    {
+      "name": "assertion and evidence metrics",
+      "type": "metric",
+      "produced_by": [
+        "demo-metrics",
+        "full-metrics"
+      ],
+      "comparison_method": "numeric_tolerance",
+      "expected_value": {
+        "demo_assertions": 39,
+        "demo_skipped_no_subject": 10,
+        "full_assertions": 144,
+        "full_skipped_no_subject": 32,
+        "trig_nanopubs": 39,
+        "selftest_passed": 560,
+        "full_conflicts": 0
+      },
+      "tolerance": 0
+    }
+  ],
+  "characterization": {
+    "path": "characterization.json"
+  },
+  "trace": {
+    "files": [
+      "trace/trace.jsonl"
+    ],
+    "step_count": 25
+  },
+  "skills_used": [
+    {
+      "skill_id": "nanopub-assertion",
+      "version": "1.0.0",
+      "parameters": {
+        "min_clause_chars": 60,
+        "scope_lookback_sentences": 2,
+        "max_files": 50
+      }
+    }
+  ],
+  "provenance": {
+    "created_by": "agent",
+    "platform": "bohrium-playground"
+  },
+  "data_sources": [
+    {
+      "name": "He et al., Deep Residual Learning for Image Recognition (arXiv 1512.03385), 2-page excerpt bundled; full PDF run used locally and not bundled",
+      "source_id": "resnet",
+      "license": "arXiv non-exclusive distribution licence"
+    },
+    {
+      "name": "Bohrium Playground challenge statement product-arena-09-0e8befd4",
+      "source_id": "challenge",
+      "url": "https://play.bohrium.com/challenge/product-arena-09-0e8befd4"
+    }
+  ]
+}

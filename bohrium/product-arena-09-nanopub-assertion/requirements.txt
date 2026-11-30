@@ -1,0 +1,1 @@
+# stdlib only; optional PDF backends: pymupdf / pdfminer.six / pypdf (any one), or poppler-utils (pdftotext)

@@ -1,0 +1,15 @@
+{
+  "assertions": 39,
+  "status": "partial",
+  "skipped_no_subject": 10,
+  "high_check": 5,
+  "checks": {
+    "NP-EVIDENCE-OK": 34,
+    "NP-NUM-UNIT": 1,
+    "NP-NO-VERB": 3,
+    "NP-HEDGED": 4,
+    "NP-NEGATED": 3,
+    "NP-EVIDENCE-INSUFFICIENT": 2
+  },
+  "wall_s": 0.1
+}

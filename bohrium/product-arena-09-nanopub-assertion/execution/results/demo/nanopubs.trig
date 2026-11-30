@@ -1,0 +1,1099 @@
+@prefix np: <http://www.nanopub.org/nschema#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix ex: <https://w3id.org/nanopub-skill/terms#> .
+
+
+<urn:nanopub:b2e93c189f27c29dfc3412ff99a746a7aa74d7d5e51362c8ebf79e3c3174fd72> {
+  <urn:nanopub:b2e93c189f27c29dfc3412ff99a746a7aa74d7d5e51362c8ebf79e3c3174fd72#assertion> {
+    <urn:entity:c930ae7490f1> ex:hasProperty <urn:entity:d1d4abf80a75> .
+    <urn:nanopub:b2e93c189f27c29dfc3412ff99a746a7aa74d7d5e51362c8ebf79e3c3174fd72#assertion> a np:Assertion ;
+      ex:text "Deeper neural networks are more difficult to train." ;
+      ex:polarity "positive" ;
+      ex:modality "asserted" .
+  }
+  <urn:nanopub:b2e93c189f27c29dfc3412ff99a746a7aa74d7d5e51362c8ebf79e3c3174fd72#provenance> {
+    <urn:nanopub:b2e93c189f27c29dfc3412ff99a746a7aa74d7d5e51362c8ebf79e3c3174fd72#assertion> prov:wasGeneratedBy <urn:nanopub:b2e93c189f27c29dfc3412ff99a746a7aa74d7d5e51362c8ebf79e3c3174fd72#activity> ;
+      prov:hadPrimarySource <urn:paper:sha256:a442ddf70a5b35dc> .
+    <urn:nanopub:b2e93c189f27c29dfc3412ff99a746a7aa74d7d5e51362c8ebf79e3c3174fd72#activity> prov:used <urn:paper:sha256:a442ddf70a5b35dc> ;
+      prov:atLocation "1" .
+    <urn:entity:c930ae7490f1> ex:evidenceQuote "Deeper neural networks are more difficult to train." ;
+      ex:page "1" ;
+      ex:charSpan "168-220" .
+  }
+  <urn:nanopub:b2e93c189f27c29dfc3412ff99a746a7aa74d7d5e51362c8ebf79e3c3174fd72#pubinfo> {
+    <urn:nanopub:b2e93c189f27c29dfc3412ff99a746a7aa74d7d5e51362c8ebf79e3c3174fd72> a np:Nanopublication ;
+      np:hasAssertion <urn:nanopub:b2e93c189f27c29dfc3412ff99a746a7aa74d7d5e51362c8ebf79e3c3174fd72#assertion> ;
+      np:hasProvenance <urn:nanopub:b2e93c189f27c29dfc3412ff99a746a7aa74d7d5e51362c8ebf79e3c3174fd72#provenance> ;
+      np:hasPublicationInfo <urn:nanopub:b2e93c189f27c29dfc3412ff99a746a7aa74d7d5e51362c8ebf79e3c3174fd72#pubinfo> .
+    <urn:nanopub:b2e93c189f27c29dfc3412ff99a746a7aa74d7d5e51362c8ebf79e3c3174fd72#pubinfo> pav:createdBy <https://w3id.org/nanopub-skill> ;
+      pav:createdOn "2026-11-30"^^xsd:date ;
+      dct:source <urn:paper:sha256:a442ddf70a5b35dc> .
+  }
+}
+
+<urn:nanopub:0e825fb6163616b2b81bdf0b91d737942eb9183aade1f79c643cc6e9587b1569> {
+  <urn:nanopub:0e825fb6163616b2b81bdf0b91d737942eb9183aade1f79c643cc6e9587b1569#assertion> {
+    <urn:entity:c2faa60b2f5c> ex:achieves <urn:entity:e26f3eecbb26> .
+    <urn:nanopub:0e825fb6163616b2b81bdf0b91d737942eb9183aade1f79c643cc6e9587b1569#assertion> a np:Assertion ;
+      ex:text "An ensemble of these residual nets achieves 3.57% error on the ImageNet test set." ;
+      ex:polarity "positive" ;
+      ex:modality "asserted" .
+  }
+  <urn:nanopub:0e825fb6163616b2b81bdf0b91d737942eb9183aade1f79c643cc6e9587b1569#provenance> {
+    <urn:nanopub:0e825fb6163616b2b81bdf0b91d737942eb9183aade1f79c643cc6e9587b1569#assertion> prov:wasGeneratedBy <urn:nanopub:0e825fb6163616b2b81bdf0b91d737942eb9183aade1f79c643cc6e9587b1569#activity> ;
+      prov:hadPrimarySource <urn:paper:sha256:a442ddf70a5b35dc> .
+    <urn:nanopub:0e825fb6163616b2b81bdf0b91d737942eb9183aade1f79c643cc6e9587b1569#activity> prov:used <urn:paper:sha256:a442ddf70a5b35dc> ;
+      prov:atLocation "1" .
+    <urn:entity:c2faa60b2f5c> ex:evidenceQuote "An ensemble of these residual nets achieves 3.57% error on the" ;
+      ex:page "1" ;
+      ex:charSpan "810-872" .
+  }
+  <urn:nanopub:0e825fb6163616b2b81bdf0b91d737942eb9183aade1f79c643cc6e9587b1569#pubinfo> {
+    <urn:nanopub:0e825fb6163616b2b81bdf0b91d737942eb9183aade1f79c643cc6e9587b1569> a np:Nanopublication ;
+      np:hasAssertion <urn:nanopub:0e825fb6163616b2b81bdf0b91d737942eb9183aade1f79c643cc6e9587b1569#assertion> ;
+      np:hasProvenance <urn:nanopub:0e825fb6163616b2b81bdf0b91d737942eb9183aade1f79c643cc6e9587b1569#provenance> ;
+      np:hasPublicationInfo <urn:nanopub:0e825fb6163616b2b81bdf0b91d737942eb9183aade1f79c643cc6e9587b1569#pubinfo> .
+    <urn:nanopub:0e825fb6163616b2b81bdf0b91d737942eb9183aade1f79c643cc6e9587b1569#pubinfo> pav:createdBy <https://w3id.org/nanopub-skill> ;
+      pav:createdOn "2026-11-30"^^xsd:date ;
+      dct:source <urn:paper:sha256:a442ddf70a5b35dc> .
+  }
+}
+
+<urn:nanopub:3c65d2e0ac0a479449ea7570965457554defd71f576c2d03ceb07b9f4fab11fc> {
+  <urn:nanopub:3c65d2e0ac0a479449ea7570965457554defd71f576c2d03ceb07b9f4fab11fc#assertion> {
+    <urn:entity:0bfe175ff478> ex:hasProperty <urn:entity:23ebc79c7d3f> .
+    <urn:nanopub:3c65d2e0ac0a479449ea7570965457554defd71f576c2d03ceb07b9f4fab11fc#assertion> a np:Assertion ;
+      ex:text "The depth of representations is of central importance for many visual recognition tasks." ;
+      ex:polarity "positive" ;
+      ex:modality "asserted" .
+  }
+  <urn:nanopub:3c65d2e0ac0a479449ea7570965457554defd71f576c2d03ceb07b9f4fab11fc#provenance> {
+    <urn:nanopub:3c65d2e0ac0a479449ea7570965457554defd71f576c2d03ceb07b9f4fab11fc#assertion> prov:wasGeneratedBy <urn:nanopub:3c65d2e0ac0a479449ea7570965457554defd71f576c2d03ceb07b9f4fab11fc#activity> ;
+      prov:hadPrimarySource <urn:paper:sha256:a442ddf70a5b35dc> .
+    <urn:nanopub:3c65d2e0ac0a479449ea7570965457554defd71f576c2d03ceb07b9f4fab11fc#activity> prov:used <urn:paper:sha256:a442ddf70a5b35dc> ;
+      prov:atLocation "1" .
+    <urn:entity:0bfe175ff478> ex:evidenceQuote "The depth of representations is of central importance for" ;
+      ex:page "1" ;
+      ex:charSpan "1024-1082" .
+  }
+  <urn:nanopub:3c65d2e0ac0a479449ea7570965457554defd71f576c2d03ceb07b9f4fab11fc#pubinfo> {
+    <urn:nanopub:3c65d2e0ac0a479449ea7570965457554defd71f576c2d03ceb07b9f4fab11fc> a np:Nanopublication ;
+      np:hasAssertion <urn:nanopub:3c65d2e0ac0a479449ea7570965457554defd71f576c2d03ceb07b9f4fab11fc#assertion> ;
+      np:hasProvenance <urn:nanopub:3c65d2e0ac0a479449ea7570965457554defd71f576c2d03ceb07b9f4fab11fc#provenance> ;
+      np:hasPublicationInfo <urn:nanopub:3c65d2e0ac0a479449ea7570965457554defd71f576c2d03ceb07b9f4fab11fc#pubinfo> .
+    <urn:nanopub:3c65d2e0ac0a479449ea7570965457554defd71f576c2d03ceb07b9f4fab11fc#pubinfo> pav:createdBy <https://w3id.org/nanopub-skill> ;
+      pav:createdOn "2026-11-30"^^xsd:date ;
+      dct:source <urn:paper:sha256:a442ddf70a5b35dc> .
+  }
+}
+
+<urn:nanopub:50acd7b29122c1d385ff7459d502771fa2a833f8aaa8f4df6768a9a09efd41f7> {
+  <urn:nanopub:50acd7b29122c1d385ff7459d502771fa2a833f8aaa8f4df6768a9a09efd41f7#assertion> {
+    <urn:entity:338add8a7f50> ex:hasProperty <urn:entity:de8cce45a2ee> .
+    <urn:nanopub:50acd7b29122c1d385ff7459d502771fa2a833f8aaa8f4df6768a9a09efd41f7#assertion> a np:Assertion ;
+      ex:text "Deep residual nets are foundations of our submissions to ILSVRC & COCO 2015 competitions1, where we also won the 1st places on the tasks of ImageNet detection, ImageNet localization, COCO detection, and COCO segmentation." ;
+      ex:polarity "positive" ;
+      ex:modality "asserted" .
+  }
+  <urn:nanopub:50acd7b29122c1d385ff7459d502771fa2a833f8aaa8f4df6768a9a09efd41f7#provenance> {
+    <urn:nanopub:50acd7b29122c1d385ff7459d502771fa2a833f8aaa8f4df6768a9a09efd41f7#assertion> prov:wasGeneratedBy <urn:nanopub:50acd7b29122c1d385ff7459d502771fa2a833f8aaa8f4df6768a9a09efd41f7#activity> ;
+      prov:hadPrimarySource <urn:paper:sha256:a442ddf70a5b35dc> .
+    <urn:nanopub:50acd7b29122c1d385ff7459d502771fa2a833f8aaa8f4df6768a9a09efd41f7#activity> prov:used <urn:paper:sha256:a442ddf70a5b35dc> ;
+      prov:atLocation "1" .
+    <urn:entity:338add8a7f50> ex:evidenceQuote "Deep residual nets are foundations of our submissions to ILSVRC & COCO 2015 competitions1" ;
+      ex:page "1" ;
+      ex:charSpan "1239-1328" .
+  }
+  <urn:nanopub:50acd7b29122c1d385ff7459d502771fa2a833f8aaa8f4df6768a9a09efd41f7#pubinfo> {
+    <urn:nanopub:50acd7b29122c1d385ff7459d502771fa2a833f8aaa8f4df6768a9a09efd41f7> a np:Nanopublication ;
+      np:hasAssertion <urn:nanopub:50acd7b29122c1d385ff7459d502771fa2a833f8aaa8f4df6768a9a09efd41f7#assertion> ;
+      np:hasProvenance <urn:nanopub:50acd7b29122c1d385ff7459d502771fa2a833f8aaa8f4df6768a9a09efd41f7#provenance> ;
+      np:hasPublicationInfo <urn:nanopub:50acd7b29122c1d385ff7459d502771fa2a833f8aaa8f4df6768a9a09efd41f7#pubinfo> .
+    <urn:nanopub:50acd7b29122c1d385ff7459d502771fa2a833f8aaa8f4df6768a9a09efd41f7#pubinfo> pav:createdBy <https://w3id.org/nanopub-skill> ;
+      pav:createdOn "2026-11-30"^^xsd:date ;
+      dct:source <urn:paper:sha256:a442ddf70a5b35dc> .
+  }
+}
+
+<urn:nanopub:5c38c258d0e8d54b1c4924e5b9ed637e30e364c8eccfc33abdbfe9c3f74f2989> {
+  <urn:nanopub:5c38c258d0e8d54b1c4924e5b9ed637e30e364c8eccfc33abdbfe9c3f74f2989#assertion> {
+    <urn:entity:a27966305526> ex:hasProperty <urn:entity:9ade4f06e1ae> .
+    <urn:nanopub:5c38c258d0e8d54b1c4924e5b9ed637e30e364c8eccfc33abdbfe9c3f74f2989#assertion> a np:Assertion ;
+      ex:text "Deep convolutional neural networks [22, 21] have led to a series of breakthroughs for image classification [21, 50, 40]." ;
+      ex:polarity "positive" ;
+      ex:modality "asserted" .
+  }
+  <urn:nanopub:5c38c258d0e8d54b1c4924e5b9ed637e30e364c8eccfc33abdbfe9c3f74f2989#provenance> {
+    <urn:nanopub:5c38c258d0e8d54b1c4924e5b9ed637e30e364c8eccfc33abdbfe9c3f74f2989#assertion> prov:wasGeneratedBy <urn:nanopub:5c38c258d0e8d54b1c4924e5b9ed637e30e364c8eccfc33abdbfe9c3f74f2989#activity> ;
+      prov:hadPrimarySource <urn:paper:sha256:a442ddf70a5b35dc> .
+    <urn:nanopub:5c38c258d0e8d54b1c4924e5b9ed637e30e364c8eccfc33abdbfe9c3f74f2989#activity> prov:used <urn:paper:sha256:a442ddf70a5b35dc> ;
+      prov:atLocation "1" .
+    <urn:entity:a27966305526> ex:evidenceQuote "Deep convolutional neural networks [22, 21] have led to a series of" ;
+      ex:page "1" ;
+      ex:charSpan "1477-1544" .
+  }
+  <urn:nanopub:5c38c258d0e8d54b1c4924e5b9ed637e30e364c8eccfc33abdbfe9c3f74f2989#pubinfo> {
+    <urn:nanopub:5c38c258d0e8d54b1c4924e5b9ed637e30e364c8eccfc33abdbfe9c3f74f2989> a np:Nanopublication ;
+      np:hasAssertion <urn:nanopub:5c38c258d0e8d54b1c4924e5b9ed637e30e364c8eccfc33abdbfe9c3f74f2989#assertion> ;
+      np:hasProvenance <urn:nanopub:5c38c258d0e8d54b1c4924e5b9ed637e30e364c8eccfc33abdbfe9c3f74f2989#provenance> ;
+      np:hasPublicationInfo <urn:nanopub:5c38c258d0e8d54b1c4924e5b9ed637e30e364c8eccfc33abdbfe9c3f74f2989#pubinfo> .
+    <urn:nanopub:5c38c258d0e8d54b1c4924e5b9ed637e30e364c8eccfc33abdbfe9c3f74f2989#pubinfo> pav:createdBy <https://w3id.org/nanopub-skill> ;
+      pav:createdOn "2026-11-30"^^xsd:date ;
+      dct:source <urn:paper:sha256:a442ddf70a5b35dc> .
+  }
+}
+
+<urn:nanopub:a9c958d5129fe5ee3c5ae4c622b73be095e36e21197d22e63d960bfa54c05e58> {
+  <urn:nanopub:a9c958d5129fe5ee3c5ae4c622b73be095e36e21197d22e63d960bfa54c05e58#assertion> {
+    <urn:entity:18539cc51e0d> ex:relatedTo <urn:entity:29e1814c4724> .
+    <urn:nanopub:a9c958d5129fe5ee3c5ae4c622b73be095e36e21197d22e63d960bfa54c05e58#assertion> a np:Assertion ;
+      ex:text "Deep networks naturally integrate low/mid/highlevel features [50] and classifiers in an end-to-end multilayer fashion, and the “levels” of features can be enriched by the number of stacked layers (depth)." ;
+      ex:polarity "positive" ;
+      ex:modality "asserted" .
+  }
+  <urn:nanopub:a9c958d5129fe5ee3c5ae4c622b73be095e36e21197d22e63d960bfa54c05e58#provenance> {
+    <urn:nanopub:a9c958d5129fe5ee3c5ae4c622b73be095e36e21197d22e63d960bfa54c05e58#assertion> prov:wasGeneratedBy <urn:nanopub:a9c958d5129fe5ee3c5ae4c622b73be095e36e21197d22e63d960bfa54c05e58#activity> ;
+      prov:hadPrimarySource <urn:paper:sha256:a442ddf70a5b35dc> .
+    <urn:nanopub:a9c958d5129fe5ee3c5ae4c622b73be095e36e21197d22e63d960bfa54c05e58#activity> prov:used <urn:paper:sha256:a442ddf70a5b35dc> ;
+      prov:atLocation "1" .
+    <urn:entity:18539cc51e0d> ex:evidenceQuote "Deep networks naturally integrate low/mid/highlevel features [50] and classifiers in an end-to-end multilayer fashion, and the “levels” of features can be enriched by the number of stacked layers (depth)" ;
+      ex:page "1" ;
+      ex:charSpan "1598-1801" .
+  }
+  <urn:nanopub:a9c958d5129fe5ee3c5ae4c622b73be095e36e21197d22e63d960bfa54c05e58#pubinfo> {
+    <urn:nanopub:a9c958d5129fe5ee3c5ae4c622b73be095e36e21197d22e63d960bfa54c05e58> a np:Nanopublication ;
+      np:hasAssertion <urn:nanopub:a9c958d5129fe5ee3c5ae4c622b73be095e36e21197d22e63d960bfa54c05e58#assertion> ;
+      np:hasProvenance <urn:nanopub:a9c958d5129fe5ee3c5ae4c622b73be095e36e21197d22e63d960bfa54c05e58#provenance> ;
+      np:hasPublicationInfo <urn:nanopub:a9c958d5129fe5ee3c5ae4c622b73be095e36e21197d22e63d960bfa54c05e58#pubinfo> .
+    <urn:nanopub:a9c958d5129fe5ee3c5ae4c622b73be095e36e21197d22e63d960bfa54c05e58#pubinfo> pav:createdBy <https://w3id.org/nanopub-skill> ;
+      pav:createdOn "2026-11-30"^^xsd:date ;
+      dct:source <urn:paper:sha256:a442ddf70a5b35dc> .
+  }
+}
+
+<urn:nanopub:964fec8606401a1a0b6c76176be455744bb1092b537333e64e82dd1f897ea1df> {
+  <urn:nanopub:964fec8606401a1a0b6c76176be455744bb1092b537333e64e82dd1f897ea1df#assertion> {
+    <urn:entity:c6825fa085c2> ex:hasProperty <urn:entity:9611a1f1cdfa> .
+    <urn:nanopub:964fec8606401a1a0b6c76176be455744bb1092b537333e64e82dd1f897ea1df#assertion> a np:Assertion ;
+      ex:text "The deeper network has higher training error" ;
+      ex:polarity "positive" ;
+      ex:modality "asserted" .
+  }
+  <urn:nanopub:964fec8606401a1a0b6c76176be455744bb1092b537333e64e82dd1f897ea1df#provenance> {
+    <urn:nanopub:964fec8606401a1a0b6c76176be455744bb1092b537333e64e82dd1f897ea1df#assertion> prov:wasGeneratedBy <urn:nanopub:964fec8606401a1a0b6c76176be455744bb1092b537333e64e82dd1f897ea1df#activity> ;
+      prov:hadPrimarySource <urn:paper:sha256:a442ddf70a5b35dc> .
+    <urn:nanopub:964fec8606401a1a0b6c76176be455744bb1092b537333e64e82dd1f897ea1df#activity> prov:used <urn:paper:sha256:a442ddf70a5b35dc> ;
+      prov:atLocation "1" .
+    <urn:entity:c6825fa085c2> ex:evidenceQuote "deeper network has higher training error" ;
+      ex:page "1" ;
+      ex:charSpan "2486-2526" .
+  }
+  <urn:nanopub:964fec8606401a1a0b6c76176be455744bb1092b537333e64e82dd1f897ea1df#pubinfo> {
+    <urn:nanopub:964fec8606401a1a0b6c76176be455744bb1092b537333e64e82dd1f897ea1df> a np:Nanopublication ;
+      np:hasAssertion <urn:nanopub:964fec8606401a1a0b6c76176be455744bb1092b537333e64e82dd1f897ea1df#assertion> ;
+      np:hasProvenance <urn:nanopub:964fec8606401a1a0b6c76176be455744bb1092b537333e64e82dd1f897ea1df#provenance> ;
+      np:hasPublicationInfo <urn:nanopub:964fec8606401a1a0b6c76176be455744bb1092b537333e64e82dd1f897ea1df#pubinfo> .
+    <urn:nanopub:964fec8606401a1a0b6c76176be455744bb1092b537333e64e82dd1f897ea1df#pubinfo> pav:createdBy <https://w3id.org/nanopub-skill> ;
+      pav:createdOn "2026-11-30"^^xsd:date ;
+      dct:source <urn:paper:sha256:a442ddf70a5b35dc> .
+  }
+}
+
+<urn:nanopub:ecad27f0145f64ee0ec352adb30ca5cb51473d699da4146d1b0e45138e926bb3> {
+  <urn:nanopub:ecad27f0145f64ee0ec352adb30ca5cb51473d699da4146d1b0e45138e926bb3#assertion> {
+    <urn:entity:12e65d68bffe> ex:hasProperty <urn:entity:113400368855> .
+    <urn:nanopub:ecad27f0145f64ee0ec352adb30ca5cb51473d699da4146d1b0e45138e926bb3#assertion> a np:Assertion ;
+      ex:text "Similar phenomena on ImageNet is presented in Fig. 4. greatly benefited from very deep models." ;
+      ex:polarity "positive" ;
+      ex:modality "asserted" .
+  }
+  <urn:nanopub:ecad27f0145f64ee0ec352adb30ca5cb51473d699da4146d1b0e45138e926bb3#provenance> {
+    <urn:nanopub:ecad27f0145f64ee0ec352adb30ca5cb51473d699da4146d1b0e45138e926bb3#assertion> prov:wasGeneratedBy <urn:nanopub:ecad27f0145f64ee0ec352adb30ca5cb51473d699da4146d1b0e45138e926bb3#activity> ;
+      prov:hadPrimarySource <urn:paper:sha256:a442ddf70a5b35dc> .
+    <urn:nanopub:ecad27f0145f64ee0ec352adb30ca5cb51473d699da4146d1b0e45138e926bb3#activity> prov:used <urn:paper:sha256:a442ddf70a5b35dc> ;
+      prov:atLocation "1" .
+    <urn:entity:12e65d68bffe> ex:evidenceQuote "Similar phenomena on ImageNet is presented in Fig. 4." ;
+      ex:page "1" ;
+      ex:charSpan "2549-2602" .
+  }
+  <urn:nanopub:ecad27f0145f64ee0ec352adb30ca5cb51473d699da4146d1b0e45138e926bb3#pubinfo> {
+    <urn:nanopub:ecad27f0145f64ee0ec352adb30ca5cb51473d699da4146d1b0e45138e926bb3> a np:Nanopublication ;
+      np:hasAssertion <urn:nanopub:ecad27f0145f64ee0ec352adb30ca5cb51473d699da4146d1b0e45138e926bb3#assertion> ;
+      np:hasProvenance <urn:nanopub:ecad27f0145f64ee0ec352adb30ca5cb51473d699da4146d1b0e45138e926bb3#provenance> ;
+      np:hasPublicationInfo <urn:nanopub:ecad27f0145f64ee0ec352adb30ca5cb51473d699da4146d1b0e45138e926bb3#pubinfo> .
+    <urn:nanopub:ecad27f0145f64ee0ec352adb30ca5cb51473d699da4146d1b0e45138e926bb3#pubinfo> pav:createdBy <https://w3id.org/nanopub-skill> ;
+      pav:createdOn "2026-11-30"^^xsd:date ;
+      dct:source <urn:paper:sha256:a442ddf70a5b35dc> .
+  }
+}
+
+<urn:nanopub:6121a55b3fcfdcc6f0042c75edd19ae1516e9d1e02de1fbe1efdc04b3f01d837> {
+  <urn:nanopub:6121a55b3fcfdcc6f0042c75edd19ae1516e9d1e02de1fbe1efdc04b3f01d837#assertion> {
+    <urn:entity:aaedd02b0a54> ex:hasProperty <urn:entity:acacc7782b54> .
+    <urn:nanopub:6121a55b3fcfdcc6f0042c75edd19ae1516e9d1e02de1fbe1efdc04b3f01d837#assertion> a np:Assertion ;
+      ex:text "Driven by the significance of depth, a question arises: Is learning better networks as easy as stacking more layers?" ;
+      ex:polarity "positive" ;
+      ex:modality "asserted" .
+  }
+  <urn:nanopub:6121a55b3fcfdcc6f0042c75edd19ae1516e9d1e02de1fbe1efdc04b3f01d837#provenance> {
+    <urn:nanopub:6121a55b3fcfdcc6f0042c75edd19ae1516e9d1e02de1fbe1efdc04b3f01d837#assertion> prov:wasGeneratedBy <urn:nanopub:6121a55b3fcfdcc6f0042c75edd19ae1516e9d1e02de1fbe1efdc04b3f01d837#activity> ;
+      prov:hadPrimarySource <urn:paper:sha256:a442ddf70a5b35dc> .
+    <urn:nanopub:6121a55b3fcfdcc6f0042c75edd19ae1516e9d1e02de1fbe1efdc04b3f01d837#activity> prov:used <urn:paper:sha256:a442ddf70a5b35dc> ;
+      prov:atLocation "1" .
+    <urn:entity:aaedd02b0a54> ex:evidenceQuote "a question arises: Is learning better" ;
+      ex:page "1" ;
+      ex:charSpan "2681-2718" .
+  }
+  <urn:nanopub:6121a55b3fcfdcc6f0042c75edd19ae1516e9d1e02de1fbe1efdc04b3f01d837#pubinfo> {
+    <urn:nanopub:6121a55b3fcfdcc6f0042c75edd19ae1516e9d1e02de1fbe1efdc04b3f01d837> a np:Nanopublication ;
+      np:hasAssertion <urn:nanopub:6121a55b3fcfdcc6f0042c75edd19ae1516e9d1e02de1fbe1efdc04b3f01d837#assertion> ;
+      np:hasProvenance <urn:nanopub:6121a55b3fcfdcc6f0042c75edd19ae1516e9d1e02de1fbe1efdc04b3f01d837#provenance> ;
+      np:hasPublicationInfo <urn:nanopub:6121a55b3fcfdcc6f0042c75edd19ae1516e9d1e02de1fbe1efdc04b3f01d837#pubinfo> .
+    <urn:nanopub:6121a55b3fcfdcc6f0042c75edd19ae1516e9d1e02de1fbe1efdc04b3f01d837#pubinfo> pav:createdBy <https://w3id.org/nanopub-skill> ;
+      pav:createdOn "2026-11-30"^^xsd:date ;
+      dct:source <urn:paper:sha256:a442ddf70a5b35dc> .
+  }
+}
+
+<urn:nanopub:6ada60bfd37d8c06254934178dc268514749b8b57c86a64c86f1b8188efe5d55> {
+  <urn:nanopub:6ada60bfd37d8c06254934178dc268514749b8b57c86a64c86f1b8188efe5d55#assertion> {
+    <urn:entity:90b41d3532eb> ex:hasProperty <urn:entity:a3edc9b44ede> .
+    <urn:nanopub:6ada60bfd37d8c06254934178dc268514749b8b57c86a64c86f1b8188efe5d55#assertion> a np:Assertion ;
+      ex:text "An obstacle to answering this question was the notorious problem of vanishing/exploding gradients [1, 9], which hamper convergence from the beginning." ;
+      ex:polarity "positive" ;
+      ex:modality "asserted" .
+  }
+  <urn:nanopub:6ada60bfd37d8c06254934178dc268514749b8b57c86a64c86f1b8188efe5d55#provenance> {
+    <urn:nanopub:6ada60bfd37d8c06254934178dc268514749b8b57c86a64c86f1b8188efe5d55#assertion> prov:wasGeneratedBy <urn:nanopub:6ada60bfd37d8c06254934178dc268514749b8b57c86a64c86f1b8188efe5d55#activity> ;
+      prov:hadPrimarySource <urn:paper:sha256:a442ddf70a5b35dc> .
+    <urn:nanopub:6ada60bfd37d8c06254934178dc268514749b8b57c86a64c86f1b8188efe5d55#activity> prov:used <urn:paper:sha256:a442ddf70a5b35dc> ;
+      prov:atLocation "1" .
+    <urn:entity:90b41d3532eb> ex:evidenceQuote "An obstacle to answering this question was the notorious problem of vanishing/exploding gradients [1, 9], which hamper" ;
+      ex:page "1" ;
+      ex:charSpan "2761-2879" .
+  }
+  <urn:nanopub:6ada60bfd37d8c06254934178dc268514749b8b57c86a64c86f1b8188efe5d55#pubinfo> {
+    <urn:nanopub:6ada60bfd37d8c06254934178dc268514749b8b57c86a64c86f1b8188efe5d55> a np:Nanopublication ;
+      np:hasAssertion <urn:nanopub:6ada60bfd37d8c06254934178dc268514749b8b57c86a64c86f1b8188efe5d55#assertion> ;
+      np:hasProvenance <urn:nanopub:6ada60bfd37d8c06254934178dc268514749b8b57c86a64c86f1b8188efe5d55#provenance> ;
+      np:hasPublicationInfo <urn:nanopub:6ada60bfd37d8c06254934178dc268514749b8b57c86a64c86f1b8188efe5d55#pubinfo> .
+    <urn:nanopub:6ada60bfd37d8c06254934178dc268514749b8b57c86a64c86f1b8188efe5d55#pubinfo> pav:createdBy <https://w3id.org/nanopub-skill> ;
+      pav:createdOn "2026-11-30"^^xsd:date ;
+      dct:source <urn:paper:sha256:a442ddf70a5b35dc> .
+  }
+}
+
+<urn:nanopub:4e55ff021de4a9f49eb7c3f2f1ee5e3e6f3e191a8cf2333a29fc0f1af94a1afa> {
+  <urn:nanopub:4e55ff021de4a9f49eb7c3f2f1ee5e3e6f3e191a8cf2333a29fc0f1af94a1afa#assertion> {
+    <urn:entity:12d176b394f4> ex:hasProperty <urn:entity:04e6debc9656> .
+    <urn:nanopub:4e55ff021de4a9f49eb7c3f2f1ee5e3e6f3e191a8cf2333a29fc0f1af94a1afa#assertion> a np:Assertion ;
+      ex:text "When deeper networks are able to start converging, a degradation problem has been exposed: with the network depth increasing, accuracy gets saturated (which might be unsurprising) and then degrades rapidly." ;
+      ex:polarity "positive" ;
+      ex:modality "tentative" .
+  }
+  <urn:nanopub:4e55ff021de4a9f49eb7c3f2f1ee5e3e6f3e191a8cf2333a29fc0f1af94a1afa#provenance> {
+    <urn:nanopub:4e55ff021de4a9f49eb7c3f2f1ee5e3e6f3e191a8cf2333a29fc0f1af94a1afa#assertion> prov:wasGeneratedBy <urn:nanopub:4e55ff021de4a9f49eb7c3f2f1ee5e3e6f3e191a8cf2333a29fc0f1af94a1afa#activity> ;
+      prov:hadPrimarySource <urn:paper:sha256:a442ddf70a5b35dc> .
+    <urn:nanopub:4e55ff021de4a9f49eb7c3f2f1ee5e3e6f3e191a8cf2333a29fc0f1af94a1afa#activity> prov:used <urn:paper:sha256:a442ddf70a5b35dc> ;
+      prov:atLocation "1" .
+    <urn:entity:12d176b394f4> ex:evidenceQuote "converging, a degradation problem has been exposed: with the network depth" ;
+      ex:page "1" ;
+      ex:charSpan "3217-3291" .
+  }
+  <urn:nanopub:4e55ff021de4a9f49eb7c3f2f1ee5e3e6f3e191a8cf2333a29fc0f1af94a1afa#pubinfo> {
+    <urn:nanopub:4e55ff021de4a9f49eb7c3f2f1ee5e3e6f3e191a8cf2333a29fc0f1af94a1afa> a np:Nanopublication ;
+      np:hasAssertion <urn:nanopub:4e55ff021de4a9f49eb7c3f2f1ee5e3e6f3e191a8cf2333a29fc0f1af94a1afa#assertion> ;
+      np:hasProvenance <urn:nanopub:4e55ff021de4a9f49eb7c3f2f1ee5e3e6f3e191a8cf2333a29fc0f1af94a1afa#provenance> ;
+      np:hasPublicationInfo <urn:nanopub:4e55ff021de4a9f49eb7c3f2f1ee5e3e6f3e191a8cf2333a29fc0f1af94a1afa#pubinfo> .
+    <urn:nanopub:4e55ff021de4a9f49eb7c3f2f1ee5e3e6f3e191a8cf2333a29fc0f1af94a1afa#pubinfo> pav:createdBy <https://w3id.org/nanopub-skill> ;
+      pav:createdOn "2026-11-30"^^xsd:date ;
+      dct:source <urn:paper:sha256:a442ddf70a5b35dc> .
+  }
+}
+
+<urn:nanopub:751d7b816062879a97f953a5bf44e7bba99ec4511b389acf28743f178a650b78> {
+  <urn:nanopub:751d7b816062879a97f953a5bf44e7bba99ec4511b389acf28743f178a650b78#assertion> {
+    <urn:entity:770334a5b41a> ex:hasProperty <urn:entity:0b8004479099> .
+    <urn:nanopub:751d7b816062879a97f953a5bf44e7bba99ec4511b389acf28743f178a650b78#assertion> a np:Assertion ;
+      ex:text "Unexpectedly, such degradation is not caused by overfitting, and adding more layers to a suitably deep model leads to higher training error, as reported in [11, 42] and thoroughly verified by our experiments." ;
+      ex:polarity "negative" ;
+      ex:modality "asserted" .
+  }
+  <urn:nanopub:751d7b816062879a97f953a5bf44e7bba99ec4511b389acf28743f178a650b78#provenance> {
+    <urn:nanopub:751d7b816062879a97f953a5bf44e7bba99ec4511b389acf28743f178a650b78#assertion> prov:wasGeneratedBy <urn:nanopub:751d7b816062879a97f953a5bf44e7bba99ec4511b389acf28743f178a650b78#activity> ;
+      prov:hadPrimarySource <urn:paper:sha256:a442ddf70a5b35dc> .
+    <urn:nanopub:751d7b816062879a97f953a5bf44e7bba99ec4511b389acf28743f178a650b78#activity> prov:used <urn:paper:sha256:a442ddf70a5b35dc> ;
+      prov:atLocation "1" .
+    <urn:entity:770334a5b41a> ex:evidenceQuote "Unexpectedly, such degradation is not caused by overfitting, and adding more layers to a suitably deep model leads to higher training error, as reported in [11, 42] and thoroughly" ;
+      ex:page "1" ;
+      ex:charSpan "3385-3564" .
+  }
+  <urn:nanopub:751d7b816062879a97f953a5bf44e7bba99ec4511b389acf28743f178a650b78#pubinfo> {
+    <urn:nanopub:751d7b816062879a97f953a5bf44e7bba99ec4511b389acf28743f178a650b78> a np:Nanopublication ;
+      np:hasAssertion <urn:nanopub:751d7b816062879a97f953a5bf44e7bba99ec4511b389acf28743f178a650b78#assertion> ;
+      np:hasProvenance <urn:nanopub:751d7b816062879a97f953a5bf44e7bba99ec4511b389acf28743f178a650b78#provenance> ;
+      np:hasPublicationInfo <urn:nanopub:751d7b816062879a97f953a5bf44e7bba99ec4511b389acf28743f178a650b78#pubinfo> .
+    <urn:nanopub:751d7b816062879a97f953a5bf44e7bba99ec4511b389acf28743f178a650b78#pubinfo> pav:createdBy <https://w3id.org/nanopub-skill> ;
+      pav:createdOn "2026-11-30"^^xsd:date ;
+      dct:source <urn:paper:sha256:a442ddf70a5b35dc> .
+  }
+}
+
+<urn:nanopub:0360b0e4b2fa82c5016193e5cb2b02e3fb034af0b9143022c63a3965211d1f45> {
+  <urn:nanopub:0360b0e4b2fa82c5016193e5cb2b02e3fb034af0b9143022c63a3965211d1f45#assertion> {
+    <urn:entity:54570859724d> ex:reports <urn:entity:unknown> .
+    <urn:nanopub:0360b0e4b2fa82c5016193e5cb2b02e3fb034af0b9143022c63a3965211d1f45#assertion> a np:Assertion ;
+      ex:text "The degradation (of training accuracy) indicates" ;
+      ex:polarity "positive" ;
+      ex:modality "tentative" .
+  }
+  <urn:nanopub:0360b0e4b2fa82c5016193e5cb2b02e3fb034af0b9143022c63a3965211d1f45#provenance> {
+    <urn:nanopub:0360b0e4b2fa82c5016193e5cb2b02e3fb034af0b9143022c63a3965211d1f45#assertion> prov:wasGeneratedBy <urn:nanopub:0360b0e4b2fa82c5016193e5cb2b02e3fb034af0b9143022c63a3965211d1f45#activity> ;
+      prov:hadPrimarySource <urn:paper:sha256:a442ddf70a5b35dc> .
+    <urn:nanopub:0360b0e4b2fa82c5016193e5cb2b02e3fb034af0b9143022c63a3965211d1f45#activity> prov:used <urn:paper:sha256:a442ddf70a5b35dc> ;
+      prov:atLocation "1" .
+    <urn:entity:54570859724d> ex:evidenceQuote "degradation (of training accuracy)" ;
+      ex:page "1" ;
+      ex:charSpan "3630-3664" .
+  }
+  <urn:nanopub:0360b0e4b2fa82c5016193e5cb2b02e3fb034af0b9143022c63a3965211d1f45#pubinfo> {
+    <urn:nanopub:0360b0e4b2fa82c5016193e5cb2b02e3fb034af0b9143022c63a3965211d1f45> a np:Nanopublication ;
+      np:hasAssertion <urn:nanopub:0360b0e4b2fa82c5016193e5cb2b02e3fb034af0b9143022c63a3965211d1f45#assertion> ;
+      np:hasProvenance <urn:nanopub:0360b0e4b2fa82c5016193e5cb2b02e3fb034af0b9143022c63a3965211d1f45#provenance> ;
+      np:hasPublicationInfo <urn:nanopub:0360b0e4b2fa82c5016193e5cb2b02e3fb034af0b9143022c63a3965211d1f45#pubinfo> .
+    <urn:nanopub:0360b0e4b2fa82c5016193e5cb2b02e3fb034af0b9143022c63a3965211d1f45#pubinfo> pav:createdBy <https://w3id.org/nanopub-skill> ;
+      pav:createdOn "2026-11-30"^^xsd:date ;
+      dct:source <urn:paper:sha256:a442ddf70a5b35dc> .
+  }
+}
+
+<urn:nanopub:4e5fbc6d6b055c79d8654bcd2d12d1681cd2dd9e8111b8206468e3b8f70d74f3> {
+  <urn:nanopub:4e5fbc6d6b055c79d8654bcd2d12d1681cd2dd9e8111b8206468e3b8f70d74f3#assertion> {
+    <urn:entity:18937c056627> ex:hasProperty <urn:entity:5db4227bb5e0> .
+    <urn:nanopub:4e5fbc6d6b055c79d8654bcd2d12d1681cd2dd9e8111b8206468e3b8f70d74f3#assertion> a np:Assertion ;
+      ex:text "There exists a solution by construction to the deeper model: the added layers are identity mapping" ;
+      ex:polarity "positive" ;
+      ex:modality "asserted" .
+  }
+  <urn:nanopub:4e5fbc6d6b055c79d8654bcd2d12d1681cd2dd9e8111b8206468e3b8f70d74f3#provenance> {
+    <urn:nanopub:4e5fbc6d6b055c79d8654bcd2d12d1681cd2dd9e8111b8206468e3b8f70d74f3#assertion> prov:wasGeneratedBy <urn:nanopub:4e5fbc6d6b055c79d8654bcd2d12d1681cd2dd9e8111b8206468e3b8f70d74f3#activity> ;
+      prov:hadPrimarySource <urn:paper:sha256:a442ddf70a5b35dc> .
+    <urn:nanopub:4e5fbc6d6b055c79d8654bcd2d12d1681cd2dd9e8111b8206468e3b8f70d74f3#activity> prov:used <urn:paper:sha256:a442ddf70a5b35dc> ;
+      prov:atLocation "1" .
+    <urn:entity:18937c056627> ex:evidenceQuote "There exists a solution by construction to the deeper model: the added layers are identity mappin" ;
+      ex:page "1" ;
+      ex:charSpan "3827-3924" .
+  }
+  <urn:nanopub:4e5fbc6d6b055c79d8654bcd2d12d1681cd2dd9e8111b8206468e3b8f70d74f3#pubinfo> {
+    <urn:nanopub:4e5fbc6d6b055c79d8654bcd2d12d1681cd2dd9e8111b8206468e3b8f70d74f3> a np:Nanopublication ;
+      np:hasAssertion <urn:nanopub:4e5fbc6d6b055c79d8654bcd2d12d1681cd2dd9e8111b8206468e3b8f70d74f3#assertion> ;
+      np:hasProvenance <urn:nanopub:4e5fbc6d6b055c79d8654bcd2d12d1681cd2dd9e8111b8206468e3b8f70d74f3#provenance> ;
+      np:hasPublicationInfo <urn:nanopub:4e5fbc6d6b055c79d8654bcd2d12d1681cd2dd9e8111b8206468e3b8f70d74f3#pubinfo> .
+    <urn:nanopub:4e5fbc6d6b055c79d8654bcd2d12d1681cd2dd9e8111b8206468e3b8f70d74f3#pubinfo> pav:createdBy <https://w3id.org/nanopub-skill> ;
+      pav:createdOn "2026-11-30"^^xsd:date ;
+      dct:source <urn:paper:sha256:a442ddf70a5b35dc> .
+  }
+}
+
+<urn:nanopub:619005d471b8db00c3c07f7084311e5c70c2a9165ee3c534518d1910848d58df> {
+  <urn:nanopub:619005d471b8db00c3c07f7084311e5c70c2a9165ee3c534518d1910848d58df#assertion> {
+    <urn:entity:f544b308ad3b> ex:reports <urn:entity:548c640a4dee> .
+    <urn:nanopub:619005d471b8db00c3c07f7084311e5c70c2a9165ee3c534518d1910848d58df#assertion> a np:Assertion ;
+      ex:text "The existence of this constructed solution indicates that a deeper model should produce no higher training error than its shallower counterpart." ;
+      ex:polarity "negative" ;
+      ex:modality "tentative" .
+  }
+  <urn:nanopub:619005d471b8db00c3c07f7084311e5c70c2a9165ee3c534518d1910848d58df#provenance> {
+    <urn:nanopub:619005d471b8db00c3c07f7084311e5c70c2a9165ee3c534518d1910848d58df#assertion> prov:wasGeneratedBy <urn:nanopub:619005d471b8db00c3c07f7084311e5c70c2a9165ee3c534518d1910848d58df#activity> ;
+      prov:hadPrimarySource <urn:paper:sha256:a442ddf70a5b35dc> .
+    <urn:nanopub:619005d471b8db00c3c07f7084311e5c70c2a9165ee3c534518d1910848d58df#activity> prov:used <urn:paper:sha256:a442ddf70a5b35dc> ;
+      prov:atLocation "1" .
+    <urn:entity:f544b308ad3b> ex:evidenceQuote "The existence of this constructed solution indicates that a deeper model should" ;
+      ex:page "1" ;
+      ex:charSpan "3993-4072" .
+  }
+  <urn:nanopub:619005d471b8db00c3c07f7084311e5c70c2a9165ee3c534518d1910848d58df#pubinfo> {
+    <urn:nanopub:619005d471b8db00c3c07f7084311e5c70c2a9165ee3c534518d1910848d58df> a np:Nanopublication ;
+      np:hasAssertion <urn:nanopub:619005d471b8db00c3c07f7084311e5c70c2a9165ee3c534518d1910848d58df#assertion> ;
+      np:hasProvenance <urn:nanopub:619005d471b8db00c3c07f7084311e5c70c2a9165ee3c534518d1910848d58df#provenance> ;
+      np:hasPublicationInfo <urn:nanopub:619005d471b8db00c3c07f7084311e5c70c2a9165ee3c534518d1910848d58df#pubinfo> .
+    <urn:nanopub:619005d471b8db00c3c07f7084311e5c70c2a9165ee3c534518d1910848d58df#pubinfo> pav:createdBy <https://w3id.org/nanopub-skill> ;
+      pav:createdOn "2026-11-30"^^xsd:date ;
+      dct:source <urn:paper:sha256:a442ddf70a5b35dc> .
+  }
+}
+
+<urn:nanopub:05b8b44ac9016d4725a14e51993f5d14a66069fce0a1c5ee1b6b14cbb312e0a0> {
+  <urn:nanopub:05b8b44ac9016d4725a14e51993f5d14a66069fce0a1c5ee1b6b14cbb312e0a0#assertion> {
+    <urn:entity:7a8eaec23dcd> ex:hasProperty <urn:entity:a73ae4722886> .
+    <urn:nanopub:05b8b44ac9016d4725a14e51993f5d14a66069fce0a1c5ee1b6b14cbb312e0a0#assertion> a np:Assertion ;
+      ex:text "Residual learning: a building block. are comparably good or better than the constructed solution (or unable to do so in feasible time)." ;
+      ex:polarity "positive" ;
+      ex:modality "asserted" .
+  }
+  <urn:nanopub:05b8b44ac9016d4725a14e51993f5d14a66069fce0a1c5ee1b6b14cbb312e0a0#provenance> {
+    <urn:nanopub:05b8b44ac9016d4725a14e51993f5d14a66069fce0a1c5ee1b6b14cbb312e0a0#assertion> prov:wasGeneratedBy <urn:nanopub:05b8b44ac9016d4725a14e51993f5d14a66069fce0a1c5ee1b6b14cbb312e0a0#activity> ;
+      prov:hadPrimarySource <urn:paper:sha256:a442ddf70a5b35dc> .
+    <urn:nanopub:05b8b44ac9016d4725a14e51993f5d14a66069fce0a1c5ee1b6b14cbb312e0a0#activity> prov:used <urn:paper:sha256:a442ddf70a5b35dc> ;
+      prov:atLocation "1" .
+    <urn:entity:7a8eaec23dcd> ex:evidenceQuote "Residual learning: a building block. are comparably good or better" ;
+      ex:page "1" ;
+      ex:charSpan "4342-4408" .
+  }
+  <urn:nanopub:05b8b44ac9016d4725a14e51993f5d14a66069fce0a1c5ee1b6b14cbb312e0a0#pubinfo> {
+    <urn:nanopub:05b8b44ac9016d4725a14e51993f5d14a66069fce0a1c5ee1b6b14cbb312e0a0> a np:Nanopublication ;
+      np:hasAssertion <urn:nanopub:05b8b44ac9016d4725a14e51993f5d14a66069fce0a1c5ee1b6b14cbb312e0a0#assertion> ;
+      np:hasProvenance <urn:nanopub:05b8b44ac9016d4725a14e51993f5d14a66069fce0a1c5ee1b6b14cbb312e0a0#provenance> ;
+      np:hasPublicationInfo <urn:nanopub:05b8b44ac9016d4725a14e51993f5d14a66069fce0a1c5ee1b6b14cbb312e0a0#pubinfo> .
+    <urn:nanopub:05b8b44ac9016d4725a14e51993f5d14a66069fce0a1c5ee1b6b14cbb312e0a0#pubinfo> pav:createdBy <https://w3id.org/nanopub-skill> ;
+      pav:createdOn "2026-11-30"^^xsd:date ;
+      dct:source <urn:paper:sha256:a442ddf70a5b35dc> .
+  }
+}
+
+<urn:nanopub:5c52b1cce5bdce30653913dccd31e2df4ee11accf2ac91986233ba919c179ded> {
+  <urn:nanopub:5c52b1cce5bdce30653913dccd31e2df4ee11accf2ac91986233ba919c179ded#assertion> {
+    <urn:entity:e9b828b839fa> ex:hasProperty <urn:entity:bb9edcaa26e3> .
+    <urn:nanopub:5c52b1cce5bdce30653913dccd31e2df4ee11accf2ac91986233ba919c179ded#assertion> a np:Assertion ;
+      ex:text "The original mapping is recast into F(x)+x." ;
+      ex:polarity "positive" ;
+      ex:modality "asserted" .
+  }
+  <urn:nanopub:5c52b1cce5bdce30653913dccd31e2df4ee11accf2ac91986233ba919c179ded#provenance> {
+    <urn:nanopub:5c52b1cce5bdce30653913dccd31e2df4ee11accf2ac91986233ba919c179ded#assertion> prov:wasGeneratedBy <urn:nanopub:5c52b1cce5bdce30653913dccd31e2df4ee11accf2ac91986233ba919c179ded#activity> ;
+      prov:hadPrimarySource <urn:paper:sha256:a442ddf70a5b35dc> .
+    <urn:nanopub:5c52b1cce5bdce30653913dccd31e2df4ee11accf2ac91986233ba919c179ded#activity> prov:used <urn:paper:sha256:a442ddf70a5b35dc> ;
+      prov:atLocation "1" .
+    <urn:entity:e9b828b839fa> ex:evidenceQuote "original mapping is recast" ;
+      ex:page "1" ;
+      ex:charSpan "4857-4883" .
+  }
+  <urn:nanopub:5c52b1cce5bdce30653913dccd31e2df4ee11accf2ac91986233ba919c179ded#pubinfo> {
+    <urn:nanopub:5c52b1cce5bdce30653913dccd31e2df4ee11accf2ac91986233ba919c179ded> a np:Nanopublication ;
+      np:hasAssertion <urn:nanopub:5c52b1cce5bdce30653913dccd31e2df4ee11accf2ac91986233ba919c179ded#assertion> ;
+      np:hasProvenance <urn:nanopub:5c52b1cce5bdce30653913dccd31e2df4ee11accf2ac91986233ba919c179ded#provenance> ;
+      np:hasPublicationInfo <urn:nanopub:5c52b1cce5bdce30653913dccd31e2df4ee11accf2ac91986233ba919c179ded#pubinfo> .
+    <urn:nanopub:5c52b1cce5bdce30653913dccd31e2df4ee11accf2ac91986233ba919c179ded#pubinfo> pav:createdBy <https://w3id.org/nanopub-skill> ;
+      pav:createdOn "2026-11-30"^^xsd:date ;
+      dct:source <urn:paper:sha256:a442ddf70a5b35dc> .
+  }
+}
+
+<urn:nanopub:d569cdb705836e462232f033db97e0f1e11e10ed6e7e520d39ddb0e861fed277> {
+  <urn:nanopub:d569cdb705836e462232f033db97e0f1e11e10ed6e7e520d39ddb0e861fed277#assertion> {
+    <urn:entity:a59c3803f5be> ex:hasProperty <urn:entity:f884a0cb7640> .
+    <urn:nanopub:d569cdb705836e462232f033db97e0f1e11e10ed6e7e520d39ddb0e861fed277#assertion> a np:Assertion ;
+      ex:text "To the extreme, if an identity mapping were optimal, it would be easier to push the residual to zero than to fit an identity mapping by a stack of nonlinear layers." ;
+      ex:polarity "positive" ;
+      ex:modality "asserted" .
+  }
+  <urn:nanopub:d569cdb705836e462232f033db97e0f1e11e10ed6e7e520d39ddb0e861fed277#provenance> {
+    <urn:nanopub:d569cdb705836e462232f033db97e0f1e11e10ed6e7e520d39ddb0e861fed277#assertion> prov:wasGeneratedBy <urn:nanopub:d569cdb705836e462232f033db97e0f1e11e10ed6e7e520d39ddb0e861fed277#activity> ;
+      prov:hadPrimarySource <urn:paper:sha256:a442ddf70a5b35dc> .
+    <urn:nanopub:d569cdb705836e462232f033db97e0f1e11e10ed6e7e520d39ddb0e861fed277#activity> prov:used <urn:paper:sha256:a442ddf70a5b35dc> ;
+      prov:atLocation "1" .
+    <urn:entity:a59c3803f5be> ex:evidenceQuote "extreme, if an identity mapping were optimal, it would" ;
+      ex:page "1" ;
+      ex:charSpan "5023-5077" .
+  }
+  <urn:nanopub:d569cdb705836e462232f033db97e0f1e11e10ed6e7e520d39ddb0e861fed277#pubinfo> {
+    <urn:nanopub:d569cdb705836e462232f033db97e0f1e11e10ed6e7e520d39ddb0e861fed277> a np:Nanopublication ;
+      np:hasAssertion <urn:nanopub:d569cdb705836e462232f033db97e0f1e11e10ed6e7e520d39ddb0e861fed277#assertion> ;
+      np:hasProvenance <urn:nanopub:d569cdb705836e462232f033db97e0f1e11e10ed6e7e520d39ddb0e861fed277#provenance> ;
+      np:hasPublicationInfo <urn:nanopub:d569cdb705836e462232f033db97e0f1e11e10ed6e7e520d39ddb0e861fed277#pubinfo> .
+    <urn:nanopub:d569cdb705836e462232f033db97e0f1e11e10ed6e7e520d39ddb0e861fed277#pubinfo> pav:createdBy <https://w3id.org/nanopub-skill> ;
+      pav:createdOn "2026-11-30"^^xsd:date ;
+      dct:source <urn:paper:sha256:a442ddf70a5b35dc> .
+  }
+}
+
+<urn:nanopub:05bfa945adf2073575740dfbe4727cc4f28ce77cccdec5efcd738e9d97995757> {
+  <urn:nanopub:05bfa945adf2073575740dfbe4727cc4f28ce77cccdec5efcd738e9d97995757#assertion> {
+    <urn:entity:a5912530f6a6> ex:relatedTo <urn:entity:7d55ae4032e7> .
+    <urn:nanopub:05bfa945adf2073575740dfbe4727cc4f28ce77cccdec5efcd738e9d97995757#assertion> a np:Assertion ;
+      ex:text "The formulation of F(x)+x can be realized by feedforward neural networks with “shortcut connections” (Fig. 2)." ;
+      ex:polarity "positive" ;
+      ex:modality "asserted" .
+  }
+  <urn:nanopub:05bfa945adf2073575740dfbe4727cc4f28ce77cccdec5efcd738e9d97995757#provenance> {
+    <urn:nanopub:05bfa945adf2073575740dfbe4727cc4f28ce77cccdec5efcd738e9d97995757#assertion> prov:wasGeneratedBy <urn:nanopub:05bfa945adf2073575740dfbe4727cc4f28ce77cccdec5efcd738e9d97995757#activity> ;
+      prov:hadPrimarySource <urn:paper:sha256:a442ddf70a5b35dc> .
+    <urn:nanopub:05bfa945adf2073575740dfbe4727cc4f28ce77cccdec5efcd738e9d97995757#activity> prov:used <urn:paper:sha256:a442ddf70a5b35dc> ;
+      prov:atLocation "1" .
+    <urn:entity:a5912530f6a6> ex:evidenceQuote "The formulation of F(x)+x can be realized by feedforward neural networks with “shortcut connections” (Fig. 2)" ;
+      ex:page "1" ;
+      ex:charSpan "5181-5290" .
+  }
+  <urn:nanopub:05bfa945adf2073575740dfbe4727cc4f28ce77cccdec5efcd738e9d97995757#pubinfo> {
+    <urn:nanopub:05bfa945adf2073575740dfbe4727cc4f28ce77cccdec5efcd738e9d97995757> a np:Nanopublication ;
+      np:hasAssertion <urn:nanopub:05bfa945adf2073575740dfbe4727cc4f28ce77cccdec5efcd738e9d97995757#assertion> ;
+      np:hasProvenance <urn:nanopub:05bfa945adf2073575740dfbe4727cc4f28ce77cccdec5efcd738e9d97995757#provenance> ;
+      np:hasPublicationInfo <urn:nanopub:05bfa945adf2073575740dfbe4727cc4f28ce77cccdec5efcd738e9d97995757#pubinfo> .
+    <urn:nanopub:05bfa945adf2073575740dfbe4727cc4f28ce77cccdec5efcd738e9d97995757#pubinfo> pav:createdBy <https://w3id.org/nanopub-skill> ;
+      pav:createdOn "2026-11-30"^^xsd:date ;
+      dct:source <urn:paper:sha256:a442ddf70a5b35dc> .
+  }
+}
+
+<urn:nanopub:f3b13630d34ae3437ef3acf233b54ac80fb179a91b7aa74cc4fee85dd53d0c35> {
+  <urn:nanopub:f3b13630d34ae3437ef3acf233b54ac80fb179a91b7aa74cc4fee85dd53d0c35#assertion> {
+    <urn:entity:03fc70ae0f65> ex:hasProperty <urn:entity:fc4e7f812b01> .
+    <urn:nanopub:f3b13630d34ae3437ef3acf233b54ac80fb179a91b7aa74cc4fee85dd53d0c35#assertion> a np:Assertion ;
+      ex:text "Shortcut connections [2, 34, 49] are those skipping one or more layers." ;
+      ex:polarity "positive" ;
+      ex:modality "asserted" .
+  }
+  <urn:nanopub:f3b13630d34ae3437ef3acf233b54ac80fb179a91b7aa74cc4fee85dd53d0c35#provenance> {
+    <urn:nanopub:f3b13630d34ae3437ef3acf233b54ac80fb179a91b7aa74cc4fee85dd53d0c35#assertion> prov:wasGeneratedBy <urn:nanopub:f3b13630d34ae3437ef3acf233b54ac80fb179a91b7aa74cc4fee85dd53d0c35#activity> ;
+      prov:hadPrimarySource <urn:paper:sha256:a442ddf70a5b35dc> .
+    <urn:nanopub:f3b13630d34ae3437ef3acf233b54ac80fb179a91b7aa74cc4fee85dd53d0c35#activity> prov:used <urn:paper:sha256:a442ddf70a5b35dc> ;
+      prov:atLocation "1" .
+    <urn:entity:03fc70ae0f65> ex:evidenceQuote "Shortcut connections [2, 34, 49] are those skipping one or more" ;
+      ex:page "1" ;
+      ex:charSpan "5292-5355" .
+  }
+  <urn:nanopub:f3b13630d34ae3437ef3acf233b54ac80fb179a91b7aa74cc4fee85dd53d0c35#pubinfo> {
+    <urn:nanopub:f3b13630d34ae3437ef3acf233b54ac80fb179a91b7aa74cc4fee85dd53d0c35> a np:Nanopublication ;
+      np:hasAssertion <urn:nanopub:f3b13630d34ae3437ef3acf233b54ac80fb179a91b7aa74cc4fee85dd53d0c35#assertion> ;
+      np:hasProvenance <urn:nanopub:f3b13630d34ae3437ef3acf233b54ac80fb179a91b7aa74cc4fee85dd53d0c35#provenance> ;
+      np:hasPublicationInfo <urn:nanopub:f3b13630d34ae3437ef3acf233b54ac80fb179a91b7aa74cc4fee85dd53d0c35#pubinfo> .
+    <urn:nanopub:f3b13630d34ae3437ef3acf233b54ac80fb179a91b7aa74cc4fee85dd53d0c35#pubinfo> pav:createdBy <https://w3id.org/nanopub-skill> ;
+      pav:createdOn "2026-11-30"^^xsd:date ;
+      dct:source <urn:paper:sha256:a442ddf70a5b35dc> .
+  }
+}
+
+<urn:nanopub:b5398b7593420dc97cb727d9c6439c5297242cf8ad158a424fb42ca1803f967a> {
+  <urn:nanopub:b5398b7593420dc97cb727d9c6439c5297242cf8ad158a424fb42ca1803f967a#assertion> {
+    <urn:entity:3c8081b5b4c8> ex:hasProperty <urn:entity:4025d9fad1fc> .
+    <urn:nanopub:b5398b7593420dc97cb727d9c6439c5297242cf8ad158a424fb42ca1803f967a#assertion> a np:Assertion ;
+      ex:text "In our case, the shortcut connections simply perform identity mapping, and their outputs are added to the outputs of the stacked layers (Fig. 2)." ;
+      ex:polarity "positive" ;
+      ex:modality "asserted" .
+  }
+  <urn:nanopub:b5398b7593420dc97cb727d9c6439c5297242cf8ad158a424fb42ca1803f967a#provenance> {
+    <urn:nanopub:b5398b7593420dc97cb727d9c6439c5297242cf8ad158a424fb42ca1803f967a#assertion> prov:wasGeneratedBy <urn:nanopub:b5398b7593420dc97cb727d9c6439c5297242cf8ad158a424fb42ca1803f967a#activity> ;
+      prov:hadPrimarySource <urn:paper:sha256:a442ddf70a5b35dc> .
+    <urn:nanopub:b5398b7593420dc97cb727d9c6439c5297242cf8ad158a424fb42ca1803f967a#activity> prov:used <urn:paper:sha256:a442ddf70a5b35dc> ;
+      prov:atLocation "1" .
+    <urn:entity:3c8081b5b4c8> ex:evidenceQuote "the shortcut connections simply perform identity mapping, and their outputs are added to the outputs of the stacked layers (Fig. 2)" ;
+      ex:page "1" ;
+      ex:charSpan "5377-5508" .
+  }
+  <urn:nanopub:b5398b7593420dc97cb727d9c6439c5297242cf8ad158a424fb42ca1803f967a#pubinfo> {
+    <urn:nanopub:b5398b7593420dc97cb727d9c6439c5297242cf8ad158a424fb42ca1803f967a> a np:Nanopublication ;
+      np:hasAssertion <urn:nanopub:b5398b7593420dc97cb727d9c6439c5297242cf8ad158a424fb42ca1803f967a#assertion> ;
+      np:hasProvenance <urn:nanopub:b5398b7593420dc97cb727d9c6439c5297242cf8ad158a424fb42ca1803f967a#provenance> ;
+      np:hasPublicationInfo <urn:nanopub:b5398b7593420dc97cb727d9c6439c5297242cf8ad158a424fb42ca1803f967a#pubinfo> .
+    <urn:nanopub:b5398b7593420dc97cb727d9c6439c5297242cf8ad158a424fb42ca1803f967a#pubinfo> pav:createdBy <https://w3id.org/nanopub-skill> ;
+      pav:createdOn "2026-11-30"^^xsd:date ;
+      dct:source <urn:paper:sha256:a442ddf70a5b35dc> .
+  }
+}
+
+<urn:nanopub:610d1587fc8659f7e60d9a153775cbed8a9bacbe1c26a971ef62640d03fddd40> {
+  <urn:nanopub:610d1587fc8659f7e60d9a153775cbed8a9bacbe1c26a971ef62640d03fddd40#assertion> {
+    <urn:entity:b47d43df39ff> ex:trains <urn:entity:87c7e542309e> .
+    <urn:nanopub:610d1587fc8659f7e60d9a153775cbed8a9bacbe1c26a971ef62640d03fddd40#assertion> a np:Assertion ;
+      ex:text "The entire network can still be trained end-to-end by SGD with backpropagation" ;
+      ex:polarity "positive" ;
+      ex:modality "asserted" .
+  }
+  <urn:nanopub:610d1587fc8659f7e60d9a153775cbed8a9bacbe1c26a971ef62640d03fddd40#provenance> {
+    <urn:nanopub:610d1587fc8659f7e60d9a153775cbed8a9bacbe1c26a971ef62640d03fddd40#assertion> prov:wasGeneratedBy <urn:nanopub:610d1587fc8659f7e60d9a153775cbed8a9bacbe1c26a971ef62640d03fddd40#activity> ;
+      prov:hadPrimarySource <urn:paper:sha256:a442ddf70a5b35dc> .
+    <urn:nanopub:610d1587fc8659f7e60d9a153775cbed8a9bacbe1c26a971ef62640d03fddd40#activity> prov:used <urn:paper:sha256:a442ddf70a5b35dc> ;
+      prov:atLocation "1" .
+    <urn:entity:b47d43df39ff> ex:evidenceQuote "The entire network can still be trained end-to-end by SGD" ;
+      ex:page "1" ;
+      ex:charSpan "5598-5655" .
+  }
+  <urn:nanopub:610d1587fc8659f7e60d9a153775cbed8a9bacbe1c26a971ef62640d03fddd40#pubinfo> {
+    <urn:nanopub:610d1587fc8659f7e60d9a153775cbed8a9bacbe1c26a971ef62640d03fddd40> a np:Nanopublication ;
+      np:hasAssertion <urn:nanopub:610d1587fc8659f7e60d9a153775cbed8a9bacbe1c26a971ef62640d03fddd40#assertion> ;
+      np:hasProvenance <urn:nanopub:610d1587fc8659f7e60d9a153775cbed8a9bacbe1c26a971ef62640d03fddd40#provenance> ;
+      np:hasPublicationInfo <urn:nanopub:610d1587fc8659f7e60d9a153775cbed8a9bacbe1c26a971ef62640d03fddd40#pubinfo> .
+    <urn:nanopub:610d1587fc8659f7e60d9a153775cbed8a9bacbe1c26a971ef62640d03fddd40#pubinfo> pav:createdBy <https://w3id.org/nanopub-skill> ;
+      pav:createdOn "2026-11-30"^^xsd:date ;
+      dct:source <urn:paper:sha256:a442ddf70a5b35dc> .
+  }
+}
+
+<urn:nanopub:6cabe150a935202745cd1916c987ba04bfdef51966e20a0ddc579d6e2ab9e227> {
+  <urn:nanopub:6cabe150a935202745cd1916c987ba04bfdef51966e20a0ddc579d6e2ab9e227#assertion> {
+    <urn:entity:f0632fe53714> ex:hasProperty <urn:entity:61f0874594dd> .
+    <urn:nanopub:6cabe150a935202745cd1916c987ba04bfdef51966e20a0ddc579d6e2ab9e227#assertion> a np:Assertion ;
+      ex:text "Similar phenomena are also shown on the CIFAR-10 set [20], suggesting" ;
+      ex:polarity "positive" ;
+      ex:modality "tentative" .
+  }
+  <urn:nanopub:6cabe150a935202745cd1916c987ba04bfdef51966e20a0ddc579d6e2ab9e227#provenance> {
+    <urn:nanopub:6cabe150a935202745cd1916c987ba04bfdef51966e20a0ddc579d6e2ab9e227#assertion> prov:wasGeneratedBy <urn:nanopub:6cabe150a935202745cd1916c987ba04bfdef51966e20a0ddc579d6e2ab9e227#activity> ;
+      prov:hadPrimarySource <urn:paper:sha256:a442ddf70a5b35dc> .
+    <urn:nanopub:6cabe150a935202745cd1916c987ba04bfdef51966e20a0ddc579d6e2ab9e227#activity> prov:used <urn:paper:sha256:a442ddf70a5b35dc> ;
+      prov:atLocation "1" .
+    <urn:entity:f0632fe53714> ex:evidenceQuote "Similar phenomena are also shown on the CIFAR-10 set [20]" ;
+      ex:page "1" ;
+      ex:charSpan "6230-6288" .
+  }
+  <urn:nanopub:6cabe150a935202745cd1916c987ba04bfdef51966e20a0ddc579d6e2ab9e227#pubinfo> {
+    <urn:nanopub:6cabe150a935202745cd1916c987ba04bfdef51966e20a0ddc579d6e2ab9e227> a np:Nanopublication ;
+      np:hasAssertion <urn:nanopub:6cabe150a935202745cd1916c987ba04bfdef51966e20a0ddc579d6e2ab9e227#assertion> ;
+      np:hasProvenance <urn:nanopub:6cabe150a935202745cd1916c987ba04bfdef51966e20a0ddc579d6e2ab9e227#provenance> ;
+      np:hasPublicationInfo <urn:nanopub:6cabe150a935202745cd1916c987ba04bfdef51966e20a0ddc579d6e2ab9e227#pubinfo> .
+    <urn:nanopub:6cabe150a935202745cd1916c987ba04bfdef51966e20a0ddc579d6e2ab9e227#pubinfo> pav:createdBy <https://w3id.org/nanopub-skill> ;
+      pav:createdOn "2026-11-30"^^xsd:date ;
+      dct:source <urn:paper:sha256:a442ddf70a5b35dc> .
+  }
+}
+
+<urn:nanopub:985c32518e1f69e2c89f0b0ff7570fc47c5d8275fd6722d57c92b4312a8e005a> {
+  <urn:nanopub:985c32518e1f69e2c89f0b0ff7570fc47c5d8275fd6722d57c92b4312a8e005a#assertion> {
+    <urn:entity:56069df46e7a> ex:hasProperty <urn:entity:1fb69695ccca> .
+    <urn:nanopub:985c32518e1f69e2c89f0b0ff7570fc47c5d8275fd6722d57c92b4312a8e005a#assertion> a np:Assertion ;
+      ex:text "Our 152layer residual net is the deepest network ever presented on ImageNet, while still having lower complexity than VGG nets [41]." ;
+      ex:polarity "positive" ;
+      ex:modality "asserted" .
+  }
+  <urn:nanopub:985c32518e1f69e2c89f0b0ff7570fc47c5d8275fd6722d57c92b4312a8e005a#provenance> {
+    <urn:nanopub:985c32518e1f69e2c89f0b0ff7570fc47c5d8275fd6722d57c92b4312a8e005a#assertion> prov:wasGeneratedBy <urn:nanopub:985c32518e1f69e2c89f0b0ff7570fc47c5d8275fd6722d57c92b4312a8e005a#activity> ;
+      prov:hadPrimarySource <urn:paper:sha256:a442ddf70a5b35dc> .
+    <urn:nanopub:985c32518e1f69e2c89f0b0ff7570fc47c5d8275fd6722d57c92b4312a8e005a#activity> prov:used <urn:paper:sha256:a442ddf70a5b35dc> ;
+      prov:atLocation "1" .
+    <urn:entity:56069df46e7a> ex:evidenceQuote "Our 152layer residual net is the deepest network ever presented on ImageNet, while still having lower complexity than VGG nets [41]" ;
+      ex:page "1" ;
+      ex:charSpan "6634-6765" .
+  }
+  <urn:nanopub:985c32518e1f69e2c89f0b0ff7570fc47c5d8275fd6722d57c92b4312a8e005a#pubinfo> {
+    <urn:nanopub:985c32518e1f69e2c89f0b0ff7570fc47c5d8275fd6722d57c92b4312a8e005a> a np:Nanopublication ;
+      np:hasAssertion <urn:nanopub:985c32518e1f69e2c89f0b0ff7570fc47c5d8275fd6722d57c92b4312a8e005a#assertion> ;
+      np:hasProvenance <urn:nanopub:985c32518e1f69e2c89f0b0ff7570fc47c5d8275fd6722d57c92b4312a8e005a#provenance> ;
+      np:hasPublicationInfo <urn:nanopub:985c32518e1f69e2c89f0b0ff7570fc47c5d8275fd6722d57c92b4312a8e005a#pubinfo> .
+    <urn:nanopub:985c32518e1f69e2c89f0b0ff7570fc47c5d8275fd6722d57c92b4312a8e005a#pubinfo> pav:createdBy <https://w3id.org/nanopub-skill> ;
+      pav:createdOn "2026-11-30"^^xsd:date ;
+      dct:source <urn:paper:sha256:a442ddf70a5b35dc> .
+  }
+}
+
+<urn:nanopub:3614511b3a5f92a5a2c887836fef6957cafd269421d134ef570959024c9c5461> {
+  <urn:nanopub:3614511b3a5f92a5a2c887836fef6957cafd269421d134ef570959024c9c5461#assertion> {
+    <urn:entity:2e772ef99fa3> ex:hasProperty <urn:entity:8f390d77d22f> .
+    <urn:nanopub:3614511b3a5f92a5a2c887836fef6957cafd269421d134ef570959024c9c5461#assertion> a np:Assertion ;
+      ex:text "Our ensemble has 3.57% top-5 error on the ImageNet test set, and won the 1st place in the ILSVRC 2015 classification competition." ;
+      ex:polarity "positive" ;
+      ex:modality "asserted" .
+  }
+  <urn:nanopub:3614511b3a5f92a5a2c887836fef6957cafd269421d134ef570959024c9c5461#provenance> {
+    <urn:nanopub:3614511b3a5f92a5a2c887836fef6957cafd269421d134ef570959024c9c5461#assertion> prov:wasGeneratedBy <urn:nanopub:3614511b3a5f92a5a2c887836fef6957cafd269421d134ef570959024c9c5461#activity> ;
+      prov:hadPrimarySource <urn:paper:sha256:a442ddf70a5b35dc> .
+    <urn:nanopub:3614511b3a5f92a5a2c887836fef6957cafd269421d134ef570959024c9c5461#activity> prov:used <urn:paper:sha256:a442ddf70a5b35dc> ;
+      prov:atLocation "1" .
+    <urn:entity:2e772ef99fa3> ex:evidenceQuote "ensemble has 3.57% top-5" ;
+      ex:page "1" ;
+      ex:charSpan "6771-6795" .
+  }
+  <urn:nanopub:3614511b3a5f92a5a2c887836fef6957cafd269421d134ef570959024c9c5461#pubinfo> {
+    <urn:nanopub:3614511b3a5f92a5a2c887836fef6957cafd269421d134ef570959024c9c5461> a np:Nanopublication ;
+      np:hasAssertion <urn:nanopub:3614511b3a5f92a5a2c887836fef6957cafd269421d134ef570959024c9c5461#assertion> ;
+      np:hasProvenance <urn:nanopub:3614511b3a5f92a5a2c887836fef6957cafd269421d134ef570959024c9c5461#provenance> ;
+      np:hasPublicationInfo <urn:nanopub:3614511b3a5f92a5a2c887836fef6957cafd269421d134ef570959024c9c5461#pubinfo> .
+    <urn:nanopub:3614511b3a5f92a5a2c887836fef6957cafd269421d134ef570959024c9c5461#pubinfo> pav:createdBy <https://w3id.org/nanopub-skill> ;
+      pav:createdOn "2026-11-30"^^xsd:date ;
+      dct:source <urn:paper:sha256:a442ddf70a5b35dc> .
+  }
+}
+
+<urn:nanopub:0f1ec8ff41796dfbbe4edb86fd760ae6c6e5cadb74ff0de61dee82238693d3d4> {
+  <urn:nanopub:0f1ec8ff41796dfbbe4edb86fd760ae6c6e5cadb74ff0de61dee82238693d3d4#assertion> {
+    <urn:entity:12f51ba6a149> ex:hasProperty <urn:entity:e3bf0bc93e1e> .
+    <urn:nanopub:0f1ec8ff41796dfbbe4edb86fd760ae6c6e5cadb74ff0de61dee82238693d3d4#assertion> a np:Assertion ;
+      ex:text "The extremely deep representations also have excellent generalization performance on other recognition tasks" ;
+      ex:polarity "positive" ;
+      ex:modality "asserted" .
+  }
+  <urn:nanopub:0f1ec8ff41796dfbbe4edb86fd760ae6c6e5cadb74ff0de61dee82238693d3d4#provenance> {
+    <urn:nanopub:0f1ec8ff41796dfbbe4edb86fd760ae6c6e5cadb74ff0de61dee82238693d3d4#assertion> prov:wasGeneratedBy <urn:nanopub:0f1ec8ff41796dfbbe4edb86fd760ae6c6e5cadb74ff0de61dee82238693d3d4#activity> ;
+      prov:hadPrimarySource <urn:paper:sha256:a442ddf70a5b35dc> .
+    <urn:nanopub:0f1ec8ff41796dfbbe4edb86fd760ae6c6e5cadb74ff0de61dee82238693d3d4#activity> prov:used <urn:paper:sha256:a442ddf70a5b35dc> ;
+      prov:atLocation "1" .
+    <urn:entity:12f51ba6a149> ex:evidenceQuote "The extremely deep representations also have excellent generalization performance on" ;
+      ex:page "1" ;
+      ex:charSpan "6897-6981" .
+  }
+  <urn:nanopub:0f1ec8ff41796dfbbe4edb86fd760ae6c6e5cadb74ff0de61dee82238693d3d4#pubinfo> {
+    <urn:nanopub:0f1ec8ff41796dfbbe4edb86fd760ae6c6e5cadb74ff0de61dee82238693d3d4> a np:Nanopublication ;
+      np:hasAssertion <urn:nanopub:0f1ec8ff41796dfbbe4edb86fd760ae6c6e5cadb74ff0de61dee82238693d3d4#assertion> ;
+      np:hasProvenance <urn:nanopub:0f1ec8ff41796dfbbe4edb86fd760ae6c6e5cadb74ff0de61dee82238693d3d4#provenance> ;
+      np:hasPublicationInfo <urn:nanopub:0f1ec8ff41796dfbbe4edb86fd760ae6c6e5cadb74ff0de61dee82238693d3d4#pubinfo> .
+    <urn:nanopub:0f1ec8ff41796dfbbe4edb86fd760ae6c6e5cadb74ff0de61dee82238693d3d4#pubinfo> pav:createdBy <https://w3id.org/nanopub-skill> ;
+      pav:createdOn "2026-11-30"^^xsd:date ;
+      dct:source <urn:paper:sha256:a442ddf70a5b35dc> .
+  }
+}
+
+<urn:nanopub:66ab08cd53f8aa4cda4d6a609d51a95f67125853c54071d3e4da1bfbb227cfa4> {
+  <urn:nanopub:66ab08cd53f8aa4cda4d6a609d51a95f67125853c54071d3e4da1bfbb227cfa4#assertion> {
+    <urn:entity:1f46f3632ad1> ex:hasProperty <urn:entity:b34e8a95036f> .
+    <urn:nanopub:66ab08cd53f8aa4cda4d6a609d51a95f67125853c54071d3e4da1bfbb227cfa4#assertion> a np:Assertion ;
+      ex:text "In image recognition, VLAD [18] is a representation that encodes by the residual vectors with respect to a dictionary" ;
+      ex:polarity "positive" ;
+      ex:modality "asserted" .
+  }
+  <urn:nanopub:66ab08cd53f8aa4cda4d6a609d51a95f67125853c54071d3e4da1bfbb227cfa4#provenance> {
+    <urn:nanopub:66ab08cd53f8aa4cda4d6a609d51a95f67125853c54071d3e4da1bfbb227cfa4#assertion> prov:wasGeneratedBy <urn:nanopub:66ab08cd53f8aa4cda4d6a609d51a95f67125853c54071d3e4da1bfbb227cfa4#activity> ;
+      prov:hadPrimarySource <urn:paper:sha256:a442ddf70a5b35dc> .
+    <urn:nanopub:66ab08cd53f8aa4cda4d6a609d51a95f67125853c54071d3e4da1bfbb227cfa4#activity> prov:used <urn:paper:sha256:a442ddf70a5b35dc> ;
+      prov:atLocation "1" .
+    <urn:entity:1f46f3632ad1> ex:evidenceQuote "recognition, VLAD [18] is a representation that encodes by" ;
+      ex:page "1" ;
+      ex:charSpan "7374-7432" .
+  }
+  <urn:nanopub:66ab08cd53f8aa4cda4d6a609d51a95f67125853c54071d3e4da1bfbb227cfa4#pubinfo> {
+    <urn:nanopub:66ab08cd53f8aa4cda4d6a609d51a95f67125853c54071d3e4da1bfbb227cfa4> a np:Nanopublication ;
+      np:hasAssertion <urn:nanopub:66ab08cd53f8aa4cda4d6a609d51a95f67125853c54071d3e4da1bfbb227cfa4#assertion> ;
+      np:hasProvenance <urn:nanopub:66ab08cd53f8aa4cda4d6a609d51a95f67125853c54071d3e4da1bfbb227cfa4#provenance> ;
+      np:hasPublicationInfo <urn:nanopub:66ab08cd53f8aa4cda4d6a609d51a95f67125853c54071d3e4da1bfbb227cfa4#pubinfo> .
+    <urn:nanopub:66ab08cd53f8aa4cda4d6a609d51a95f67125853c54071d3e4da1bfbb227cfa4#pubinfo> pav:createdBy <https://w3id.org/nanopub-skill> ;
+      pav:createdOn "2026-11-30"^^xsd:date ;
+      dct:source <urn:paper:sha256:a442ddf70a5b35dc> .
+  }
+}
+
+<urn:nanopub:600752e818ec4c7f6b827a029d73bc1aed33c159fff3c0802269acdb8281ff4a> {
+  <urn:nanopub:600752e818ec4c7f6b827a029d73bc1aed33c159fff3c0802269acdb8281ff4a#assertion> {
+    <urn:entity:6ccb05c28c59> ex:relatedTo <urn:entity:41222bcb9e61> .
+    <urn:nanopub:600752e818ec4c7f6b827a029d73bc1aed33c159fff3c0802269acdb8281ff4a#assertion> a np:Assertion ;
+      ex:text "Fisher Vector [30] can be formulated as a probabilistic version [18] of VLAD." ;
+      ex:polarity "positive" ;
+      ex:modality "asserted" .
+  }
+  <urn:nanopub:600752e818ec4c7f6b827a029d73bc1aed33c159fff3c0802269acdb8281ff4a#provenance> {
+    <urn:nanopub:600752e818ec4c7f6b827a029d73bc1aed33c159fff3c0802269acdb8281ff4a#assertion> prov:wasGeneratedBy <urn:nanopub:600752e818ec4c7f6b827a029d73bc1aed33c159fff3c0802269acdb8281ff4a#activity> ;
+      prov:hadPrimarySource <urn:paper:sha256:a442ddf70a5b35dc> .
+    <urn:nanopub:600752e818ec4c7f6b827a029d73bc1aed33c159fff3c0802269acdb8281ff4a#activity> prov:used <urn:paper:sha256:a442ddf70a5b35dc> ;
+      prov:atLocation "1" .
+    <urn:entity:6ccb05c28c59> ex:evidenceQuote "Fisher Vector [30] can be formulated as a probabilistic version [18] of" ;
+      ex:page "1" ;
+      ex:charSpan "7488-7559" .
+  }
+  <urn:nanopub:600752e818ec4c7f6b827a029d73bc1aed33c159fff3c0802269acdb8281ff4a#pubinfo> {
+    <urn:nanopub:600752e818ec4c7f6b827a029d73bc1aed33c159fff3c0802269acdb8281ff4a> a np:Nanopublication ;
+      np:hasAssertion <urn:nanopub:600752e818ec4c7f6b827a029d73bc1aed33c159fff3c0802269acdb8281ff4a#assertion> ;
+      np:hasProvenance <urn:nanopub:600752e818ec4c7f6b827a029d73bc1aed33c159fff3c0802269acdb8281ff4a#provenance> ;
+      np:hasPublicationInfo <urn:nanopub:600752e818ec4c7f6b827a029d73bc1aed33c159fff3c0802269acdb8281ff4a#pubinfo> .
+    <urn:nanopub:600752e818ec4c7f6b827a029d73bc1aed33c159fff3c0802269acdb8281ff4a#pubinfo> pav:createdBy <https://w3id.org/nanopub-skill> ;
+      pav:createdOn "2026-11-30"^^xsd:date ;
+      dct:source <urn:paper:sha256:a442ddf70a5b35dc> .
+  }
+}
+
+<urn:nanopub:0d02f4fb8f26f80282727d77da16e60bf09179ccd6c1c92c6b0cd50a18d84c11> {
+  <urn:nanopub:0d02f4fb8f26f80282727d77da16e60bf09179ccd6c1c92c6b0cd50a18d84c11#assertion> {
+    <urn:entity:6037a49066e0> ex:hasProperty <urn:entity:4c47c3f8fc04> .
+    <urn:nanopub:0d02f4fb8f26f80282727d77da16e60bf09179ccd6c1c92c6b0cd50a18d84c11#assertion> a np:Assertion ;
+      ex:text "Both of them are powerful shallow representations for image retrieval and classification [4, 48]." ;
+      ex:polarity "positive" ;
+      ex:modality "asserted" .
+  }
+  <urn:nanopub:0d02f4fb8f26f80282727d77da16e60bf09179ccd6c1c92c6b0cd50a18d84c11#provenance> {
+    <urn:nanopub:0d02f4fb8f26f80282727d77da16e60bf09179ccd6c1c92c6b0cd50a18d84c11#assertion> prov:wasGeneratedBy <urn:nanopub:0d02f4fb8f26f80282727d77da16e60bf09179ccd6c1c92c6b0cd50a18d84c11#activity> ;
+      prov:hadPrimarySource <urn:paper:sha256:a442ddf70a5b35dc> .
+    <urn:nanopub:0d02f4fb8f26f80282727d77da16e60bf09179ccd6c1c92c6b0cd50a18d84c11#activity> prov:used <urn:paper:sha256:a442ddf70a5b35dc> ;
+      prov:atLocation "1" .
+    <urn:entity:6037a49066e0> ex:evidenceQuote "Both of them are powerful shallow representations for image retrieval and classification [4, 48]" ;
+      ex:page "1" ;
+      ex:charSpan "7566-7662" .
+  }
+  <urn:nanopub:0d02f4fb8f26f80282727d77da16e60bf09179ccd6c1c92c6b0cd50a18d84c11#pubinfo> {
+    <urn:nanopub:0d02f4fb8f26f80282727d77da16e60bf09179ccd6c1c92c6b0cd50a18d84c11> a np:Nanopublication ;
+      np:hasAssertion <urn:nanopub:0d02f4fb8f26f80282727d77da16e60bf09179ccd6c1c92c6b0cd50a18d84c11#assertion> ;
+      np:hasProvenance <urn:nanopub:0d02f4fb8f26f80282727d77da16e60bf09179ccd6c1c92c6b0cd50a18d84c11#provenance> ;
+      np:hasPublicationInfo <urn:nanopub:0d02f4fb8f26f80282727d77da16e60bf09179ccd6c1c92c6b0cd50a18d84c11#pubinfo> .
+    <urn:nanopub:0d02f4fb8f26f80282727d77da16e60bf09179ccd6c1c92c6b0cd50a18d84c11#pubinfo> pav:createdBy <https://w3id.org/nanopub-skill> ;
+      pav:createdOn "2026-11-30"^^xsd:date ;
+      dct:source <urn:paper:sha256:a442ddf70a5b35dc> .
+  }
+}
+
+<urn:nanopub:a0cc8ae4962b1b02422bd0d6e3e8cda0cda14745affd1df123d51a0fe9277b15> {
+  <urn:nanopub:a0cc8ae4962b1b02422bd0d6e3e8cda0cda14745affd1df123d51a0fe9277b15#assertion> {
+    <urn:entity:572434c543b8> ex:hasProperty <urn:entity:6cb16e06b8ca> .
+    <urn:nanopub:a0cc8ae4962b1b02422bd0d6e3e8cda0cda14745affd1df123d51a0fe9277b15#assertion> a np:Assertion ;
+      ex:text "For vector quantization, encoding residual vectors [17] is shown to be more effective than encoding original vectors." ;
+      ex:polarity "positive" ;
+      ex:modality "asserted" .
+  }
+  <urn:nanopub:a0cc8ae4962b1b02422bd0d6e3e8cda0cda14745affd1df123d51a0fe9277b15#provenance> {
+    <urn:nanopub:a0cc8ae4962b1b02422bd0d6e3e8cda0cda14745affd1df123d51a0fe9277b15#assertion> prov:wasGeneratedBy <urn:nanopub:a0cc8ae4962b1b02422bd0d6e3e8cda0cda14745affd1df123d51a0fe9277b15#activity> ;
+      prov:hadPrimarySource <urn:paper:sha256:a442ddf70a5b35dc> .
+    <urn:nanopub:a0cc8ae4962b1b02422bd0d6e3e8cda0cda14745affd1df123d51a0fe9277b15#activity> prov:used <urn:paper:sha256:a442ddf70a5b35dc> ;
+      prov:atLocation "1" .
+    <urn:entity:572434c543b8> ex:evidenceQuote "quantization, encoding residual vectors [17] is shown to be more effective than" ;
+      ex:page "1" ;
+      ex:charSpan "7675-7754" .
+  }
+  <urn:nanopub:a0cc8ae4962b1b02422bd0d6e3e8cda0cda14745affd1df123d51a0fe9277b15#pubinfo> {
+    <urn:nanopub:a0cc8ae4962b1b02422bd0d6e3e8cda0cda14745affd1df123d51a0fe9277b15> a np:Nanopublication ;
+      np:hasAssertion <urn:nanopub:a0cc8ae4962b1b02422bd0d6e3e8cda0cda14745affd1df123d51a0fe9277b15#assertion> ;
+      np:hasProvenance <urn:nanopub:a0cc8ae4962b1b02422bd0d6e3e8cda0cda14745affd1df123d51a0fe9277b15#provenance> ;
+      np:hasPublicationInfo <urn:nanopub:a0cc8ae4962b1b02422bd0d6e3e8cda0cda14745affd1df123d51a0fe9277b15#pubinfo> .
+    <urn:nanopub:a0cc8ae4962b1b02422bd0d6e3e8cda0cda14745affd1df123d51a0fe9277b15#pubinfo> pav:createdBy <https://w3id.org/nanopub-skill> ;
+      pav:createdOn "2026-11-30"^^xsd:date ;
+      dct:source <urn:paper:sha256:a442ddf70a5b35dc> .
+  }
+}
+
+<urn:nanopub:ba8e395dec3fc9a370c03a581f4ae6931d67ed038ecf92ddea555f2dab7ddc31> {
+  <urn:nanopub:ba8e395dec3fc9a370c03a581f4ae6931d67ed038ecf92ddea555f2dab7ddc31#assertion> {
+    <urn:entity:56b2f13e3d27> ex:uses <urn:entity:4b6e2c22ba74> .
+    <urn:nanopub:ba8e395dec3fc9a370c03a581f4ae6931d67ed038ecf92ddea555f2dab7ddc31#assertion> a np:Assertion ;
+      ex:text "In low-level vision and computer graphics, for solving Partial Differential Equations (PDEs), the widely used Multigrid method [3] reformulates the system as subproblems at multiple scales, where each subproblem is responsible for the residual solution between a coarser and a finer scale." ;
+      ex:polarity "positive" ;
+      ex:modality "asserted" .
+  }
+  <urn:nanopub:ba8e395dec3fc9a370c03a581f4ae6931d67ed038ecf92ddea555f2dab7ddc31#provenance> {
+    <urn:nanopub:ba8e395dec3fc9a370c03a581f4ae6931d67ed038ecf92ddea555f2dab7ddc31#assertion> prov:wasGeneratedBy <urn:nanopub:ba8e395dec3fc9a370c03a581f4ae6931d67ed038ecf92ddea555f2dab7ddc31#activity> ;
+      prov:hadPrimarySource <urn:paper:sha256:a442ddf70a5b35dc> .
+    <urn:nanopub:ba8e395dec3fc9a370c03a581f4ae6931d67ed038ecf92ddea555f2dab7ddc31#activity> prov:used <urn:paper:sha256:a442ddf70a5b35dc> ;
+      prov:atLocation "1" .
+    <urn:entity:56b2f13e3d27> ex:evidenceQuote "for solving Partial Differential Equations (PDEs), the widely used Multigrid method [3] reformulates the system" ;
+      ex:page "1" ;
+      ex:charSpan "7825-7936" .
+  }
+  <urn:nanopub:ba8e395dec3fc9a370c03a581f4ae6931d67ed038ecf92ddea555f2dab7ddc31#pubinfo> {
+    <urn:nanopub:ba8e395dec3fc9a370c03a581f4ae6931d67ed038ecf92ddea555f2dab7ddc31> a np:Nanopublication ;
+      np:hasAssertion <urn:nanopub:ba8e395dec3fc9a370c03a581f4ae6931d67ed038ecf92ddea555f2dab7ddc31#assertion> ;
+      np:hasProvenance <urn:nanopub:ba8e395dec3fc9a370c03a581f4ae6931d67ed038ecf92ddea555f2dab7ddc31#provenance> ;
+      np:hasPublicationInfo <urn:nanopub:ba8e395dec3fc9a370c03a581f4ae6931d67ed038ecf92ddea555f2dab7ddc31#pubinfo> .
+    <urn:nanopub:ba8e395dec3fc9a370c03a581f4ae6931d67ed038ecf92ddea555f2dab7ddc31#pubinfo> pav:createdBy <https://w3id.org/nanopub-skill> ;
+      pav:createdOn "2026-11-30"^^xsd:date ;
+      dct:source <urn:paper:sha256:a442ddf70a5b35dc> .
+  }
+}
+
+<urn:nanopub:ab3113581c9f589836333cc701e6850b3673b419e5c4673112cccfd77baf3130> {
+  <urn:nanopub:ab3113581c9f589836333cc701e6850b3673b419e5c4673112cccfd77baf3130#assertion> {
+    <urn:entity:702c55f4a687> ex:hasProperty <urn:entity:e26c9b0f0ae4> .
+    <urn:nanopub:ab3113581c9f589836333cc701e6850b3673b419e5c4673112cccfd77baf3130#assertion> a np:Assertion ;
+      ex:text "An alternative to Multigrid is hierarchical basis preconditioning [45, 46], which relies on variables that represent residual vectors between two scales." ;
+      ex:polarity "positive" ;
+      ex:modality "asserted" .
+  }
+  <urn:nanopub:ab3113581c9f589836333cc701e6850b3673b419e5c4673112cccfd77baf3130#provenance> {
+    <urn:nanopub:ab3113581c9f589836333cc701e6850b3673b419e5c4673112cccfd77baf3130#assertion> prov:wasGeneratedBy <urn:nanopub:ab3113581c9f589836333cc701e6850b3673b419e5c4673112cccfd77baf3130#activity> ;
+      prov:hadPrimarySource <urn:paper:sha256:a442ddf70a5b35dc> .
+    <urn:nanopub:ab3113581c9f589836333cc701e6850b3673b419e5c4673112cccfd77baf3130#activity> prov:used <urn:paper:sha256:a442ddf70a5b35dc> ;
+      prov:atLocation "1" .
+    <urn:entity:702c55f4a687> ex:evidenceQuote "An alternative to Multigrid is hierarchical basis preconditioning [45, 46]" ;
+      ex:page "1" ;
+      ex:charSpan "8072-8146" .
+  }
+  <urn:nanopub:ab3113581c9f589836333cc701e6850b3673b419e5c4673112cccfd77baf3130#pubinfo> {
+    <urn:nanopub:ab3113581c9f589836333cc701e6850b3673b419e5c4673112cccfd77baf3130> a np:Nanopublication ;
+      np:hasAssertion <urn:nanopub:ab3113581c9f589836333cc701e6850b3673b419e5c4673112cccfd77baf3130#assertion> ;
+      np:hasProvenance <urn:nanopub:ab3113581c9f589836333cc701e6850b3673b419e5c4673112cccfd77baf3130#provenance> ;
+      np:hasPublicationInfo <urn:nanopub:ab3113581c9f589836333cc701e6850b3673b419e5c4673112cccfd77baf3130#pubinfo> .
+    <urn:nanopub:ab3113581c9f589836333cc701e6850b3673b419e5c4673112cccfd77baf3130#pubinfo> pav:createdBy <https://w3id.org/nanopub-skill> ;
+      pav:createdOn "2026-11-30"^^xsd:date ;
+      dct:source <urn:paper:sha256:a442ddf70a5b35dc> .
+  }
+}
+
+<urn:nanopub:45a139d3c57ca7d6205039854a918a85a88032577e93da3df16e2f0f0456fc0e> {
+  <urn:nanopub:45a139d3c57ca7d6205039854a918a85a88032577e93da3df16e2f0f0456fc0e#assertion> {
+    <urn:entity:05b8cd68c6c1> ex:trains <urn:entity:89c231350efc> .
+    <urn:nanopub:45a139d3c57ca7d6205039854a918a85a88032577e93da3df16e2f0f0456fc0e#assertion> a np:Assertion ;
+      ex:text "An early practice of training multi-layer perceptrons (MLPs) is to add a linear layer connected from the network input to the output [34, 49]." ;
+      ex:polarity "positive" ;
+      ex:modality "asserted" .
+  }
+  <urn:nanopub:45a139d3c57ca7d6205039854a918a85a88032577e93da3df16e2f0f0456fc0e#provenance> {
+    <urn:nanopub:45a139d3c57ca7d6205039854a918a85a88032577e93da3df16e2f0f0456fc0e#assertion> prov:wasGeneratedBy <urn:nanopub:45a139d3c57ca7d6205039854a918a85a88032577e93da3df16e2f0f0456fc0e#activity> ;
+      prov:hadPrimarySource <urn:paper:sha256:a442ddf70a5b35dc> .
+    <urn:nanopub:45a139d3c57ca7d6205039854a918a85a88032577e93da3df16e2f0f0456fc0e#activity> prov:used <urn:paper:sha256:a442ddf70a5b35dc> ;
+      prov:atLocation "1" .
+    <urn:entity:05b8cd68c6c1> ex:evidenceQuote "An early practice of training multi-layer perceptrons (MLPs) is to add a linear layer connected from the network input to the output [34, 49]" ;
+      ex:page "1" ;
+      ex:charSpan "8600-8741" .
+  }
+  <urn:nanopub:45a139d3c57ca7d6205039854a918a85a88032577e93da3df16e2f0f0456fc0e#pubinfo> {
+    <urn:nanopub:45a139d3c57ca7d6205039854a918a85a88032577e93da3df16e2f0f0456fc0e> a np:Nanopublication ;
+      np:hasAssertion <urn:nanopub:45a139d3c57ca7d6205039854a918a85a88032577e93da3df16e2f0f0456fc0e#assertion> ;
+      np:hasProvenance <urn:nanopub:45a139d3c57ca7d6205039854a918a85a88032577e93da3df16e2f0f0456fc0e#provenance> ;
+      np:hasPublicationInfo <urn:nanopub:45a139d3c57ca7d6205039854a918a85a88032577e93da3df16e2f0f0456fc0e#pubinfo> .
+    <urn:nanopub:45a139d3c57ca7d6205039854a918a85a88032577e93da3df16e2f0f0456fc0e#pubinfo> pav:createdBy <https://w3id.org/nanopub-skill> ;
+      pav:createdOn "2026-11-30"^^xsd:date ;
+      dct:source <urn:paper:sha256:a442ddf70a5b35dc> .
+  }
+}
+
+<urn:nanopub:fbc095d7b7b7771a3929fb4fde65b4f65dc8c26178d97ebdf7be5abd3e7a98f0> {
+  <urn:nanopub:fbc095d7b7b7771a3929fb4fde65b4f65dc8c26178d97ebdf7be5abd3e7a98f0#assertion> {
+    <urn:entity:98d9c739c5d8> ex:hasProperty <urn:entity:22f0076f481b> .
+    <urn:nanopub:fbc095d7b7b7771a3929fb4fde65b4f65dc8c26178d97ebdf7be5abd3e7a98f0#assertion> a np:Assertion ;
+      ex:text "In [44, 24], a few intermediate layers are directly connected to auxiliary classifiers for addressing vanishing/exploding gradients." ;
+      ex:polarity "positive" ;
+      ex:modality "asserted" .
+  }
+  <urn:nanopub:fbc095d7b7b7771a3929fb4fde65b4f65dc8c26178d97ebdf7be5abd3e7a98f0#provenance> {
+    <urn:nanopub:fbc095d7b7b7771a3929fb4fde65b4f65dc8c26178d97ebdf7be5abd3e7a98f0#assertion> prov:wasGeneratedBy <urn:nanopub:fbc095d7b7b7771a3929fb4fde65b4f65dc8c26178d97ebdf7be5abd3e7a98f0#activity> ;
+      prov:hadPrimarySource <urn:paper:sha256:a442ddf70a5b35dc> .
+    <urn:nanopub:fbc095d7b7b7771a3929fb4fde65b4f65dc8c26178d97ebdf7be5abd3e7a98f0#activity> prov:used <urn:paper:sha256:a442ddf70a5b35dc> ;
+      prov:atLocation "1" .
+    <urn:entity:98d9c739c5d8> ex:evidenceQuote "In [44, 24], a few intermediate layers are directly connected to auxiliary" ;
+      ex:page "1" ;
+      ex:charSpan "8743-8817" .
+  }
+  <urn:nanopub:fbc095d7b7b7771a3929fb4fde65b4f65dc8c26178d97ebdf7be5abd3e7a98f0#pubinfo> {
+    <urn:nanopub:fbc095d7b7b7771a3929fb4fde65b4f65dc8c26178d97ebdf7be5abd3e7a98f0> a np:Nanopublication ;
+      np:hasAssertion <urn:nanopub:fbc095d7b7b7771a3929fb4fde65b4f65dc8c26178d97ebdf7be5abd3e7a98f0#assertion> ;
+      np:hasProvenance <urn:nanopub:fbc095d7b7b7771a3929fb4fde65b4f65dc8c26178d97ebdf7be5abd3e7a98f0#provenance> ;
+      np:hasPublicationInfo <urn:nanopub:fbc095d7b7b7771a3929fb4fde65b4f65dc8c26178d97ebdf7be5abd3e7a98f0#pubinfo> .
+    <urn:nanopub:fbc095d7b7b7771a3929fb4fde65b4f65dc8c26178d97ebdf7be5abd3e7a98f0#pubinfo> pav:createdBy <https://w3id.org/nanopub-skill> ;
+      pav:createdOn "2026-11-30"^^xsd:date ;
+      dct:source <urn:paper:sha256:a442ddf70a5b35dc> .
+  }
+}
+
+<urn:nanopub:30fc964381b666575c6ad66d7e387d5ef4c8c6c828f933bb172e4d562fc1912c> {
+  <urn:nanopub:30fc964381b666575c6ad66d7e387d5ef4c8c6c828f933bb172e4d562fc1912c#assertion> {
+    <urn:entity:60d0953d3f22> ex:proposes <urn:entity:1f6befe47aaa> .
+    <urn:nanopub:30fc964381b666575c6ad66d7e387d5ef4c8c6c828f933bb172e4d562fc1912c#assertion> a np:Assertion ;
+      ex:text "The papers of [39, 38, 31, 47] propose methods for centering layer responses, gradients, and propagated errors, implemented by shortcut connections." ;
+      ex:polarity "positive" ;
+      ex:modality "asserted" .
+  }
+  <urn:nanopub:30fc964381b666575c6ad66d7e387d5ef4c8c6c828f933bb172e4d562fc1912c#provenance> {
+    <urn:nanopub:30fc964381b666575c6ad66d7e387d5ef4c8c6c828f933bb172e4d562fc1912c#assertion> prov:wasGeneratedBy <urn:nanopub:30fc964381b666575c6ad66d7e387d5ef4c8c6c828f933bb172e4d562fc1912c#activity> ;
+      prov:hadPrimarySource <urn:paper:sha256:a442ddf70a5b35dc> .
+    <urn:nanopub:30fc964381b666575c6ad66d7e387d5ef4c8c6c828f933bb172e4d562fc1912c#activity> prov:used <urn:paper:sha256:a442ddf70a5b35dc> ;
+      prov:atLocation "1" .
+    <urn:entity:60d0953d3f22> ex:evidenceQuote "The papers of [39, 38, 31, 47] propose methods for centering layer" ;
+      ex:page "1" ;
+      ex:charSpan "8876-8942" .
+  }
+  <urn:nanopub:30fc964381b666575c6ad66d7e387d5ef4c8c6c828f933bb172e4d562fc1912c#pubinfo> {
+    <urn:nanopub:30fc964381b666575c6ad66d7e387d5ef4c8c6c828f933bb172e4d562fc1912c> a np:Nanopublication ;
+      np:hasAssertion <urn:nanopub:30fc964381b666575c6ad66d7e387d5ef4c8c6c828f933bb172e4d562fc1912c#assertion> ;
+      np:hasProvenance <urn:nanopub:30fc964381b666575c6ad66d7e387d5ef4c8c6c828f933bb172e4d562fc1912c#provenance> ;
+      np:hasPublicationInfo <urn:nanopub:30fc964381b666575c6ad66d7e387d5ef4c8c6c828f933bb172e4d562fc1912c#pubinfo> .
+    <urn:nanopub:30fc964381b666575c6ad66d7e387d5ef4c8c6c828f933bb172e4d562fc1912c#pubinfo> pav:createdBy <https://w3id.org/nanopub-skill> ;
+      pav:createdOn "2026-11-30"^^xsd:date ;
+      dct:source <urn:paper:sha256:a442ddf70a5b35dc> .
+  }
+}
+
+<urn:nanopub:b08c773a2c377296b9682f020e12afbe50aca70eb9283860d69436bac1e53df9> {
+  <urn:nanopub:b08c773a2c377296b9682f020e12afbe50aca70eb9283860d69436bac1e53df9#assertion> {
+    <urn:entity:c03d6d4f5c3a> ex:hasProperty <urn:entity:0b4b488f8b62> .
+    <urn:nanopub:b08c773a2c377296b9682f020e12afbe50aca70eb9283860d69436bac1e53df9#assertion> a np:Assertion ;
+      ex:text "In [44], an “inception” layer is composed of a shortcut branch and a few deeper branches." ;
+      ex:polarity "positive" ;
+      ex:modality "asserted" .
+  }
+  <urn:nanopub:b08c773a2c377296b9682f020e12afbe50aca70eb9283860d69436bac1e53df9#provenance> {
+    <urn:nanopub:b08c773a2c377296b9682f020e12afbe50aca70eb9283860d69436bac1e53df9#assertion> prov:wasGeneratedBy <urn:nanopub:b08c773a2c377296b9682f020e12afbe50aca70eb9283860d69436bac1e53df9#activity> ;
+      prov:hadPrimarySource <urn:paper:sha256:a442ddf70a5b35dc> .
+    <urn:nanopub:b08c773a2c377296b9682f020e12afbe50aca70eb9283860d69436bac1e53df9#activity> prov:used <urn:paper:sha256:a442ddf70a5b35dc> ;
+      prov:atLocation "1" .
+    <urn:entity:c03d6d4f5c3a> ex:evidenceQuote "In [44], an “inception” layer is composed of a shortcut branch" ;
+      ex:page "1" ;
+      ex:charSpan "9025-9087" .
+  }
+  <urn:nanopub:b08c773a2c377296b9682f020e12afbe50aca70eb9283860d69436bac1e53df9#pubinfo> {
+    <urn:nanopub:b08c773a2c377296b9682f020e12afbe50aca70eb9283860d69436bac1e53df9> a np:Nanopublication ;
+      np:hasAssertion <urn:nanopub:b08c773a2c377296b9682f020e12afbe50aca70eb9283860d69436bac1e53df9#assertion> ;
+      np:hasProvenance <urn:nanopub:b08c773a2c377296b9682f020e12afbe50aca70eb9283860d69436bac1e53df9#provenance> ;
+      np:hasPublicationInfo <urn:nanopub:b08c773a2c377296b9682f020e12afbe50aca70eb9283860d69436bac1e53df9#pubinfo> .
+    <urn:nanopub:b08c773a2c377296b9682f020e12afbe50aca70eb9283860d69436bac1e53df9#pubinfo> pav:createdBy <https://w3id.org/nanopub-skill> ;
+      pav:createdOn "2026-11-30"^^xsd:date ;
+      dct:source <urn:paper:sha256:a442ddf70a5b35dc> .
+  }
+}
+
+<urn:nanopub:a3d56fa49f9a50e69235e79c7e1455f77881b544c84e484bf07865dd7bad9e6f> {
+  <urn:nanopub:a3d56fa49f9a50e69235e79c7e1455f77881b544c84e484bf07865dd7bad9e6f#assertion> {
+    <urn:entity:a2de379d9f87> ex:proposes <urn:entity:02f70bce624a> .
+    <urn:nanopub:a3d56fa49f9a50e69235e79c7e1455f77881b544c84e484bf07865dd7bad9e6f#assertion> a np:Assertion ;
+      ex:text "Concurrent with our work, “highway networks” [42, 43] present shortcut connections with gating functions [15]." ;
+      ex:polarity "positive" ;
+      ex:modality "asserted" .
+  }
+  <urn:nanopub:a3d56fa49f9a50e69235e79c7e1455f77881b544c84e484bf07865dd7bad9e6f#provenance> {
+    <urn:nanopub:a3d56fa49f9a50e69235e79c7e1455f77881b544c84e484bf07865dd7bad9e6f#assertion> prov:wasGeneratedBy <urn:nanopub:a3d56fa49f9a50e69235e79c7e1455f77881b544c84e484bf07865dd7bad9e6f#activity> ;
+      prov:hadPrimarySource <urn:paper:sha256:a442ddf70a5b35dc> .
+    <urn:nanopub:a3d56fa49f9a50e69235e79c7e1455f77881b544c84e484bf07865dd7bad9e6f#activity> prov:used <urn:paper:sha256:a442ddf70a5b35dc> ;
+      prov:atLocation "1" .
+    <urn:entity:a2de379d9f87> ex:evidenceQuote "Concurrent with our work, “highway networks” [42, 43] present shortcut connections with gating" ;
+      ex:page "1" ;
+      ex:charSpan "9115-9209" .
+  }
+  <urn:nanopub:a3d56fa49f9a50e69235e79c7e1455f77881b544c84e484bf07865dd7bad9e6f#pubinfo> {
+    <urn:nanopub:a3d56fa49f9a50e69235e79c7e1455f77881b544c84e484bf07865dd7bad9e6f> a np:Nanopublication ;
+      np:hasAssertion <urn:nanopub:a3d56fa49f9a50e69235e79c7e1455f77881b544c84e484bf07865dd7bad9e6f#assertion> ;
+      np:hasProvenance <urn:nanopub:a3d56fa49f9a50e69235e79c7e1455f77881b544c84e484bf07865dd7bad9e6f#provenance> ;
+      np:hasPublicationInfo <urn:nanopub:a3d56fa49f9a50e69235e79c7e1455f77881b544c84e484bf07865dd7bad9e6f#pubinfo> .
+    <urn:nanopub:a3d56fa49f9a50e69235e79c7e1455f77881b544c84e484bf07865dd7bad9e6f#pubinfo> pav:createdBy <https://w3id.org/nanopub-skill> ;
+      pav:createdOn "2026-11-30"^^xsd:date ;
+      dct:source <urn:paper:sha256:a442ddf70a5b35dc> .
+  }
+}
+
+<urn:nanopub:59c78db8cf22a734b6c5c407874ba3ce07bc8470c0eee5e062075ec0d8d8d035> {
+  <urn:nanopub:59c78db8cf22a734b6c5c407874ba3ce07bc8470c0eee5e062075ec0d8d8d035#assertion> {
+    <urn:entity:3d07bfcb31e9> ex:hasProperty <urn:entity:20795e0d5196> .
+    <urn:nanopub:59c78db8cf22a734b6c5c407874ba3ce07bc8470c0eee5e062075ec0d8d8d035#assertion> a np:Assertion ;
+      ex:text "These gates are data-dependent and have parameters, in contrast to our identity shortcuts that are parameter-free." ;
+      ex:polarity "positive" ;
+      ex:modality "asserted" .
+  }
+  <urn:nanopub:59c78db8cf22a734b6c5c407874ba3ce07bc8470c0eee5e062075ec0d8d8d035#provenance> {
+    <urn:nanopub:59c78db8cf22a734b6c5c407874ba3ce07bc8470c0eee5e062075ec0d8d8d035#assertion> prov:wasGeneratedBy <urn:nanopub:59c78db8cf22a734b6c5c407874ba3ce07bc8470c0eee5e062075ec0d8d8d035#activity> ;
+      prov:hadPrimarySource <urn:paper:sha256:a442ddf70a5b35dc> .
+    <urn:nanopub:59c78db8cf22a734b6c5c407874ba3ce07bc8470c0eee5e062075ec0d8d8d035#activity> prov:used <urn:paper:sha256:a442ddf70a5b35dc> ;
+      prov:atLocation "1" .
+    <urn:entity:3d07bfcb31e9> ex:evidenceQuote "gates are data-dependent and have parameters, in contrast" ;
+      ex:page "1" ;
+      ex:charSpan "9232-9289" .
+  }
+  <urn:nanopub:59c78db8cf22a734b6c5c407874ba3ce07bc8470c0eee5e062075ec0d8d8d035#pubinfo> {
+    <urn:nanopub:59c78db8cf22a734b6c5c407874ba3ce07bc8470c0eee5e062075ec0d8d8d035> a np:Nanopublication ;
+      np:hasAssertion <urn:nanopub:59c78db8cf22a734b6c5c407874ba3ce07bc8470c0eee5e062075ec0d8d8d035#assertion> ;
+      np:hasProvenance <urn:nanopub:59c78db8cf22a734b6c5c407874ba3ce07bc8470c0eee5e062075ec0d8d8d035#provenance> ;
+      np:hasPublicationInfo <urn:nanopub:59c78db8cf22a734b6c5c407874ba3ce07bc8470c0eee5e062075ec0d8d8d035#pubinfo> .
+    <urn:nanopub:59c78db8cf22a734b6c5c407874ba3ce07bc8470c0eee5e062075ec0d8d8d035#pubinfo> pav:createdBy <https://w3id.org/nanopub-skill> ;
+      pav:createdOn "2026-11-30"^^xsd:date ;
+      dct:source <urn:paper:sha256:a442ddf70a5b35dc> .
+  }
+}
+
+<urn:nanopub:49dadadf6b01b04184ab9f25fc3e538d36e3d0d823c0920314bdc457d145917e> {
+  <urn:nanopub:49dadadf6b01b04184ab9f25fc3e538d36e3d0d823c0920314bdc457d145917e#assertion> {
+    <urn:entity:a5ead5122608> ex:hasProperty <urn:entity:28dcc3a2e488> .
+    <urn:nanopub:49dadadf6b01b04184ab9f25fc3e538d36e3d0d823c0920314bdc457d145917e#assertion> a np:Assertion ;
+      ex:text "On the contrary, our formulation always learns residual functions; our identity shortcuts are never closed" ;
+      ex:polarity "negative" ;
+      ex:modality "asserted" .
+  }
+  <urn:nanopub:49dadadf6b01b04184ab9f25fc3e538d36e3d0d823c0920314bdc457d145917e#provenance> {
+    <urn:nanopub:49dadadf6b01b04184ab9f25fc3e538d36e3d0d823c0920314bdc457d145917e#assertion> prov:wasGeneratedBy <urn:nanopub:49dadadf6b01b04184ab9f25fc3e538d36e3d0d823c0920314bdc457d145917e#activity> ;
+      prov:hadPrimarySource <urn:paper:sha256:a442ddf70a5b35dc> .
+    <urn:nanopub:49dadadf6b01b04184ab9f25fc3e538d36e3d0d823c0920314bdc457d145917e#activity> prov:used <urn:paper:sha256:a442ddf70a5b35dc> ;
+      prov:atLocation "1" .
+    <urn:entity:a5ead5122608> ex:evidenceQuote "is “closed” (approaching zero), the layers in highway networks represent non-residual functions. On the contrary, our formulation always learns residual functions; our identity shortcuts are never close" ;
+      ex:page "1" ;
+      ex:charSpan "9363-9565" .
+  }
+  <urn:nanopub:49dadadf6b01b04184ab9f25fc3e538d36e3d0d823c0920314bdc457d145917e#pubinfo> {
+    <urn:nanopub:49dadadf6b01b04184ab9f25fc3e538d36e3d0d823c0920314bdc457d145917e> a np:Nanopublication ;
+      np:hasAssertion <urn:nanopub:49dadadf6b01b04184ab9f25fc3e538d36e3d0d823c0920314bdc457d145917e#assertion> ;
+      np:hasProvenance <urn:nanopub:49dadadf6b01b04184ab9f25fc3e538d36e3d0d823c0920314bdc457d145917e#provenance> ;
+      np:hasPublicationInfo <urn:nanopub:49dadadf6b01b04184ab9f25fc3e538d36e3d0d823c0920314bdc457d145917e#pubinfo> .
+    <urn:nanopub:49dadadf6b01b04184ab9f25fc3e538d36e3d0d823c0920314bdc457d145917e#pubinfo> pav:createdBy <https://w3id.org/nanopub-skill> ;
+      pav:createdOn "2026-11-30"^^xsd:date ;
+      dct:source <urn:paper:sha256:a442ddf70a5b35dc> .
+  }
+}

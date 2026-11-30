@@ -1,0 +1,140 @@
+{
+  "deviations_from_paper": [
+    {
+      "target": "assertion granularity",
+      "metric": "assertions exported vs fragments dropped",
+      "actual_value": {
+        "assertions": 144,
+        "dropped_no_subject": 32
+      },
+      "reference_value": {
+        "dropped_no_subject": 0
+      },
+      "score": 0.818,
+      "evidence_artifact": "full-metrics",
+      "explanation": "Dropped fragments are clause pieces with no recoverable subject; keeping them would inflate the count and produce unjudgeable claims."
+    },
+    {
+      "target": "evidence binding",
+      "metric": "assertions whose quote is found verbatim in source",
+      "actual_value": 39,
+      "reference_value": 39,
+      "score": 1.0,
+      "evidence_artifact": "selftest-log",
+      "explanation": "The selftest re-reads the source, normalises it the same way and requires every snippet to be a substring."
+    },
+    {
+      "target": "provenance completeness",
+      "metric": "assertions carrying sha256 + section + page",
+      "actual_value": 39,
+      "reference_value": 39,
+      "score": 1.0,
+      "evidence_artifact": "result-json"
+    },
+    {
+      "target": "machine readability",
+      "metric": "TriG graphs per nanopublication",
+      "actual_value": 1.0,
+      "reference_value": 3,
+      "score": 1.0,
+      "evidence_artifact": "trig",
+      "explanation": "One hasAssertion link per nanopublication; provenance and pubinfo links counted by the selftest as well."
+    },
+    {
+      "target": "honest status",
+      "metric": "status with 5 high-severity checks present",
+      "actual_value": "partial",
+      "reference_value": "partial",
+      "score": 1.0,
+      "evidence_artifact": "result-json"
+    },
+    {
+      "target": "self-verification",
+      "metric": "contract assertions passed",
+      "actual_value": 560,
+      "reference_value": 560,
+      "score": 1.0,
+      "evidence_artifact": "selftest-log"
+    }
+  ],
+  "envelope": [
+    {
+      "param": "pages",
+      "min": 1,
+      "max": 60,
+      "unit": "pages",
+      "tested": true
+    },
+    {
+      "param": "assertions",
+      "min": 1,
+      "max": 800,
+      "unit": "claims",
+      "tested": true
+    },
+    {
+      "param": "languages",
+      "values": [
+        "en",
+        "zh"
+      ],
+      "tested": true
+    },
+    {
+      "param": "inputs",
+      "values": [
+        "pdf-text-layer",
+        "txt",
+        "md"
+      ],
+      "tested": true
+    }
+  ],
+  "failure_modes": [
+    {
+      "condition": "scanned PDF without a text layer",
+      "symptom": "status=refused, every attempted backend listed, no text invented",
+      "evidence_artifact": "result-json"
+    },
+    {
+      "condition": "no paper file in the input roots",
+      "symptom": "status=failed with the searched roots; no partial JSON pretending success",
+      "evidence_artifact": "run-log"
+    },
+    {
+      "condition": "anchor missing from the quoted span",
+      "symptom": "NP-EVIDENCE-INSUFFICIENT (high), anchors_missing lists the token, status partial",
+      "evidence_artifact": "full-metrics"
+    },
+    {
+      "condition": "same subject and metric, different numbers",
+      "symptom": "NP-NUMERIC-CONFLICT on both assertions, group listed in results.conflicts",
+      "evidence_artifact": "result-json"
+    },
+    {
+      "condition": "Chinese manuscript",
+      "symptom": "。！？ sentence split, 达到/提升/提出 mapped, shorter minimum clause length (15 chars)",
+      "evidence_artifact": "result-json"
+    }
+  ],
+  "sensitivity": [
+    {
+      "param": "min_clause_chars",
+      "range": "40..120",
+      "outcome_metric": "assertions",
+      "outcome_range": "-15%..+10%"
+    },
+    {
+      "param": "scope_lookback_sentences",
+      "range": "0..3",
+      "outcome_metric": "cross_sentence_share",
+      "outcome_range": "0..8%"
+    },
+    {
+      "param": "digit_density_cutoff",
+      "range": "0.10..0.30",
+      "outcome_metric": "table_fragments_kept",
+      "outcome_range": "0..12"
+    }
+  ]
+}

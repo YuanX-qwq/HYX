@@ -1,0 +1,8 @@
+{
+  "_note": "EXAMPLE CASE ONLY. The three official cases are supplied by the platform; this demo shows the input shape.",
+  "case_id": "EXAMPLE-NANOPUB-01",
+  "task_id": "product-arena-09-0e8befd4",
+  "paper": "paper_excerpt.txt",
+  "task": "Decompose the abstract and introduction into atomic assertions, bind each to a minimal quoted span with page and character offsets, and export nanopublications.",
+  "output_contract": ["paper", "nanopublications", "counts", "evidence", "uncertainty"]
+}

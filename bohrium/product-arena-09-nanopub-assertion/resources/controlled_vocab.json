@@ -1,0 +1,27 @@
+{
+  "version": "1.0",
+  "note": "Predicates are a closed set; every extraction maps into one of these or falls back to relatedTo with a check.",
+  "predicates": {
+    "achieves": "reaches a metric/result (achieve, obtain, reach, gain, win, 达到, 获得, 取得)",
+    "outperforms": "better than a comparator (outperform, beat, surpass, 优于, 超过)",
+    "improves": "raises a metric (improve, 提升, 提高, 改善)",
+    "reduces": "lowers a metric (reduce, 降低, 减少, 下降)",
+    "increases": "raises a quantity (increase, 增长, 增加)",
+    "proposes": "introduces a method/framework (propose, present, introduce, 提出)",
+    "evaluates": "tests on data (evaluate, test, assess, 评测, 评估)",
+    "trains": "trains a model (train, 训练)",
+    "uses": "applies a component (use, apply, 采用, 使用)",
+    "contains": "has as a part (contain, include, 包含, 包括)",
+    "reports": "states an observation (show, demonstrate, report, find, suggest, indicate, 表明, 显示, 证明)",
+    "requires": "needs a condition (require, 需要)",
+    "remains": "stays in a state (remain, 保持)",
+    "causes": "leads to an effect (lead to, result in, 导致, 引起)",
+    "hasProperty": "attribution/copula (is, are, has, 是, 为, 成为, 具有)",
+    "comparesTo": "explicit comparison (compare, 对比)",
+    "relatedTo": "fallback with NP-NO-VERB; never export as a factual relation without review"
+  },
+  "modality": ["asserted", "tentative"],
+  "evidence_scope": ["sentence", "cross-sentence"],
+  "severity": ["info", "low", "medium", "high"],
+  "status": ["success", "partial", "refused", "failed"]
+}
