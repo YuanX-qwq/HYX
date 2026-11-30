@@ -1,0 +1,1091 @@
+{
+ "file": "C:\\Users\\Mio\\Doubao\\chats\\2026-11-26\\new-chat\\submission\\execution\\results\\sample.pdf",
+ "sha256": "bf78c89c071d5a48037ae56c3f1de4fe6612d43258e42de173e859007a99a337",
+ "page_count": 3,
+ "pages_parsed": 3,
+ "page_sizes": [
+  {
+   "page": 1,
+   "width": 595.0,
+   "height": 842.0,
+   "columns": 2
+  },
+  {
+   "page": 2,
+   "width": 595.0,
+   "height": 842.0,
+   "columns": 2
+  },
+  {
+   "page": 3,
+   "width": 595.0,
+   "height": 842.0,
+   "columns": 1
+  }
+ ],
+ "metadata": {
+  "format": "PDF 1.7"
+ },
+ "title": "A Synthetic Probe for Two-Column PDF Extraction",
+ "authors": "Layout Probe Group  <probe@example.org>",
+ "body_font_size": 10.0,
+ "sections": [
+  {
+   "id": "s1",
+   "level": 1,
+   "number": null,
+   "title": "Abstract",
+   "path": "Abstract",
+   "page": 1,
+   "parent": null
+  },
+  {
+   "id": "s2",
+   "level": 1,
+   "number": "1",
+   "title": "1  Introduction",
+   "path": "1  Introduction",
+   "page": 1,
+   "parent": null
+  },
+  {
+   "id": "s3",
+   "level": 1,
+   "number": "2",
+   "title": "2  Method",
+   "path": "2  Method",
+   "page": 3,
+   "parent": null
+  },
+  {
+   "id": "s4",
+   "level": 1,
+   "number": null,
+   "title": "References",
+   "path": "References",
+   "page": 3,
+   "parent": null
+  }
+ ],
+ "blocks": [
+  {
+   "id": "p01.b001",
+   "page": 1,
+   "type": "paragraph",
+   "column": 0,
+   "band": 0,
+   "bbox": [
+    56.0,
+    62.0,
+    436.73,
+    85.36
+   ],
+   "section": null,
+   "section_path": null,
+   "text": "A Synthetic Probe for Two-Column PDF Extraction",
+   "line_texts": [
+    "A Synthetic Probe for Two-Column PDF Extraction"
+   ],
+   "lines": 1,
+   "source": "text-layer",
+   "dehyphenated_lines": 0,
+   "bold": false,
+   "size": 17.0,
+   "chars": 47
+  },
+  {
+   "id": "p01.b002",
+   "page": 1,
+   "type": "paragraph",
+   "column": 0,
+   "band": 0,
+   "bbox": [
+    56.0,
+    100.0,
+    254.03,
+    113.74
+   ],
+   "section": null,
+   "section_path": null,
+   "text": "Layout Probe Group  <probe@example.org>",
+   "line_texts": [
+    "Layout Probe Group  <probe@example.org>"
+   ],
+   "lines": 1,
+   "source": "text-layer",
+   "dehyphenated_lines": 0,
+   "bold": false,
+   "size": 10.0,
+   "chars": 39
+  },
+  {
+   "id": "p01.b003",
+   "page": 1,
+   "type": "heading",
+   "column": 0,
+   "band": 0,
+   "bbox": [
+    56.0,
+    128.23,
+    100.62,
+    143.38
+   ],
+   "section": "s1",
+   "section_path": "Abstract",
+   "text": "Abstract",
+   "line_texts": [
+    "Abstract"
+   ],
+   "lines": 1,
+   "source": "text-layer",
+   "dehyphenated_lines": 0,
+   "bold": false,
+   "size": 11.0,
+   "chars": 8,
+   "heading_level": 1,
+   "heading_number": null
+  },
+  {
+   "id": "p01.b004",
+   "page": 1,
+   "type": "paragraph",
+   "column": 0,
+   "band": 1,
+   "bbox": [
+    56.0,
+    191.54,
+    258.87,
+    205.28
+   ],
+   "section": "s1",
+   "section_path": "Abstract",
+   "text": "given without needing the original manuscript.",
+   "line_texts": [
+    "given without needing the original manuscript."
+   ],
+   "lines": 1,
+   "source": "text-layer",
+   "dehyphenated_lines": 0,
+   "bold": false,
+   "size": 10.0,
+   "chars": 46
+  },
+  {
+   "id": "p01.b005",
+   "page": 1,
+   "type": "heading",
+   "column": 0,
+   "band": 1,
+   "bbox": [
+    56.0,
+    237.16,
+    139.34,
+    253.68
+   ],
+   "section": "s2",
+   "section_path": "1  Introduction",
+   "text": "1  Introduction",
+   "line_texts": [
+    "1  Introduction"
+   ],
+   "lines": 1,
+   "source": "text-layer",
+   "dehyphenated_lines": 0,
+   "bold": false,
+   "size": 12.0,
+   "chars": 15,
+   "heading_level": 1,
+   "heading_number": "1"
+  },
+  {
+   "id": "p01.b006",
+   "page": 1,
+   "type": "paragraph",
+   "column": 0,
+   "band": 1,
+   "bbox": [
+    56.0,
+    258.0,
+    291.66,
+    373.33
+   ],
+   "section": "s2",
+   "section_path": "1  Introduction",
+   "text": "Two-column text is the common case in scientific publishing and the common failure case in extraction. A text stream reader walks the glyph order the producer wrote, which often alternates between columns, so a paragraph is reassembled from two unrelated sentences. The fix is geometric: find the gutter, split the page into bands, then read each band column by column.",
+   "line_texts": [
+    "Two-column text is the common case in scientific publishing and the common failure case in extraction. A text stream reader walks the glyph order the producer wrote, which often alternates between columns, so a paragraph is reassembled from two unrelated sentences. The fix is geometric: find the gutter, split the page into bands, then read each band column by column."
+   ],
+   "lines": 1,
+   "source": "text-layer",
+   "dehyphenated_lines": 0,
+   "bold": false,
+   "size": 10.0,
+   "chars": 369
+  },
+  {
+   "id": "p01.b007",
+   "page": 1,
+   "type": "paragraph",
+   "column": 1,
+   "band": 1,
+   "bbox": [
+    308.0,
+    258.0,
+    535.34,
+    344.3
+   ],
+   "section": "s2",
+   "section_path": "1  Introduction",
+   "text": "Furniture is the second hazard. Running heads and page numbers repeat on every page and, once merged into the body, they appear inside the first sentence of each section. A repetition test across pages separates furniture from content without guessing from the font size alone.",
+   "line_texts": [
+    "Furniture is the second hazard. Running heads and page numbers repeat on every page and, once merged into the body, they appear inside the first sentence of each section. A repetition test across pages separates furniture from content without guessing from the font size alone."
+   ],
+   "lines": 1,
+   "source": "text-layer",
+   "dehyphenated_lines": 0,
+   "bold": false,
+   "size": 10.0,
+   "chars": 277
+  },
+  {
+   "id": "p01.b008",
+   "page": 1,
+   "type": "paragraph",
+   "column": null,
+   "band": 1,
+   "bbox": [
+    56.0,
+    148.0,
+    541.81,
+    190.77
+   ],
+   "section": "s2",
+   "section_path": "1  Introduction",
+   "text": "We describe a synthetic two-column document whose only purpose is to expose layout defects in PDF extraction. The page carries a running head, a page number, a ruled table with a merged header cell, and one numbered equation. Every element has a known position, so a parser can be scored against the page it was",
+   "line_texts": [
+    "We describe a synthetic two-column document whose only purpose is to expose layout defects in PDF extraction. The page carries a running head, a page number, a ruled table with a merged header cell, and one numbered equation. Every element has a known position, so a parser can be scored against the page it was"
+   ],
+   "lines": 1,
+   "source": "text-layer",
+   "dehyphenated_lines": 0,
+   "bold": false,
+   "size": 10.0,
+   "chars": 311
+  },
+  {
+   "id": "p02.b009",
+   "page": 2,
+   "type": "paragraph",
+   "column": 0,
+   "band": 0,
+   "bbox": [
+    56.0,
+    70.0,
+    291.1,
+    156.3
+   ],
+   "section": "s2",
+   "section_path": "1  Introduction",
+   "text": "The parser keeps each line as a rectangle with its Coverage is measured as kept glyphs over glyphs on font size and direction, detects the vertical gutter, the page. A value near one means the body, and orders lines inside each horizontal band. captions, footnotes and references all survive; a Paragraph breaks come from leading and from value well above one means something was emitted first-line indents; a table or a figure ends the band so twice, usually a table that was also treated as body formulas are never spliced into prose. text.",
+   "line_texts": [
+    "The parser keeps each line as a rectangle with its Coverage is measured as kept glyphs over glyphs on font size and direction, detects the vertical gutter, the page. A value near one means the body, and orders lines inside each horizontal band. captions, footnotes and references all survive; a Paragraph breaks come from leading and from value well above one means something was emitted first-line indents; a table or a figure ends the band so twice, usually a table that was also treated as body formulas are never spliced into prose. text."
+   ],
+   "lines": 1,
+   "source": "text-layer",
+   "dehyphenated_lines": 0,
+   "bold": false,
+   "size": 10.0,
+   "chars": 542
+  },
+  {
+   "id": "p02.b010",
+   "page": 2,
+   "type": "paragraph",
+   "column": 0,
+   "band": 0,
+   "bbox": [
+    56.0,
+    266.0,
+    190.05,
+    278.37
+   ],
+   "section": "s2",
+   "section_path": "1  Introduction",
+   "text": "Table 1: Small models compared.",
+   "line_texts": [
+    "Table 1: Small models compared."
+   ],
+   "lines": 1,
+   "source": "text-layer",
+   "dehyphenated_lines": 0,
+   "bold": false,
+   "size": 9.0,
+   "chars": 31
+  },
+  {
+   "id": "p02.b011",
+   "page": 2,
+   "type": "paragraph",
+   "column": 1,
+   "band": 0,
+   "bbox": [
+    308.0,
+    70.0,
+    542.01,
+    127.28
+   ],
+   "section": "s2",
+   "section_path": "1  Introduction",
+   "text": "The same geometry makes a table checkable: rows and columns are rebuilt from the cell rectangles, merged cells keep their span, and a caption is bound to the table it describes.",
+   "line_texts": [
+    "The same geometry makes a table checkable: rows and columns are rebuilt from the cell rectangles, merged cells keep their span, and a caption is bound to the table it describes."
+   ],
+   "lines": 1,
+   "source": "text-layer",
+   "dehyphenated_lines": 0,
+   "bold": false,
+   "size": 10.0,
+   "chars": 177
+  },
+  {
+   "id": "p03.b012",
+   "page": 3,
+   "type": "heading",
+   "column": 0,
+   "band": 0,
+   "bbox": [
+    56.0,
+    75.16,
+    112.0,
+    91.68
+   ],
+   "section": "s3",
+   "section_path": "2  Method",
+   "text": "2  Method",
+   "line_texts": [
+    "2  Method"
+   ],
+   "lines": 1,
+   "source": "text-layer",
+   "dehyphenated_lines": 0,
+   "bold": false,
+   "size": 12.0,
+   "chars": 9,
+   "heading_level": 1,
+   "heading_number": "2"
+  },
+  {
+   "id": "p03.b013",
+   "page": 3,
+   "type": "paragraph",
+   "column": 0,
+   "band": 0,
+   "bbox": [
+    56.0,
+    94.0,
+    530.13,
+    122.25
+   ],
+   "section": "s3",
+   "section_path": "2  Method",
+   "text": "The residual form keeps the identity path intact and the loss below is the one reported in every ablation that follows.",
+   "line_texts": [
+    "The residual form keeps the identity path intact and the loss below is the one reported in every ablation that follows."
+   ],
+   "lines": 1,
+   "source": "text-layer",
+   "dehyphenated_lines": 0,
+   "bold": false,
+   "size": 10.0,
+   "chars": 119
+  },
+  {
+   "id": "p03.b014",
+   "page": 3,
+   "type": "paragraph",
+   "column": 0,
+   "band": 0,
+   "bbox": [
+    56.0,
+    170.0,
+    505.06,
+    198.25
+   ],
+   "section": "s3",
+   "section_path": "2  Method",
+   "text": "Equation (1) mixes a Greek lambda, a norm symbol and a superscript so the special-character path is exercised as well as the script path.",
+   "line_texts": [
+    "Equation (1) mixes a Greek lambda, a norm symbol and a superscript so the special-character path is exercised as well as the script path."
+   ],
+   "lines": 1,
+   "source": "text-layer",
+   "dehyphenated_lines": 0,
+   "bold": false,
+   "size": 10.0,
+   "chars": 137
+  },
+  {
+   "id": "p03.b015",
+   "page": 3,
+   "type": "heading",
+   "column": 0,
+   "band": 0,
+   "bbox": [
+    56.0,
+    238.23,
+    115.3,
+    253.38
+   ],
+   "section": "s4",
+   "section_path": "References",
+   "text": "References",
+   "line_texts": [
+    "References"
+   ],
+   "lines": 1,
+   "source": "text-layer",
+   "dehyphenated_lines": 0,
+   "bold": false,
+   "size": 11.0,
+   "chars": 10,
+   "heading_level": 1,
+   "heading_number": null
+  },
+  {
+   "id": "p03.b016",
+   "page": 3,
+   "type": "footnote",
+   "column": 0,
+   "band": 0,
+   "bbox": [
+    56.0,
+    265.4,
+    317.01,
+    304.39
+   ],
+   "section": "s4",
+   "section_path": "References",
+   "text": "[1] He, K. et al. Deep residual learning for image recognition. CVPR 2016. [2] Vaswani, A. et al. Attention is all you need. NeurIPS 2017. [3] Ho, J. et al. Denoising diffusion probabilistic models. NeurIPS 2020.",
+   "line_texts": [
+    "[1] He, K. et al. Deep residual learning for image recognition. CVPR 2016. [2] Vaswani, A. et al. Attention is all you need. NeurIPS 2017. [3] Ho, J. et al. Denoising diffusion probabilistic models. NeurIPS 2020."
+   ],
+   "lines": 1,
+   "source": "text-layer",
+   "dehyphenated_lines": 0,
+   "bold": false,
+   "size": 8.0,
+   "chars": 212
+  }
+ ],
+ "tables": [
+  {
+   "id": "t01",
+   "page": 2,
+   "pages": [
+    2
+   ],
+   "bbox": [
+    56.0,
+    292.0,
+    252.0,
+    364.0
+   ],
+   "row_count": 4,
+   "col_count": 4,
+   "fill_ratio": 0.938,
+   "header_rows": 1,
+   "header_names": [
+    "Model",
+    "Top-1",
+    "Top-5"
+   ],
+   "rows": [
+    [
+     {
+      "id": "c0_0",
+      "text": "Model",
+      "rowspan": 1,
+      "colspan": 1,
+      "header": true
+     },
+     {
+      "id": "c0_1",
+      "text": "",
+      "rowspan": 1,
+      "colspan": 1,
+      "header": true
+     },
+     {
+      "id": "c0_2",
+      "text": "Top-1",
+      "rowspan": 1,
+      "colspan": 1,
+      "header": true
+     },
+     {
+      "id": "c0_3",
+      "text": "Top-5",
+      "rowspan": 1,
+      "colspan": 1,
+      "header": true
+     }
+    ],
+    [
+     {
+      "id": "c1_0",
+      "text": "ResNet-50",
+      "rowspan": 1,
+      "colspan": 1,
+      "header": false
+     },
+     {
+      "id": "c1_1",
+      "text": "25.6M",
+      "rowspan": 1,
+      "colspan": 1,
+      "header": false
+     },
+     {
+      "id": "c1_2",
+      "text": "76.1",
+      "rowspan": 1,
+      "colspan": 1,
+      "header": false
+     },
+     {
+      "id": "c1_3",
+      "text": "92.9",
+      "rowspan": 1,
+      "colspan": 1,
+      "header": false
+     }
+    ],
+    [
+     {
+      "id": "c2_0",
+      "text": "ViT-B/16",
+      "rowspan": 1,
+      "colspan": 1,
+      "header": false
+     },
+     {
+      "id": "c2_1",
+      "text": "86.6M",
+      "rowspan": 1,
+      "colspan": 1,
+      "header": false
+     },
+     {
+      "id": "c2_2",
+      "text": "77.9",
+      "rowspan": 1,
+      "colspan": 1,
+      "header": false
+     },
+     {
+      "id": "c2_3",
+      "text": "93.7",
+      "rowspan": 1,
+      "colspan": 1,
+      "header": false
+     }
+    ],
+    [
+     {
+      "id": "c3_0",
+      "text": "Ours",
+      "rowspan": 1,
+      "colspan": 1,
+      "header": false
+     },
+     {
+      "id": "c3_1",
+      "text": "31.0M",
+      "rowspan": 1,
+      "colspan": 1,
+      "header": false
+     },
+     {
+      "id": "c3_2",
+      "text": "78.4",
+      "rowspan": 1,
+      "colspan": 1,
+      "header": false
+     },
+     {
+      "id": "c3_3",
+      "text": "94.1",
+      "rowspan": 1,
+      "colspan": 1,
+      "header": false
+     }
+    ]
+   ],
+   "cells": [
+    {
+     "r0": 0,
+     "r1": 1,
+     "c0": 0,
+     "c1": 1,
+     "rowspan": 1,
+     "colspan": 1,
+     "bbox": [
+      56.0,
+      292.0,
+      126.0,
+      310.0
+     ]
+    },
+    {
+     "r0": 1,
+     "r1": 2,
+     "c0": 0,
+     "c1": 1,
+     "rowspan": 1,
+     "colspan": 1,
+     "bbox": [
+      56.0,
+      310.0,
+      126.0,
+      328.0
+     ]
+    },
+    {
+     "r0": 2,
+     "r1": 3,
+     "c0": 0,
+     "c1": 1,
+     "rowspan": 1,
+     "colspan": 1,
+     "bbox": [
+      56.0,
+      328.0,
+      126.0,
+      346.0
+     ]
+    },
+    {
+     "r0": 3,
+     "r1": 4,
+     "c0": 0,
+     "c1": 1,
+     "rowspan": 1,
+     "colspan": 1,
+     "bbox": [
+      56.0,
+      346.0,
+      126.0,
+      364.0
+     ]
+    },
+    {
+     "r0": 0,
+     "r1": 1,
+     "c0": 1,
+     "c1": 2,
+     "rowspan": 1,
+     "colspan": 1,
+     "bbox": [
+      126.0,
+      292.0,
+      172.0,
+      310.0
+     ]
+    },
+    {
+     "r0": 1,
+     "r1": 2,
+     "c0": 1,
+     "c1": 2,
+     "rowspan": 1,
+     "colspan": 1,
+     "bbox": [
+      126.0,
+      310.0,
+      172.0,
+      328.0
+     ]
+    },
+    {
+     "r0": 2,
+     "r1": 3,
+     "c0": 1,
+     "c1": 2,
+     "rowspan": 1,
+     "colspan": 1,
+     "bbox": [
+      126.0,
+      328.0,
+      172.0,
+      346.0
+     ]
+    },
+    {
+     "r0": 3,
+     "r1": 4,
+     "c0": 1,
+     "c1": 2,
+     "rowspan": 1,
+     "colspan": 1,
+     "bbox": [
+      126.0,
+      346.0,
+      172.0,
+      364.0
+     ]
+    },
+    {
+     "r0": 0,
+     "r1": 1,
+     "c0": 2,
+     "c1": 3,
+     "rowspan": 1,
+     "colspan": 1,
+     "bbox": [
+      172.0,
+      292.0,
+      212.0,
+      310.0
+     ]
+    },
+    {
+     "r0": 1,
+     "r1": 2,
+     "c0": 2,
+     "c1": 3,
+     "rowspan": 1,
+     "colspan": 1,
+     "bbox": [
+      172.0,
+      310.0,
+      212.0,
+      328.0
+     ]
+    },
+    {
+     "r0": 2,
+     "r1": 3,
+     "c0": 2,
+     "c1": 3,
+     "rowspan": 1,
+     "colspan": 1,
+     "bbox": [
+      172.0,
+      328.0,
+      212.0,
+      346.0
+     ]
+    },
+    {
+     "r0": 3,
+     "r1": 4,
+     "c0": 2,
+     "c1": 3,
+     "rowspan": 1,
+     "colspan": 1,
+     "bbox": [
+      172.0,
+      346.0,
+      212.0,
+      364.0
+     ]
+    },
+    {
+     "r0": 0,
+     "r1": 1,
+     "c0": 3,
+     "c1": 4,
+     "rowspan": 1,
+     "colspan": 1,
+     "bbox": [
+      212.0,
+      292.0,
+      252.0,
+      310.0
+     ]
+    },
+    {
+     "r0": 1,
+     "r1": 2,
+     "c0": 3,
+     "c1": 4,
+     "rowspan": 1,
+     "colspan": 1,
+     "bbox": [
+      212.0,
+      310.0,
+      252.0,
+      328.0
+     ]
+    },
+    {
+     "r0": 2,
+     "r1": 3,
+     "c0": 3,
+     "c1": 4,
+     "rowspan": 1,
+     "colspan": 1,
+     "bbox": [
+      212.0,
+      328.0,
+      252.0,
+      346.0
+     ]
+    },
+    {
+     "r0": 3,
+     "r1": 4,
+     "c0": 3,
+     "c1": 4,
+     "rowspan": 1,
+     "colspan": 1,
+     "bbox": [
+      212.0,
+      346.0,
+      252.0,
+      364.0
+     ]
+    }
+   ],
+   "caption": "Table 1: Small models compared.",
+   "continued": false,
+   "source": "text-layer",
+   "markdown": "**Table 1: Small models compared.**\n| Model |  | Top-1 | Top-5 |\n| --- | --- | --- | --- |\n| ResNet-50 | 25.6M | 76.1 | 92.9 |\n| ViT-B/16 | 86.6M | 77.9 | 93.7 |\n| Ours | 31.0M | 78.4 | 94.1 |",
+   "html": "<table border=\"1\" cellspacing=\"0\" cellpadding=\"4\"><tr><th>Model</th><th></th><th>Top-1</th><th>Top-5</th></tr><tr><td>ResNet-50</td><td>25.6M</td><td>76.1</td><td>92.9</td></tr><tr><td>ViT-B/16</td><td>86.6M</td><td>77.9</td><td>93.7</td></tr><tr><td>Ours</td><td>31.0M</td><td>78.4</td><td>94.1</td></tr></table>",
+   "caption_bbox": [
+    56.0,
+    266.0,
+    190.05,
+    278.37
+   ],
+   "column": 0,
+   "span": false,
+   "unassigned_text": "",
+   "label": "Table 1",
+   "section": null
+  }
+ ],
+ "figures": [],
+ "equations": [
+  {
+   "page": 3,
+   "bbox": [
+    170.0,
+    139.1,
+    316.05,
+    155.59
+   ],
+   "number": "1",
+   "text": "L = ( y - yhat )² / n + lam (1)",
+   "raw_text": "L = ( y - yhat )² / n + lam (1)",
+   "normalized": "L = ( y - yhat )² / n + lam (1)",
+   "latex": null,
+   "glyph_issues": [],
+   "source": "text-layer",
+   "lines": [
+    {
+     "bbox": [
+      170.0,
+      139.1,
+      316.05,
+      155.59
+     ],
+     "text": "L = ( y - yhat )² / n + lam (1)"
+    }
+   ],
+   "multiline": false,
+   "id": "e001",
+   "label": "Eq. 1",
+   "section": "s3"
+  }
+ ],
+ "references": [
+  {
+   "n": 1,
+   "text": "He, K. et al. Deep residual learning for image recognition. CVPR 2016.",
+   "page": 3,
+   "anchor": "p03.b016"
+  },
+  {
+   "n": 2,
+   "text": "Vaswani, A. et al. Attention is all you need. NeurIPS 2017.",
+   "page": 3,
+   "anchor": "p03.b016"
+  },
+  {
+   "n": 3,
+   "text": "Ho, J. et al. Denoising diffusion probabilistic models. NeurIPS 2020.",
+   "page": 3,
+   "anchor": "p03.b016"
+  }
+ ],
+ "decorations": [
+  {
+   "page": 1,
+   "role": "header",
+   "text": "Preprint - Synthetic Layout Probe",
+   "bbox": [
+    56.0,
+    31.4,
+    173.83,
+    42.39
+   ],
+   "reason": "repeated across 3 pages"
+  },
+  {
+   "page": 1,
+   "role": "footer",
+   "text": "- 1 -",
+   "bbox": [
+    300.0,
+    802.33,
+    316.0,
+    814.69
+   ],
+   "reason": "repeated across 3 pages"
+  },
+  {
+   "page": 2,
+   "role": "header",
+   "text": "Preprint - Synthetic Layout Probe",
+   "bbox": [
+    56.0,
+    31.4,
+    173.83,
+    42.39
+   ],
+   "reason": "repeated across 3 pages"
+  },
+  {
+   "page": 2,
+   "role": "footer",
+   "text": "- 2 -",
+   "bbox": [
+    300.0,
+    802.33,
+    316.0,
+    814.69
+   ],
+   "reason": "repeated across 3 pages"
+  },
+  {
+   "page": 3,
+   "role": "header",
+   "text": "Preprint - Synthetic Layout Probe",
+   "bbox": [
+    56.0,
+    31.4,
+    173.83,
+    42.39
+   ],
+   "reason": "repeated across 3 pages"
+  },
+  {
+   "page": 3,
+   "role": "footer",
+   "text": "- 3 -",
+   "bbox": [
+    300.0,
+    802.33,
+    316.0,
+    814.69
+   ],
+   "reason": "repeated across 3 pages"
+  }
+ ],
+ "chunks": [
+  {
+   "id": "k001",
+   "section": null,
+   "section_path": null,
+   "page_from": 1,
+   "page_to": 1,
+   "blocks": [
+    "p01.b001",
+    "p01.b002"
+   ],
+   "text": "A Synthetic Probe for Two-Column PDF Extraction\n\nLayout Probe Group  <probe@example.org>"
+  },
+  {
+   "id": "k002",
+   "section": "s1",
+   "section_path": "Abstract",
+   "page_from": 1,
+   "page_to": 1,
+   "blocks": [
+    "p01.b004"
+   ],
+   "text": "given without needing the original manuscript."
+  },
+  {
+   "id": "k003",
+   "section": "s2",
+   "section_path": "1  Introduction",
+   "page_from": 1,
+   "page_to": 1,
+   "blocks": [
+    "p01.b006",
+    "p01.b007",
+    "p01.b008"
+   ],
+   "text": "Two-column text is the common case in scientific publishing and the common failure case in extraction. A text stream reader walks the glyph order the producer wrote, which often alternates between columns, so a paragraph is reassembled from two unrelated sentences. The fix is geometric: find the gutter, split the page into bands, then read each band column by column.\n\nFurniture is the second hazard. Running heads and page numbers repeat on every page and, once merged into the body, they appear inside the first sentence of each section. A repetition test across pages separates furniture from content without guessing from the font size alone.\n\nWe describe a synthetic two-column document whose only purpose is to expose layout defects in PDF extraction. The page carries a running head, a page number, a ruled table with a merged header cell, and one numbered equation. Every element has a known position, so a parser can be scored against the page it was"
+  },
+  {
+   "id": "k004",
+   "section": "s2",
+   "section_path": "1  Introduction",
+   "page_from": 2,
+   "page_to": 2,
+   "blocks": [
+    "p02.b009",
+    "p02.b010",
+    "p02.b011"
+   ],
+   "text": "The parser keeps each line as a rectangle with its Coverage is measured as kept glyphs over glyphs on font size and direction, detects the vertical gutter, the page. A value near one means the body, and orders lines inside each horizontal band. captions, footnotes and references all survive; a Paragraph breaks come from leading and from value well above one means something was emitted first-line indents; a table or a figure ends the band so twice, usually a table that was also treated as body formulas are never spliced into prose. text.\n\nTable 1: Small models compared.\n\nThe same geometry makes a table checkable: rows and columns are rebuilt from the cell rectangles, merged cells keep their span, and a caption is bound to the table it describes."
+  },
+  {
+   "id": "k005",
+   "section": "s3",
+   "section_path": "2  Method",
+   "page_from": 3,
+   "page_to": 3,
+   "blocks": [
+    "p03.b013",
+    "p03.b014"
+   ],
+   "text": "The residual form keeps the identity path intact and the loss below is the one reported in every ablation that follows.\n\nEquation (1) mixes a Greek lambda, a norm symbol and a superscript so the special-character path is exercised as well as the script path."
+  },
+  {
+   "id": "k006",
+   "section": "s4",
+   "section_path": "References",
+   "page_from": 3,
+   "page_to": 3,
+   "blocks": [
+    "p03.b016"
+   ],
+   "text": "[1] He, K. et al. Deep residual learning for image recognition. CVPR 2016. [2] Vaswani, A. et al. Attention is all you need. NeurIPS 2017. [3] Ho, J. et al. Denoising diffusion probabilistic models. NeurIPS 2020."
+  }
+ ],
+ "quality": {
+  "text_layer_pages": [
+   1,
+   2,
+   3
+  ],
+  "ocr_pages": [],
+  "pages_below_text_threshold": [],
+  "ocr_reports": [],
+  "chars_per_page": [
+   938,
+   699,
+   427
+  ],
+  "total_chars": 2064,
+  "glyph_issue_count": 0,
+  "glyph_issues": [],
+  "text_coverage": 1.023,
+  "warnings": []
+ },
+ "status": "success"
+}

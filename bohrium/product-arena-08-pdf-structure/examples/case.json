@@ -1,0 +1,6 @@
+{
+  "case_id": "case-1",
+  "task": "Extract the document structure, answer questions with page evidence, and report what the paper does not state.",
+  "input": {"pdf": "paper.pdf"},
+  "output_contract": ["markdown", "sections", "tables", "page_count", "references", "evidence", "quality"]
+}

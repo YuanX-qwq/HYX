@@ -1,0 +1,36 @@
+{
+  "model": {
+    "status": "success",
+    "pages": 3,
+    "title": "A Synthetic Probe for Two-Column PDF Extraction",
+    "body_font_size": 10.0,
+    "sections": 4,
+    "tables": 1,
+    "figures": 0,
+    "equations": 1,
+    "references": 3,
+    "decorations": 6,
+    "coverage": 1.023
+  },
+  "selfcheck": {
+    "text_coverage": 1.0,
+    "reading_order_violations": 0,
+    "mid_sentence_splits": 0,
+    "glyph_loss_pct": 0.0
+  },
+  "gates_pass": true
+}
+thought | Build the derived probe, parse it, and check the model before claiming any number | 
+tool_call | make_sample_pdf.build | 
+tool_result | sample built | 
+tool_call | pdfstruct.parse_pdf | 
+tool_result | parsed | 
+tool_call | selfcheck.run | 
+tool_result | checked | 
+artifact | document-json | sha256=b847e38ce0799445d30f12bea77af4e73631f40dbeb8048807382fb3c3c0142d
+artifact | document-md | sha256=716c22fe7252d1e73613a5b052bf767e4b2f6401ebb0c4297750211ed0b10aaf
+artifact | summary | sha256=fd9611042334ed1363a1a76d202b21c80b7b1922792c8c2a0edb71ee2056f8d8
+artifact | input-probe | sha256=bf78c89c071d5a48037ae56c3f1de4fe6612d43258e42de173e859007a99a337
+decision | admission | Sample satisfies the documented gates (coverage 0.92-1.06, order violations <= 2, glyph loss <= 2%), so the run is offered as execution evidence for this skill.
+observation | limits | The probe is Latin-1 only: base-14 fonts carry no Greek, so Greek and norm bars are exercised on real papers (see README validation table), not here.
+trace steps: 13, wall time 5.8s

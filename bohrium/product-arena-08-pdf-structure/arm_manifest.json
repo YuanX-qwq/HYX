@@ -1,0 +1,128 @@
+{
+  "arm_version": "1.1",
+  "paper": {
+    "title": "Scientific PDF structure extraction (Bohrium challenge product-arena-08-3027d350)",
+    "authors": "single agent + skill",
+    "challenge_id": "product-arena-08-3027d350",
+    "year": 2026,
+    "target_claims": [
+      "two-column reading order is preserved",
+      "table grids keep merged-cell spans",
+      "every block carries page + bbox evidence",
+      "unreadable regions are reported, not guessed"
+    ]
+  },
+  "entrypoint": "src/reproduce.py",
+  "environment": {
+    "python_version": "3.13",
+    "dependencies": "pymupdf>=1.24 (PyMuPDF); optional: pytesseract/tesseract for scanned pages",
+    "estimated_runtime_minutes": 0.5,
+    "gpu_required": false,
+    "docker_image": "python:3.13-slim",
+    "extra_packages": [
+      "pymupdf"
+    ]
+  },
+  "execution": {
+    "ran_at": "2026-11-26T11:34:30.740629+00:00",
+    "ran_by": "agent:bohrium-main",
+    "wall_time_s": 5.8,
+    "exit_code": 0,
+    "log_path": "execution/run.log",
+    "artifacts": [
+      {
+        "id": "document-json",
+        "path": "execution/results/parsed/document.json",
+        "type": "data",
+        "format": "json",
+        "checksum_sha256": "b847e38ce0799445d30f12bea77af4e73631f40dbeb8048807382fb3c3c0142d"
+      },
+      {
+        "id": "document-md",
+        "path": "execution/results/parsed/document.md",
+        "type": "data",
+        "format": "other",
+        "checksum_sha256": "716c22fe7252d1e73613a5b052bf767e4b2f6401ebb0c4297750211ed0b10aaf"
+      },
+      {
+        "id": "summary",
+        "path": "execution/results/summary.json",
+        "type": "metric",
+        "format": "json",
+        "checksum_sha256": "fd9611042334ed1363a1a76d202b21c80b7b1922792c8c2a0edb71ee2056f8d8"
+      },
+      {
+        "id": "input-probe",
+        "path": "execution/results/sample.pdf",
+        "type": "data",
+        "format": "pdf",
+        "checksum_sha256": "bf78c89c071d5a48037ae56c3f1de4fe6612d43258e42de173e859007a99a337"
+      }
+    ]
+  },
+  "expected_outputs": [
+    {
+      "name": "document model (sections, blocks, tables, equations, references)",
+      "type": "data",
+      "produced_by": [
+        "document-json"
+      ],
+      "comparison_method": "json_diff",
+      "tolerance": 0
+    },
+    {
+      "name": "anchor-bearing markdown",
+      "type": "data",
+      "produced_by": [
+        "document-md"
+      ],
+      "comparison_method": "exact_match"
+    },
+    {
+      "name": "self-check report",
+      "type": "metric",
+      "produced_by": [
+        "summary"
+      ],
+      "expected_value": {
+        "text_coverage": 1.0,
+        "reading_order_violations": 0,
+        "glyph_loss_pct": 0.0
+      },
+      "comparison_method": "numeric_tolerance",
+      "tolerance": 0.05
+    }
+  ],
+  "characterization": {
+    "path": "characterization.json"
+  },
+  "trace": {
+    "files": [
+      "trace/trace.jsonl"
+    ],
+    "step_count": 13
+  },
+  "skills_used": [
+    {
+      "skill_id": "scientific-pdf-structure",
+      "version": "1.0",
+      "parameters": {
+        "ocr": "auto"
+      }
+    }
+  ],
+  "handoff": {
+    "status": "complete",
+    "hypothesis": "A layout-aware parser (gutters, bands, block-level provenance) fixes column bleed, furniture bleed and structure loss together.",
+    "next_owner_hint": {
+      "modality": "characterization",
+      "suggested_role": "human",
+      "rationale": "extend the characterisation to scanned PDFs once an OCR engine is available in the harness"
+    }
+  },
+  "provenance": {
+    "created_by": "agent",
+    "platform": "bohrium-playground"
+  },
+  "data_sources": []
+}

@@ -75,3 +75,16 @@
 - 自测：python3 intro-related-work-writing/tests/selftest.py（31 项）
 
 同步自 Bohrium 挑战「写作08｜引言与相关工作写作」（product-arena-04-4b82ad21）的提交包。
+
+## bohrium/product-arena-08-pdf-structure
+
+科研 PDF 结构化解析 Skill（`scientific-pdf-structure`）：按版面而非文本流读论文——x 投影找栏间空白、全宽元素切 band、band 内按（列, y, x）排序，页眉页脚按「跨页重复 / 页码模式」判定后移入 `decorations` 保留不删；表格用 `find_tables()` 重建网格并还原 rowspan/colspan 与跨页续表；章节按编号深度建树；公式按堆叠行分组保留编号；扫描页走 OCR，无引擎则标 `source: none` 而不猜字。每个块带 `page + bbox + section + band + source`，Markdown 逐块附 `[pN bID §section]` 锚点。
+
+- 入口：[bohrium/product-arena-08-pdf-structure/SKILL.md](bohrium/product-arena-08-pdf-structure/SKILL.md)
+- 用法与实测：[README.md](bohrium/product-arena-08-pdf-structure/README.md)（ResNet / DDPM / Llama 2 三篇真实论文的覆盖率、顺序违规、字符丢失、结构与表图公式计数）
+- 方法说明：[reference/reading-order.md](bohrium/product-arena-08-pdf-structure/reference/reading-order.md)、[reference/tables.md](bohrium/product-arena-08-pdf-structure/reference/tables.md)、[reference/evidence.md](bohrium/product-arena-08-pdf-structure/reference/evidence.md)
+- 调用示例：[examples/walkthrough.md](bohrium/product-arena-08-pdf-structure/examples/walkthrough.md)（合成示例，非正式案例结果）
+- 运行证据：[execution/](bohrium/product-arena-08-pdf-structure/execution/)、[trace/trace.jsonl](bohrium/product-arena-08-pdf-structure/trace/trace.jsonl)
+- 自测：`python3 bohrium/product-arena-08-pdf-structure/tools/batch_check.py out.csv a.pdf b.pdf`
+
+同步自 Bohrium 挑战「阅读01｜文献文档解析」（product-arena-08-3027d350）的提交包；与上方 `pdf-literature-parser` 同题、不同实现。

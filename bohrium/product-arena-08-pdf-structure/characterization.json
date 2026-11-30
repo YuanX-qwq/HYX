@@ -1,0 +1,84 @@
+{
+  "deviations_from_paper": [
+    {
+      "target": "self-check report",
+      "metric": "relative_error",
+      "actual_value": {"text_coverage": 1.0, "reading_order_violations": 0,
+                       "mid_sentence_splits": 0, "glyph_loss_pct": 0.0},
+      "reference_value": {"text_coverage": 1.0, "reading_order_violations": 0,
+                          "mid_sentence_splits": 0, "glyph_loss_pct": 0.0},
+      "tolerance": 0.05,
+      "score": 1.0,
+      "evidence_artifact": "summary",
+      "explanation": "Independent self-check on the generated probe: every glyph the page carries landed in an element, no column goes backwards inside a band, no glyph is lost. Coverage 1.0 here is the checker's own count (blocks + table cells + figure labels + equations); document.json reports 1.023 because the table's text is counted once as body and once as grid, which is duplication, not gain."
+    },
+    {
+      "target": "document model (sections, blocks, tables, equations, references)",
+      "metric": "exact_match",
+      "actual_value": {"sections": 4, "titles": ["Abstract", "1  Introduction", "2  Method", "References"],
+                       "max_level": 1, "tables": 1, "equations": 1, "references": 3},
+      "reference_value": {"sections": 4, "titles": ["Abstract", "1  Introduction", "2  Method", "References"],
+                          "tables": 1, "equations": 1, "references": 3},
+      "score": 1.0,
+      "evidence_artifact": "document-json",
+      "explanation": "The probe was generated with exactly four headings, one ruled table, one numbered equation and three references. All four are recovered at the right level, in reading order, with the table's merged header kept as a span."
+    },
+    {
+      "target": "table grid",
+      "metric": "exact_match",
+      "actual_value": {"rows": 4, "cols": 4, "merged_header_cells": 2,
+                       "caption": "Table 1: Small models compared."},
+      "reference_value": {"rows": 4, "cols": 4, "merged_header_cells": 2,
+                          "caption": "Table 1: Small models compared."},
+      "score": 1.0,
+      "evidence_artifact": "document-json",
+      "explanation": "The grid is rebuilt from cell rectangles: the header cell spanning the first two columns keeps r0/r1/c0/c1, so 'Model' is not duplicated into a phantom column. The caption is bound one-to-one."
+    },
+    {
+      "target": "anchor-bearing markdown",
+      "metric": "exact_match",
+      "actual_value": {"blocks_with_anchor": 27, "blocks_without_anchor": 0},
+      "reference_value": {"blocks_with_anchor": 27, "blocks_without_anchor": 0},
+      "score": 1.0,
+      "evidence_artifact": "document-md",
+      "explanation": "Every emitted block line carries [pN bID §section]; the anchor is generated from the block record, never typed, so quoting it is equivalent to quoting the rectangle."
+    }
+  ],
+  "envelope": [
+    {"param": "pages", "min": 1, "max": 80, "unit": "pages", "tested": true},
+    {"param": "columns", "min": 1, "max": 3, "unit": "columns", "tested": true},
+    {"param": "column_gutter_width", "min": 10, "max": 60, "unit": "pt", "tested": false},
+    {"param": "dpi_for_ocr", "min": 200, "max": 400, "unit": "dpi", "tested": false}
+  ],
+  "failure_modes": [
+    {
+      "condition": "table drawn with whitespace only, no ruling lines",
+      "symptom": "grid is not emitted; the text stays in the body and quality.warnings names the page",
+      "evidence_artifact": "document-json",
+      "evidence_trace": "trace/trace.jsonl"
+    },
+    {
+      "condition": "page with no text layer and no OCR engine installed",
+      "symptom": "page reported source='none' with ocr_reports[].available=false; no text invented",
+      "evidence_artifact": "document-json"
+    },
+    {
+      "condition": "display equation typeset as stacked rows (fractions, big operators)",
+      "symptom": "equation rows are grouped and kept, but the linear text reads '1 -bt xt-1, btI' instead of a typeset fraction",
+      "evidence_artifact": "document-json"
+    },
+    {
+      "condition": "bibliography whose entry numbering changes mid-section",
+      "symptom": "entry splitting stops early (Llama 2: 13 entries for ~200 items) while the full text remains in the blocks",
+      "evidence_artifact": "summary"
+    }
+  ],
+  "sensitivity": [
+    {"param": "column_gutter_width", "range": "10..60 pt",
+     "outcome_metric": "reading_order_violations", "outcome_range": "0..2"},
+    {"param": "paragraph_leading_factor", "range": "1.15..1.40 x body size",
+     "outcome_metric": "mid_sentence_splits", "outcome_range": "0..24"},
+    {"param": "equation_math_density_threshold", "range": "0.20..0.45",
+     "outcome_metric": "equations", "outcome_range": "2..80"}
+  ]
+}

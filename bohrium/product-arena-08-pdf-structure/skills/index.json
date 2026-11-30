@@ -1,0 +1,29 @@
+{
+  "skills": [
+    {
+      "skill_id": "scientific-pdf-structure",
+      "name": "Scientific PDF Structure",
+      "path": "SKILL.md",
+      "entrypoint": "tools/run_case.py",
+      "library_entrypoint": "tools/pdfstruct.py",
+      "runtime": "python3 (>=3.10) + pymupdf",
+      "description": "Layout-aware parsing of research PDFs into a document model with page/bbox evidence: column order, section tree, table grids with spans, equations, references, and declared unreadable regions.",
+      "resources": [
+        "tools/pdfstruct.py",
+        "tools/tables.py",
+        "tools/mathscan.py",
+        "tools/ocr_bridge.py",
+        "tools/selfcheck.py",
+        "tools/batch_check.py",
+        "tools/run_case.py",
+        "reference/reading-order.md",
+        "reference/tables.md",
+        "reference/evidence.md",
+        "examples/case.json",
+        "examples/walkthrough.md"
+      ],
+      "outputs": ["document.json", "document.md", "chunks.jsonl", "evidence.jsonl", "tables/*.md", "tables/*.html", "result.json"],
+      "dependencies": {"required": ["pymupdf"], "optional": ["pytesseract", "tesseract"]}
+    }
+  ]
+}
