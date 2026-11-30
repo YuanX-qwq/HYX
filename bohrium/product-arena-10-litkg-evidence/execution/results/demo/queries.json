@@ -1,0 +1,295 @@
+[
+  {
+    "id": "Q1",
+    "query": "Which methods appear in both papers, and under what conditions was each used?",
+    "intent": "cross-paper method overlap without pooling conditions",
+    "engine": "litkg.query/2.0.0",
+    "params": {
+      "relation": [
+        "uses",
+        "compares_with"
+      ],
+      "match": "normalized label"
+    },
+    "executed": true,
+    "results": [
+      {
+        "method": "Harmony",
+        "method_id": "m:harmony",
+        "per_study": [
+          {
+            "source_id": "s:paper-primary",
+            "role": "uses",
+            "paragraph_id": "p0018",
+            "quote": "Harmony (Korsunsky et al. 2019) integration pipeline followed the standard approach as typically implemented in Seurat. The initial steps involved normalizing data and"
+          },
+          {
+            "source_id": "s:paper-secondary",
+            "role": "cites_as_background",
+            "paragraph_id": "p0007",
+            "quote": "Harmony (Korsunsky et al. 2019), which first projects all batches into a dimension-reduced space with the help of PCA, and then iterates between cell clustering and ba"
+          }
+        ],
+        "comparable_conditions": false,
+        "note": "same method term; each study's datasets, preprocessing and hyper-parameters are its own and were not pooled"
+      }
+    ],
+    "evidence": [
+      {
+        "source_id": "s:paper-primary",
+        "paragraph_id": "p0018",
+        "quote": "Harmony (Korsunsky et al. 2019) integration pipeline followed the standard approach as typically implemented in Seurat. The initial steps involved normalizing data and"
+      },
+      {
+        "source_id": "s:paper-secondary",
+        "paragraph_id": "p0007",
+        "quote": "Harmony (Korsunsky et al. 2019), which first projects all batches into a dimension-reduced space with the help of PCA, and then iterates between cell clustering and ba"
+      }
+    ],
+    "undetermined": []
+  },
+  {
+    "id": "Q2",
+    "query": "What value does each paper report for a shared metric, and can those values be combined?",
+    "intent": "surface numbers with provenance and refuse to pool them",
+    "engine": "litkg.query/2.0.0",
+    "params": {
+      "relation": "reports"
+    },
+    "executed": true,
+    "results": [
+      {
+        "metric": "ARI",
+        "metric_id": "k:ari",
+        "reported": [
+          {
+            "source_id": "paper-primary",
+            "paragraph_id": "p0053",
+            "value": "",
+            "quote": "ARI). COBRA achieves a favorable balance between removing batch effects and maintaining cell type, compared to existing methods including Seurat, limma, ComBat, sc"
+          },
+          {
+            "source_id": "paper-secondary",
+            "paragraph_id": "p0033",
+            "value": "",
+            "quote": "ARI) to evaluate our method and other comparison methods from different perspectives. Divergence is used to measure the distribution discrepancy between batches, s"
+          }
+        ],
+        "pooled_value": null,
+        "note": "values stay per source; the graph deliberately reports no combined score"
+      },
+      {
+        "metric": "ASWgroup",
+        "metric_id": "k:aswgroup",
+        "reported": [
+          {
+            "source_id": "paper-primary",
+            "paragraph_id": "p0057",
+            "value": "",
+            "quote": "ASWgroup), and differential expression analysis accuracy: precision, AUC, and correlation of log_2FC for differentially expressed genes (DEGs) between before and after"
+          }
+        ],
+        "pooled_value": null,
+        "note": "values stay per source; the graph deliberately reports no combined score"
+      }
+    ],
+    "evidence": [
+      {
+        "source_id": "paper-primary",
+        "paragraph_id": "p0053",
+        "quote": "ARI). COBRA achieves a favorable balance between removing batch effects and maintaining cell type, compared to existing methods including Seurat, limma, ComBat, sc"
+      },
+      {
+        "source_id": "paper-secondary",
+        "paragraph_id": "p0033",
+        "quote": "ARI) to evaluate our method and other comparison methods from different perspectives. Divergence is used to measure the distribution discrepancy between batches, s"
+      },
+      {
+        "source_id": "paper-primary",
+        "paragraph_id": "p0057",
+        "quote": "ASWgroup), and differential expression analysis accuracy: precision, AUC, and correlation of log_2FC for differentially expressed genes (DEGs) between before and after"
+      }
+    ],
+    "undetermined": []
+  },
+  {
+    "id": "Q3",
+    "query": "Do identically named datasets in the two papers refer to the same data?",
+    "intent": "block false merging of same-named datasets",
+    "engine": "litkg.query/2.0.0",
+    "params": {
+      "relation": "same_name_as"
+    },
+    "executed": true,
+    "results": [
+      {
+        "conflict": "dataset identity: 'Human pancreas'",
+        "detail": "paper-primary/p0026 and paper-secondary/p0040 both use the name, but the two papers report neither a shared accession nor a shared sample/cell list",
+        "resolution": "kept as two dataset nodes linked by same_name_as; not merged"
+      }
+    ],
+    "evidence": [
+      {
+        "source_id": "paper-secondary",
+        "paragraph_id": "p0040",
+        "quote": "Pancreas dataset, PBMC dataset has a larger scale, making batch correction tasks on it more challenging."
+      }
+    ],
+    "undetermined": []
+  },
+  {
+    "id": "Q4",
+    "query": "Which method does each paper claim to outperform, in what direction and under what condition?",
+    "intent": "directional, evidence-bound comparative claims",
+    "engine": "litkg.query/2.0.0",
+    "params": {
+      "relation": "outperforms"
+    },
+    "executed": true,
+    "results": [],
+    "evidence": [],
+    "undetermined": [
+      "no sentence states a comparison direction between two committed method nodes"
+    ]
+  },
+  {
+    "id": "Q5",
+    "query": "Which relations are unresolved, conflicting, or only background hearsay?",
+    "intent": "explicit honesty surface for the reviewer",
+    "engine": "litkg.query/2.0.0",
+    "params": {
+      "relations": [
+        "conflicts_with",
+        "cites_as_background"
+      ]
+    },
+    "executed": true,
+    "results": [
+      {
+        "topic": "dataset identity: 'Human pancreas'",
+        "detail": "paper-primary/p0026 and paper-secondary/p0040 both use the name, but the two papers report neither a shared accession nor a shared sample/cell list",
+        "resolution": "kept as two dataset nodes linked by same_name_as; not merged",
+        "kind": "same_name_different_instance"
+      },
+      {
+        "topic": "background-only mentions",
+        "detail": "5 method mentions carry only background or third-party citation evidence and are not counted as this study's usage",
+        "resolution": "typed as cites_as_background; excluded from Q1 usage answers"
+      }
+    ],
+    "evidence": [
+      {
+        "source_id": "paper-secondary",
+        "paragraph_id": "p0040",
+        "quote": "Pancreas dataset, PBMC dataset has a larger scale, making batch correction tasks on it more challenging."
+      },
+      {
+        "source_id": "paper-secondary",
+        "paragraph_id": "p0006",
+        "quote": "BBKNN (Polański et al. 2020) uses the neighborhood graph of cells in batches to perform data integration and batch correction. Scanorama (Hie et al. 2019) is analogo"
+      },
+      {
+        "source_id": "paper-secondary",
+        "paragraph_id": "p0008",
+        "quote": "BERMUDA either pay excessive attention to bridge the distribution difference between datasets or focus too much on the alignment of similar cell clusters, which may le"
+      },
+      {
+        "source_id": "paper-secondary",
+        "paragraph_id": "p0007",
+        "quote": "Harmony (Korsunsky et al. 2019), which first projects all batches into a dimension-reduced space with the help of PCA, and then iterates between cell clustering and ba"
+      },
+      {
+        "source_id": "paper-secondary",
+        "paragraph_id": "p0008",
+        "quote": "HDMC (Wang et al. 2022) address batch effect problem through a hierarchical distribution-matching framework as well as contrastive learning. iMAP (Wang et al. 2021)"
+      },
+      {
+        "source_id": "paper-secondary",
+        "paragraph_id": "p0006",
+        "quote": "MNNs between batches to remove batch effect. They use the identified MNN pairs to compute the batch correction vector and apply it to all cells in the dataset. Late"
+      }
+    ],
+    "undetermined": []
+  },
+  {
+    "id": "Q6",
+    "query": "What changed when the second paper entered the graph?",
+    "intent": "auditable incremental update",
+    "engine": "litkg.query/2.0.0",
+    "params": {
+      "compare": "stage1 vs stage2"
+    },
+    "executed": true,
+    "results": [
+      {
+        "stage1_nodes": 72,
+        "stage2_nodes": 103,
+        "added_nodes": [
+          "a:anthonymathelier",
+          "a:crowetal",
+          "a:duanetal",
+          "a:farahanietal",
+          "a:ghifaryetal",
+          "a:grettonetal",
+          "a:hanzhang",
+          "a:kangetal",
+          "a:longetal",
+          "a:rissoetal",
+          "a:rozantsevetal",
+          "a:stuartetal",
+          "a:xiangxinzhan",
+          "a:yanbinyin",
+          "a:yingetal",
+          "a:yosinskietal",
+          "a:zhangetal",
+          "c:paper-seco:inthethirdpartweintroducedanotherd",
+          "c:paper-seco:inthisarticleweproposeanovelmulti-",
+          "c:paper-seco:onthecontrarydeeplearning-basedmet",
+          "c:paper-seco:specificallywefindandconstrainthes",
+          "d:paper-seco:pancreas",
+          "d:paper-seco:pbmc",
+          "m:bbknn",
+          "m:bermad",
+          "m:bermuda",
+          "m:hdmc",
+          "m:louvain",
+          "m:metaneighbor",
+          "m:mnns",
+          "m:scanorama",
+          "m:seger",
+          "m:seurat",
+          "s:paper-secondary"
+        ],
+        "added_count": 34,
+        "preserved_ids": 69,
+        "preserved_pct": 95.8,
+        "removed_ids": [
+          "m:disgenet",
+          "m:gtp2",
+          "m:stablyexpressedgenes"
+        ],
+        "merged_across_sources": [
+          {
+            "alias": "Harmony",
+            "canonical_id": "m:harmony",
+            "basis": "same method term, identical normalized surface form 'harmony', in paper-primary/p0018 and paper-secondary/p0007; neither mention carries a source-specific qualifier"
+          },
+          {
+            "alias": "ARI",
+            "canonical_id": "k:ari",
+            "basis": "same metric term, identical normalized surface form 'ari', in paper-primary/p0053 and paper-secondary/p0033; neither mention carries a source-specific qualifier"
+          },
+          {
+            "alias": "CCA",
+            "canonical_id": "k:cca",
+            "basis": "same metric term, identical normalized surface form 'cca', in paper-primary/p0005 and paper-secondary/p0007; neither mention carries a source-specific qualifier"
+          }
+        ],
+        "new_conflicts": 1,
+        "note": "stage 1 = primary paper only; stage 2 = primary + secondary. Node ids of stage 1 are kept verbatim; new ids are only added, never renumbered."
+      }
+    ],
+    "evidence": [],
+    "undetermined": []
+  }
+]

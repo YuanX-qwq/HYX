@@ -1,0 +1,79 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "litkg-evidence result.json",
+  "type": "object",
+  "required": ["case_id", "task_id", "status", "results", "sources", "uncertainty", "changes", "artifacts", "metadata"],
+  "properties": {
+    "case_id": {"type": "string", "minLength": 1},
+    "task_id": {"type": "string"},
+    "status": {"enum": ["success", "partial", "failed"]},
+    "results": {
+      "type": "object",
+      "required": ["nodes", "edges", "alignments", "queries", "conflicts"],
+      "properties": {
+        "nodes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "type", "label", "source_id", "locator", "paragraph_id", "quote"],
+            "properties": {
+              "id": {"type": "string"},
+              "type": {"enum": ["study", "author", "method", "dataset", "metric", "task", "sample", "claim"]},
+              "label": {"type": "string", "minLength": 1},
+              "aliases": {"type": "array", "items": {"type": "string"}},
+              "source_id": {"type": "string", "minLength": 1},
+              "locator": {"type": "string", "minLength": 1},
+              "paragraph_id": {"type": "string", "minLength": 1},
+              "locator_type": {"const": "jats_paragraph_id"},
+              "quote": {"type": "string", "minLength": 3},
+              "evidence_strength": {"type": "string"},
+              "section": {"type": "string"}
+            }
+          }
+        },
+        "edges": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "source", "target", "relation", "direction", "conditions", "source_id", "paragraph_id", "evidence"],
+            "properties": {
+              "id": {"type": "string"},
+              "source": {"type": "string"},
+              "target": {"type": "string"},
+              "relation": {"type": "string"},
+              "direction": {"type": "string"},
+              "conditions": {"type": "string"},
+              "source_id": {"type": "string"},
+              "paragraph_id": {"type": "string"},
+              "evidence": {"type": "string", "minLength": 3},
+              "strength": {"type": "string"},
+              "value": {"type": "string"}
+            }
+          }
+        },
+        "alignments": {"type": "array"},
+        "queries": {
+          "type": "array",
+          "minItems": 3,
+          "items": {
+            "type": "object",
+            "required": ["query", "executed", "results", "evidence"],
+            "properties": {
+              "query": {"type": "string"},
+              "executed": {"type": "boolean"},
+              "results": {"type": "array"},
+              "evidence": {"type": "array"},
+              "undetermined": {"type": "array"}
+            }
+          }
+        },
+        "conflicts": {"type": "array"}
+      }
+    },
+    "sources": {"type": "array"},
+    "uncertainty": {"type": "array"},
+    "changes": {"type": "array"},
+    "artifacts": {"type": "array"},
+    "metadata": {"type": "object"}
+  }
+}

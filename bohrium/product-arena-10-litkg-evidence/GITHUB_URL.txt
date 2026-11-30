@@ -1,0 +1,4 @@
+Repository: https://github.com/YuanX-qwq/HYX
+This skill (browsable, no login): https://github.com/YuanX-qwq/HYX/tree/main/bohrium/product-arena-10-litkg-evidence
+SKILL.md raw: https://raw.githubusercontent.com/YuanX-qwq/HYX/main/bohrium/product-arena-10-litkg-evidence/SKILL.md
+Challenge: https://play.bohrium.com/challenge/product-arena-10-760d1a0b

@@ -1,0 +1,29 @@
+{
+  "case_id": "DEMO-SC-BATCH-001",
+  "task_id": "product-arena-10-760d1a0b",
+  "status": "failed",
+  "results": {
+    "nodes": [],
+    "edges": [],
+    "alignments": [],
+    "queries": [],
+    "conflicts": []
+  },
+  "sources": [],
+  "uncertainty": [
+    {
+      "item": "input material",
+      "reason": "no readable paragraphs",
+      "action_required": "check input paths"
+    }
+  ],
+  "changes": [
+    {
+      "step": "1",
+      "action": "read case.json",
+      "note": "case_id=DEMO-SC-BATCH-001, 0 sources"
+    }
+  ],
+  "artifacts": [],
+  "metadata": {}
+}

@@ -1,0 +1,1 @@
+{"case_id": "DEMO-SC-BATCH-001", "task_id": "product-arena-10-760d1a0b", "title": "\u9605\u8bfb15\uff5c\u6587\u732e\u77e5\u8bc6\u56fe\u8c31\u6784\u5efa (demo corpus)", "topic": "single-cell RNA-seq batch-effect correction method comparison", "input_dir": "input", "primary": "primary-material.json", "secondary": "", "manifest": "corpus-manifest.json"}

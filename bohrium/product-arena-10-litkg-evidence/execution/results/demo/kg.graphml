@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns">
+  <key id="t" for="node" attr.name="type" attr.type="string"/>
+  <key id="s" for="node" attr.name="source_id" attr.type="string"/>
+  <key id="p" for="node" attr.name="paragraph_id" attr.type="string"/>
+  <key id="r" for="edge" attr.name="relation" attr.type="string"/>
+  <key id="c" for="edge" attr.name="conditions" attr.type="string"/>
+  <graph id="litkg" edgedefault="directed">
+    <node id="a:anthonymathelier"><data key="t">author</data><data key="s">paper-secondary</data><data key="p">p0001</data></node>
+    <node id="a:baronetal"><data key="t">author</data><data key="s">paper-primary</data><data key="p">p0026</data></node>
+    <node id="a:butleretal"><data key="t">author</data><data key="s">paper-primary</data><data key="p">p0004</data></node>
+    <node id="a:campetal"><data key="t">author</data><data key="s">paper-primary</data><data key="p">p0035</data></node>
+    <node id="a:chenetal"><data key="t">author</data><data key="s">paper-primary</data><data key="p">p0074</data></node>
+    <node id="a:crowetal"><data key="t">author</data><data key="s">paper-secondary</data><data key="p">p0018</data></node>
+    <node id="a:duanetal"><data key="t">author</data><data key="s">paper-secondary</data><data key="p">p0008</data></node>
+    <node id="a:edahiroetal"><data key="t">author</data><data key="s">paper-primary</data><data key="p">p0064</data></node>
+    <node id="a:farahanietal"><data key="t">author</data><data key="s">paper-secondary</data><data key="p">p0014</data></node>
+    <node id="a:finaketal"><data key="t">author</data><data key="s">paper-primary</data><data key="p">p0045</data></node>
+    <node id="a:ghifaryetal"><data key="t">author</data><data key="s">paper-secondary</data><data key="p">p0017</data></node>
+    <node id="a:grettonetal"><data key="t">author</data><data key="s">paper-secondary</data><data key="p">p0017</data></node>
+    <node id="a:haghverdietal"><data key="t">author</data><data key="s">paper-primary</data><data key="p">p0005</data></node>
+    <node id="a:hanetal"><data key="t">author</data><data key="s">paper-primary</data><data key="p">p0027</data></node>
+    <node id="a:hanzhang"><data key="t">author</data><data key="s">paper-secondary</data><data key="p">p0001</data></node>
+    <node id="a:haoetal"><data key="t">author</data><data key="s">paper-primary</data><data key="p">p0005</data></node>
+    <node id="a:hicksetal"><data key="t">author</data><data key="s">paper-primary</data><data key="p">p0074</data></node>
+    <node id="a:hieetal"><data key="t">author</data><data key="s">paper-primary</data><data key="p">p0025</data></node>
+    <node id="a:hsiaoetal"><data key="t">author</data><data key="s">paper-primary</data><data key="p">p0004</data></node>
+    <node id="a:johnsonetal"><data key="t">author</data><data key="s">paper-primary</data><data key="p">p0005</data></node>
+    <node id="a:kangetal"><data key="t">author</data><data key="s">paper-secondary</data><data key="p">p0040</data></node>
+    <node id="a:korsunskyetal"><data key="t">author</data><data key="s">paper-primary</data><data key="p">p0005</data></node>
+    <node id="a:kyungtaekpark"><data key="t">author</data><data key="s">paper-primary</data><data key="p">p0001</data></node>
+    <node id="a:lawetal"><data key="t">author</data><data key="s">paper-primary</data><data key="p">p0071</data></node>
+    <node id="a:linetal"><data key="t">author</data><data key="s">paper-primary</data><data key="p">p0005</data></node>
+    <node id="a:longetal"><data key="t">author</data><data key="s">paper-secondary</data><data key="p">p0017</data></node>
+    <node id="a:lopezetal"><data key="t">author</data><data key="s">paper-primary</data><data key="p">p0005</data></node>
+    <node id="a:lueckenetal"><data key="t">author</data><data key="s">paper-primary</data><data key="p">p0038</data></node>
+    <node id="a:macoskoetal"><data key="t">author</data><data key="s">paper-primary</data><data key="p">p0029</data></node>
+    <node id="a:muraroetal"><data key="t">author</data><data key="s">paper-primary</data><data key="p">p0026</data></node>
+    <node id="a:murisetal"><data key="t">author</data><data key="s">paper-primary</data><data key="p">p0027</data></node>
+    <node id="a:nestorowaetal"><data key="t">author</data><data key="s">paper-primary</data><data key="p">p0030</data></node>
+    <node id="a:pauletal"><data key="t">author</data><data key="s">paper-primary</data><data key="p">p0030</data></node>
+    <node id="a:rissoetal"><data key="t">author</data><data key="s">paper-secondary</data><data key="p">p0005</data></node>
+    <node id="a:ritchieetal"><data key="t">author</data><data key="s">paper-primary</data><data key="p">p0005</data></node>
+    <node id="a:rosenbergetal"><data key="t">author</data><data key="s">paper-primary</data><data key="p">p0031</data></node>
+    <node id="a:rozantsevetal"><data key="t">author</data><data key="s">paper-secondary</data><data key="p">p0028</data></node>
+    <node id="a:russellschwartz"><data key="t">author</data><data key="s">paper-primary</data><data key="p">p0001</data></node>
+    <node id="a:saundersetal"><data key="t">author</data><data key="s">paper-primary</data><data key="p">p0031</data></node>
+    <node id="a:segerstolpeetal"><data key="t">author</data><data key="s">paper-primary</data><data key="p">p0026</data></node>
+    <node id="a:shekharetal"><data key="t">author</data><data key="s">paper-primary</data><data key="p">p0029</data></node>
+    <node id="a:stephensonetal"><data key="t">author</data><data key="s">paper-primary</data><data key="p">p0064</data></node>
+    <node id="a:streetetal"><data key="t">author</data><data key="s">paper-primary</data><data key="p">p0073</data></node>
+    <node id="a:stuartetal"><data key="t">author</data><data key="s">paper-secondary</data><data key="p">p0007</data></node>
+    <node id="a:sujinseo"><data key="t">author</data><data key="s">paper-primary</data><data key="p">p0001</data></node>
+    <node id="a:sunghowon"><data key="t">author</data><data key="s">paper-primary</data><data key="p">p0001</data></node>
+    <node id="a:tianetal"><data key="t">author</data><data key="s">paper-primary</data><data key="p">p0032</data></node>
+    <node id="a:tranetal"><data key="t">author</data><data key="s">paper-primary</data><data key="p">p0024</data></node>
+    <node id="a:wangetal"><data key="t">author</data><data key="s">paper-primary</data><data key="p">p0026</data></node>
+    <node id="a:xiangxinzhan"><data key="t">author</data><data key="s">paper-secondary</data><data key="p">p0001</data></node>
+    <node id="a:xinetal"><data key="t">author</data><data key="s">paper-primary</data><data key="p">p0026</data></node>
+    <node id="a:xiongetal"><data key="t">author</data><data key="s">paper-primary</data><data key="p">p0046</data></node>
+    <node id="a:yanbinyin"><data key="t">author</data><data key="s">paper-secondary</data><data key="p">p0001</data></node>
+    <node id="a:yingetal"><data key="t">author</data><data key="s">paper-secondary</data><data key="p">p0017</data></node>
+    <node id="a:yosinskietal"><data key="t">author</data><data key="s">paper-secondary</data><data key="p">p0021</data></node>
+    <node id="a:zappiaetal"><data key="t">author</data><data key="s">paper-primary</data><data key="p">p0033</data></node>
+    <node id="a:zhangetal"><data key="t">author</data><data key="s">paper-secondary</data><data key="p">p0015</data></node>
+    <node id="a:zhengetal"><data key="t">author</data><data key="s">paper-primary</data><data key="p">p0025</data></node>
+    <node id="a:zuckeretal"><data key="t">author</data><data key="s">paper-primary</data><data key="p">p0012</data></node>
+    <node id="c:paper-prim:usingavarietyofsimulatedandrealscr"><data key="t">claim</data><data key="s">paper-primary</data><data key="p">p0071</data></node>
+    <node id="c:paper-prim:weintroducecobraalinearmodel-based"><data key="t">claim</data><data key="s">paper-primary</data><data key="p">p0002</data></node>
+    <node id="c:paper-prim:weobservedthatpseudo-cellestimatio"><data key="t">claim</data><data key="s">paper-primary</data><data key="p">p0074</data></node>
+    <node id="c:paper-seco:inthethirdpartweintroducedanotherd"><data key="t">claim</data><data key="s">paper-secondary</data><data key="p">p0035</data></node>
+    <node id="c:paper-seco:inthisarticleweproposeanovelmulti-"><data key="t">claim</data><data key="s">paper-secondary</data><data key="p">p0002</data></node>
+    <node id="c:paper-seco:onthecontrarydeeplearning-basedmet"><data key="t">claim</data><data key="s">paper-secondary</data><data key="p">p0036</data></node>
+    <node id="c:paper-seco:specificallywefindandconstrainthes"><data key="t">claim</data><data key="s">paper-secondary</data><data key="p">p0045</data></node>
+    <node id="d:paper-prim:covid-19"><data key="t">dataset</data><data key="s">paper-primary</data><data key="p">p0061</data></node>
+    <node id="d:paper-prim:humanpancreas"><data key="t">dataset</data><data key="s">paper-primary</data><data key="p">p0026</data></node>
+    <node id="d:paper-prim:murine"><data key="t">dataset</data><data key="s">paper-primary</data><data key="p">p0027</data></node>
+    <node id="d:paper-seco:pancreas"><data key="t">dataset</data><data key="s">paper-secondary</data><data key="p">p0040</data></node>
+    <node id="d:paper-seco:pbmc"><data key="t">dataset</data><data key="s">paper-secondary</data><data key="p">p0040</data></node>
+    <node id="k:ari"><data key="t">metric</data><data key="s">paper-primary</data><data key="p">p0053</data></node>
+    <node id="k:aswgroup"><data key="t">metric</data><data key="s">paper-primary</data><data key="p">p0057</data></node>
+    <node id="k:cca"><data key="t">metric</data><data key="s">paper-primary</data><data key="p">p0005</data></node>
+    <node id="m:asw"><data key="t">metric</data><data key="s">paper-primary</data><data key="p">p0035</data></node>
+    <node id="m:bayesianinformationcriterion"><data key="t">metric</data><data key="s">paper-primary</data><data key="p">p0015</data></node>
+    <node id="m:bbknn"><data key="t">method</data><data key="s">paper-secondary</data><data key="p">p0006</data></node>
+    <node id="m:bermad"><data key="t">method</data><data key="s">paper-secondary</data><data key="p">p0035</data></node>
+    <node id="m:bermuda"><data key="t">method</data><data key="s">paper-secondary</data><data key="p">p0008</data></node>
+    <node id="m:cobra"><data key="t">method</data><data key="s">paper-primary</data><data key="p">p0051</data></node>
+    <node id="m:combat"><data key="t">method</data><data key="s">paper-primary</data><data key="p">p0020</data></node>
+    <node id="m:covid-19peripheralbloodmononuclearce"><data key="t">dataset</data><data key="s">paper-primary</data><data key="p">p0062</data></node>
+    <node id="m:findmarkers"><data key="t">method</data><data key="s">paper-primary</data><data key="p">p0045</data></node>
+    <node id="m:harmony"><data key="t">method</data><data key="s">paper-primary</data><data key="p">p0018</data></node>
+    <node id="m:hdmc"><data key="t">method</data><data key="s">paper-secondary</data><data key="p">p0008</data></node>
+    <node id="m:integratelayers"><data key="t">method</data><data key="s">paper-primary</data><data key="p">p0018</data></node>
+    <node id="m:jurkat"><data key="t">sample</data><data key="s">paper-primary</data><data key="p">p0025</data></node>
+    <node id="m:k-means"><data key="t">method</data><data key="s">paper-primary</data><data key="p">p0008</data></node>
+    <node id="m:kolmogorov-smirnov"><data key="t">method</data><data key="s">paper-primary</data><data key="p">p0047</data></node>
+    <node id="m:louvain"><data key="t">method</data><data key="s">paper-secondary</data><data key="p">p0018</data></node>
+    <node id="m:mast"><data key="t">method</data><data key="s">paper-primary</data><data key="p">p0045</data></node>
+    <node id="m:metaneighbor"><data key="t">method</data><data key="s">paper-secondary</data><data key="p">p0018</data></node>
+    <node id="m:mnns"><data key="t">method</data><data key="s">paper-secondary</data><data key="p">p0006</data></node>
+    <node id="m:principalcomponentanalysis"><data key="t">method</data><data key="s">paper-primary</data><data key="p">p0017</data></node>
+    <node id="m:rpca"><data key="t">method</data><data key="s">paper-primary</data><data key="p">p0017</data></node>
+    <node id="m:scanorama"><data key="t">method</data><data key="s">paper-secondary</data><data key="p">p0030</data></node>
+    <node id="m:seger"><data key="t">dataset</data><data key="s">paper-secondary</data><data key="p">p0035</data></node>
+    <node id="m:seurat"><data key="t">method</data><data key="s">paper-secondary</data><data key="p">p0018</data></node>
+    <node id="m:smart-seq2"><data key="t">method</data><data key="s">paper-primary</data><data key="p">p0027</data></node>
+    <node id="m:tabula"><data key="t">dataset</data><data key="s">paper-primary</data><data key="p">p0027</data></node>
+    <node id="m:umap"><data key="t">method</data><data key="s">paper-primary</data><data key="p">p0017</data></node>
+    <node id="s:paper-primary"><data key="t">study</data><data key="s">paper-primary</data><data key="p">p0001</data></node>
+    <node id="s:paper-secondary"><data key="t">study</data><data key="s">paper-secondary</data><data key="p">p0001</data></node>
+    <edge source="s:paper-primary" target="d:paper-prim:covid-19"><data key="r">evaluates_on</data><data key="c">not stated in the evidencing sentence</data></edge>
+    <edge source="s:paper-primary" target="d:paper-prim:humanpancreas"><data key="r">evaluates_on</data><data key="c">scope: a total of 14 767</data></edge>
+    <edge source="s:paper-primary" target="d:paper-prim:murine"><data key="r">evaluates_on</data><data key="c">not stated in the evidencing sentence</data></edge>
+    <edge source="s:paper-primary" target="m:asw"><data key="r">uses</data><data key="c">scope: DEGs between before and after</data></edge>
+    <edge source="s:paper-primary" target="m:bayesianinformationcriterion"><data key="r">uses</data><data key="c">not stated in the evidencing sentence</data></edge>
+    <edge source="s:paper-primary" target="m:cobra"><data key="r">uses</data><data key="c">not stated in the evidencing sentence</data></edge>
+    <edge source="s:paper-primary" target="m:combat"><data key="r">uses</data><data key="c">scope: COBRA</data></edge>
+    <edge source="s:paper-primary" target="m:findmarkers"><data key="r">uses</data><data key="c">scope: implementing the MAST algorithm</data></edge>
+    <edge source="s:paper-primary" target="m:harmony"><data key="r">uses</data><data key="c">scope: Seurat</data></edge>
+    <edge source="s:paper-primary" target="m:integratelayers"><data key="r">uses</data><data key="c">scope: method</data></edge>
+    <edge source="s:paper-primary" target="m:jurkat"><data key="r">uses</data><data key="c">not stated in the evidencing sentence</data></edge>
+    <edge source="s:paper-primary" target="m:k-means"><data key="r">uses</data><data key="c">scope: dimension reduced matrix</data></edge>
+    <edge source="s:paper-primary" target="m:kolmogorov-smirnov"><data key="r">uses</data><data key="c">scope: Gene Ontology</data></edge>
+    <edge source="s:paper-primary" target="m:mast"><data key="r">uses</data><data key="c">scope: implementing the MAST algorithm</data></edge>
+    <edge source="s:paper-primary" target="m:covid-19peripheralbloodmononuclearce"><data key="r">uses</data><data key="c">not stated in the evidencing sentence</data></edge>
+    <edge source="s:paper-primary" target="m:principalcomponentanalysis"><data key="r">uses</data><data key="c">scope: all batches</data></edge>
+    <edge source="s:paper-primary" target="m:rpca"><data key="r">compares_with</data><data key="c">scope: comparison</data></edge>
+    <edge source="s:paper-primary" target="m:smart-seq2"><data key="r">uses</data><data key="c">not stated in the evidencing sentence</data></edge>
+    <edge source="s:paper-primary" target="m:tabula"><data key="r">uses</data><data key="c">not stated in the evidencing sentence</data></edge>
+    <edge source="s:paper-primary" target="m:umap"><data key="r">uses</data><data key="c">scope: a low-dimensional space</data></edge>
+    <edge source="s:paper-primary" target="k:ari"><data key="r">reports</data><data key="c">not stated in the evidencing sentence</data></edge>
+    <edge source="s:paper-primary" target="k:aswgroup"><data key="r">reports</data><data key="c">scope: batch within each group</data></edge>
+    <edge source="s:paper-primary" target="c:paper-prim:weintroducecobraalinearmodel-based"><data key="r">supports</data><data key="c">not stated in the evidencing sentence</data></edge>
+    <edge source="s:paper-primary" target="c:paper-prim:usingavarietyofsimulatedandrealscr"><data key="r">supports</data><data key="c">scope: removing batch effects while maintaining</data></edge>
+    <edge source="s:paper-primary" target="c:paper-prim:weobservedthatpseudo-cellestimatio"><data key="r">supports</data><data key="c">not stated in the evidencing sentence</data></edge>
+    <edge source="s:paper-secondary" target="d:paper-seco:pancreas"><data key="r">evaluates_on</data><data key="c">scope: it more challenging</data></edge>
+    <edge source="s:paper-secondary" target="d:paper-seco:pbmc"><data key="r">evaluates_on</data><data key="c">scope: more complex scRNA-seq datasets</data></edge>
+    <edge source="s:paper-secondary" target="m:bbknn"><data key="r">cites_as_background</data><data key="c">scope: batches to perform data integration</data></edge>
+    <edge source="s:paper-secondary" target="m:bermad"><data key="r">uses</data><data key="c">not stated in the evidencing sentence</data></edge>
+    <edge source="s:paper-secondary" target="m:bermad"><data key="r">uses</data><data key="c">scope: others on real data</data></edge>
+    <edge source="s:paper-secondary" target="m:bermuda"><data key="r">cites_as_background</data><data key="c">scope: alignment of similar cell clusters</data></edge>
+    <edge source="s:paper-secondary" target="m:harmony"><data key="r">cites_as_background</data><data key="c">scope: help of PCA</data></edge>
+    <edge source="s:paper-secondary" target="m:hdmc"><data key="r">cites_as_background</data><data key="c">not stated in the evidencing sentence</data></edge>
+    <edge source="s:paper-secondary" target="m:louvain"><data key="r">uses</data><data key="c">scope: data with Louvain algorithm</data></edge>
+    <edge source="s:paper-secondary" target="m:metaneighbor"><data key="r">uses</data><data key="c">not stated in the evidencing sentence</data></edge>
+    <edge source="s:paper-secondary" target="m:mnns"><data key="r">cites_as_background</data><data key="c">not stated in the evidencing sentence</data></edge>
+    <edge source="s:paper-secondary" target="m:scanorama"><data key="r">uses</data><data key="c">scope: MNN</data></edge>
+    <edge source="s:paper-secondary" target="m:seurat"><data key="r">uses</data><data key="c">scope: data with Louvain algorithm</data></edge>
+    <edge source="s:paper-secondary" target="k:ari"><data key="r">reports</data><data key="c">not stated in the evidencing sentence</data></edge>
+    <edge source="s:paper-secondary" target="c:paper-seco:inthisarticleweproposeanovelmulti-"><data key="r">supports</data><data key="c">scope: dual-channel framework to address the</data></edge>
+    <edge source="s:paper-secondary" target="c:paper-seco:inthethirdpartweintroducedanotherd"><data key="r">supports</data><data key="c">scope: a different sequencing technique called</data></edge>
+    <edge source="s:paper-secondary" target="c:paper-seco:onthecontrarydeeplearning-basedmet"><data key="r">supports</data><data key="c">not stated in the evidencing sentence</data></edge>
+    <edge source="s:paper-secondary" target="c:paper-seco:specificallywefindandconstrainthes"><data key="r">supports</data><data key="c">not stated in the evidencing sentence</data></edge>
+    <edge source="d:paper-prim:humanpancreas" target="d:paper-seco:pancreas"><data key="r">same_name_as</data><data key="c">name identity only; no shared accession, sample list or preprocessing reported</data></edge>
+  </graph>
+</graphml>

@@ -1,0 +1,19 @@
+{
+  "_note": "Example curation file produced by the agent after reading examples/demo/out/qc.json and the candidate evidence. It only removes or retypes nodes whose quote shows they are not the type the mechanical pass guessed; nothing is added without text evidence.",
+  "reject_nodes": [
+    "m:gtp2",
+    "m:cd14",
+    "m:stablyexpressedgenes",
+    "m:bayes",
+    "m:disgenet"
+  ],
+  "retype_nodes": {
+    "m:asw": "metric",
+    "m:bayesianinformationcriterion": "metric",
+    "m:jurkat": "sample",
+    "m:tabula": "dataset",
+    "m:seger": "dataset",
+    "m:covid-19peripheralbloodmononuclearce": "dataset"
+  },
+  "reject_edges": []
+}

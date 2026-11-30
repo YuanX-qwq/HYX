@@ -1,0 +1,67 @@
+{
+  "case_id": "DEMO-SC-BATCH-001",
+  "status": "success",
+  "sources": [
+    {
+      "source_id": "paper-primary",
+      "doi": "10.1093/bioinformatics/btag660",
+      "license": "This is an Open Access article distributed under the terms of the Creative Commons Attribution License (https://creative",
+      "paragraphs": 84,
+      "pid_scheme": "provided"
+    },
+    {
+      "source_id": "paper-secondary",
+      "doi": "10.1093/bioinformatics/btae127",
+      "license": "This is an Open Access article distributed under the terms of the Creative Commons Attribution License (https://creative",
+      "paragraphs": 57,
+      "pid_scheme": "provided"
+    }
+  ],
+  "nodes": 103,
+  "edges": 44,
+  "nodes_by_type": {
+    "author": 59,
+    "claim": 7,
+    "dataset": 8,
+    "method": 21,
+    "metric": 5,
+    "sample": 1,
+    "study": 2
+  },
+  "alignments": 12,
+  "conflicts": 1,
+  "queries_executed": 6,
+  "query_rows": {
+    "Q1": 1,
+    "Q2": 2,
+    "Q3": 1,
+    "Q4": 0,
+    "Q5": 2,
+    "Q6": 1
+  },
+  "quotes_checked": 147,
+  "quotes_failed": 0,
+  "qc_checks_passed": 10,
+  "qc_checks_total": 10,
+  "incremental": {
+    "stage1_nodes": 72,
+    "stage2_nodes": 103,
+    "preserved_pct": 95.8,
+    "added": 34
+  },
+  "wall_time_s": 2.89,
+  "python": "3.13.18",
+  "selftest_exit": 0,
+  "artifact_sha256": {
+    "edges.csv": "6fad48dbb3d75e276dc8016b1e0389211140f5be43519f50a82fdd372517d072",
+    "incremental_diff.json": "0be78294071f5189e4650a81727f01009baae8744afca396b60f17f9e5f02142",
+    "kg.cypher": "a483cb9b45737b37d9e358218bd75e4fcd5a1be148ca47402ae7bcf0c1e19922",
+    "kg.graphml": "0dc503170ce0116b646299073046cd948e7689cd30e8704dde8574883fdbf4b1",
+    "kg.html": "b5a395331bb92273345a3317c1b25352e8e46cb39e6c8802a2a9d77f33855fda",
+    "kg.json": "74da1a3cd2dd86f5afec7082351afb126ffa6d91f44bd501d2ec3c80dbd013d0",
+    "nodes.csv": "6342f9d0bfdd02fe50f4bf3a8f515c45ad958ee79e10508446702d84461ae8e5",
+    "qc.json": "7f1fa6bfe08c28917ec90f2bd3c5184d1d9095824300f0d53cc0591146b6fe81",
+    "queries.json": "41bb51a12095140e77cf7cb90d15157223bb8a6b9c9a5282078cee984d3f891b",
+    "result.json": "b5a60a7a90844aaa08582a3da4f76d7989d78493c6a14858eb547d89a9079465"
+  }
+}

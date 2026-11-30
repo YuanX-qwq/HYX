@@ -1,0 +1,3185 @@
+{
+  "case_id": "DEMO-SC-BATCH-001",
+  "task_id": "product-arena-10-760d1a0b",
+  "status": "success",
+  "results": {
+    "nodes": [
+      {
+        "id": "a:anthonymathelier",
+        "type": "author",
+        "label": "Anthony Mathelier",
+        "aliases": [],
+        "source_id": "paper-secondary",
+        "locator": "p0001",
+        "paragraph_id": "p0001",
+        "locator_type": "jats_paragraph_id",
+        "quote": "Removal of batch effect between multiple datasets from different experimental platforms has become an urgent problem, since single-cell RNA sequencing (scRNA-seq) techniques developed rapidly. ",
+        "evidence_strength": "metadata",
+        "section": ""
+      },
+      {
+        "id": "a:baronetal",
+        "type": "author",
+        "label": "Baron et al.",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0026",
+        "paragraph_id": "p0026",
+        "locator_type": "jats_paragraph_id",
+        "quote": "n pancreas dataset was acquired from five distinct sources (Baron et al. 2016, Muraro et al. 2016, Segerstolpe et al. 2016, Wang et",
+        "evidence_strength": "citation_marker",
+        "section": ""
+      },
+      {
+        "id": "a:butleretal",
+        "type": "author",
+        "label": "Butler et al.",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0004",
+        "paragraph_id": "p0004",
+        "locator_type": "jats_paragraph_id",
+        "quote": "e nuisance variations, misleading conclusions may be drawn (Butler et al. 2018). Moreover, inherent biological heterogeneity contribu",
+        "evidence_strength": "citation_marker",
+        "section": ""
+      },
+      {
+        "id": "a:campetal",
+        "type": "author",
+        "label": "Camp et al.",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0035",
+        "paragraph_id": "p0035",
+        "locator_type": "jats_paragraph_id",
+        "quote": ". Using parameters derived from the Camp reference dataset (Camp et al. 2015), we simulated 5000 cells across 1000 genes, distribut",
+        "evidence_strength": "citation_marker",
+        "section": ""
+      },
+      {
+        "id": "a:chenetal",
+        "type": "author",
+        "label": "Chen et al.",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0074",
+        "paragraph_id": "p0074",
+        "locator_type": "jats_paragraph_id",
+        "quote": "pping algorithms to publicly available single-cell atlases (Chen et al. 2021) could improve accuracy of clustering and downstream c",
+        "evidence_strength": "citation_marker",
+        "section": ""
+      },
+      {
+        "id": "a:crowetal",
+        "type": "author",
+        "label": "Crow et al.",
+        "aliases": [],
+        "source_id": "paper-secondary",
+        "locator": "p0018",
+        "paragraph_id": "p0018",
+        "locator_type": "jats_paragraph_id",
+        "quote": "en batches. Therefore, we run the MetaNeighbor algorithm of Crow et al. (2018) to calculate the similarity score of the cell cluste",
+        "evidence_strength": "citation_marker",
+        "section": ""
+      },
+      {
+        "id": "a:duanetal",
+        "type": "author",
+        "label": "Duan et al.",
+        "aliases": [],
+        "source_id": "paper-secondary",
+        "locator": "p0008",
+        "paragraph_id": "p0008",
+        "locator_type": "jats_paragraph_id",
+        "quote": "eep autoencoders and generative adversarial networks. mtSC (Duan et al. 2021) regards each dataset as an individual task to train a",
+        "evidence_strength": "citation_marker",
+        "section": ""
+      },
+      {
+        "id": "a:edahiroetal",
+        "type": "author",
+        "label": "Edahiro et al.",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0064",
+        "paragraph_id": "p0064",
+        "locator_type": "jats_paragraph_id",
+        "quote": "healthy and severe patients, consistent with findings from Edahiro et al. (2023) (Fig. 4e).",
+        "evidence_strength": "citation_marker",
+        "section": ""
+      },
+      {
+        "id": "a:farahanietal",
+        "type": "author",
+        "label": "Farahani et al.",
+        "aliases": [],
+        "source_id": "paper-secondary",
+        "locator": "p0014",
+        "paragraph_id": "p0014",
+        "locator_type": "jats_paragraph_id",
+        "quote": "by minimizing the distribution difference between domains (Farahani et al. 2021). The mainstream method of domain adaptation is to per",
+        "evidence_strength": "citation_marker",
+        "section": ""
+      },
+      {
+        "id": "a:finaketal",
+        "type": "author",
+        "label": "Finak et al.",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0045",
+        "paragraph_id": "p0045",
+        "locator_type": "jats_paragraph_id",
+        "quote": "the Seurat R package, with implementing the MAST algorithm (Finak et al. 2015). Genes were considered DEGs if they met the criteria",
+        "evidence_strength": "citation_marker",
+        "section": ""
+      },
+      {
+        "id": "a:ghifaryetal",
+        "type": "author",
+        "label": "Ghifary et al.",
+        "aliases": [],
+        "source_id": "paper-secondary",
+        "locator": "p0017",
+        "paragraph_id": "p0017",
+        "locator_type": "jats_paragraph_id",
+        "quote": "S), and performs well in many deep transfer learning tasks (Ghifary et al. 2014, Long et al. 2017, Ying et al. 2018). The detailed int",
+        "evidence_strength": "citation_marker",
+        "section": ""
+      },
+      {
+        "id": "a:grettonetal",
+        "type": "author",
+        "label": "Gretton et al.",
+        "aliases": [],
+        "source_id": "paper-secondary",
+        "locator": "p0017",
+        "paragraph_id": "p0017",
+        "locator_type": "jats_paragraph_id",
+        "quote": "autoencoder. We choose the maximum mean discrepancy (MMD) (Gretton et al. 2012) between different batches as the measure of distribut",
+        "evidence_strength": "citation_marker",
+        "section": ""
+      },
+      {
+        "id": "a:haghverdietal",
+        "type": "author",
+        "label": "Haghverdi et al.",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0005",
+        "paragraph_id": "p0005",
+        "locator_type": "jats_paragraph_id",
+        "quote": "(CCA) and reciprocal PCA (RPCA) (Hao et al. 2024), fastMNN (Haghverdi et al. 2018), and Harmony (Korsunsky et al. 2019), first embed cel",
+        "evidence_strength": "citation_marker",
+        "section": ""
+      },
+      {
+        "id": "a:hanetal",
+        "type": "author",
+        "label": "Han et al.",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0027",
+        "paragraph_id": "p0027",
+        "locator_type": "jats_paragraph_id",
+        "quote": "t scRNA-seq technologies. The first dataset was produced by Han et al. (2018) through Microwell-Seq, and the second by the Tabula",
+        "evidence_strength": "citation_marker",
+        "section": ""
+      },
+      {
+        "id": "a:hanzhang",
+        "type": "author",
+        "label": "Han Zhang",
+        "aliases": [],
+        "source_id": "paper-secondary",
+        "locator": "p0001",
+        "paragraph_id": "p0001",
+        "locator_type": "jats_paragraph_id",
+        "quote": "Removal of batch effect between multiple datasets from different experimental platforms has become an urgent problem, since single-cell RNA sequencing (scRNA-seq) techniques developed rapidly. ",
+        "evidence_strength": "metadata",
+        "section": ""
+      },
+      {
+        "id": "a:haoetal",
+        "type": "author",
+        "label": "Hao et al.",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0005",
+        "paragraph_id": "p0005",
+        "locator_type": "jats_paragraph_id",
+        "quote": "nical correlation analysis (CCA) and reciprocal PCA (RPCA) (Hao et al. 2024), fastMNN (Haghverdi et al. 2018), and Harmony (Korsun",
+        "evidence_strength": "citation_marker",
+        "section": ""
+      },
+      {
+        "id": "a:hicksetal",
+        "type": "author",
+        "label": "Hicks et al.",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0074",
+        "paragraph_id": "p0074",
+        "locator_type": "jats_paragraph_id",
+        "quote": "other biological effects dominate the clustering structure (Hicks et al. 2015). Specifically, when strong phenotypic or environmenta",
+        "evidence_strength": "citation_marker",
+        "section": ""
+      },
+      {
+        "id": "a:hieetal",
+        "type": "author",
+        "label": "Hie et al.",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0025",
+        "paragraph_id": "p0025",
+        "locator_type": "jats_paragraph_id",
+        "quote": "he dataset comprises three sets of data (Zheng et al. 2017, Hie et al. 2019), each with a specific cell type composition. The firs",
+        "evidence_strength": "citation_marker",
+        "section": ""
+      },
+      {
+        "id": "a:hsiaoetal",
+        "type": "author",
+        "label": "Hsiao et al.",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0004",
+        "paragraph_id": "p0004",
+        "locator_type": "jats_paragraph_id",
+        "quote": "encing platforms, and data processing steps across batches (Hsiao et al. 2020). Without proper correction of these nuisance variatio",
+        "evidence_strength": "citation_marker",
+        "section": ""
+      },
+      {
+        "id": "a:johnsonetal",
+        "type": "author",
+        "label": "Johnson et al.",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0005",
+        "paragraph_id": "p0005",
+        "locator_type": "jats_paragraph_id",
+        "quote": "based methods, such as limma (Ritchie et al. 2015), ComBat (Johnson et al. 2007), and scMerge2 (Lin et al. 2023), gene-wisely estimate",
+        "evidence_strength": "citation_marker",
+        "section": ""
+      },
+      {
+        "id": "a:kangetal",
+        "type": "author",
+        "label": "Kang et al.",
+        "aliases": [],
+        "source_id": "paper-secondary",
+        "locator": "p0040",
+        "paragraph_id": "p0040",
+        "locator_type": "jats_paragraph_id",
+        "quote": ". This is a human peripheral blood monocular cells dataset (Kang et al. 2018) where technical variations are confounded with biolog",
+        "evidence_strength": "citation_marker",
+        "section": ""
+      },
+      {
+        "id": "a:korsunskyetal",
+        "type": "author",
+        "label": "Korsunsky et al.",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0005",
+        "paragraph_id": "p0005",
+        "locator_type": "jats_paragraph_id",
+        "quote": "et al. 2024), fastMNN (Haghverdi et al. 2018), and Harmony (Korsunsky et al. 2019), first embed cells in a shared low-dimensional space",
+        "evidence_strength": "citation_marker",
+        "section": ""
+      },
+      {
+        "id": "a:kyungtaekpark",
+        "type": "author",
+        "label": "Kyungtaek Park",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0001",
+        "paragraph_id": "p0001",
+        "locator_type": "jats_paragraph_id",
+        "quote": "Single-cell RNA sequencing (scRNA-seq) enables high-resolution profiling of cellular heterogeneity, yet batch effects remain a critical challenge in data integration. ",
+        "evidence_strength": "metadata",
+        "section": ""
+      },
+      {
+        "id": "a:lawetal",
+        "type": "author",
+        "label": "Law et al.",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0071",
+        "paragraph_id": "p0071",
+        "locator_type": "jats_paragraph_id",
+        "quote": "es comparable or superior performance to the other methods (Law et al. 2014, Ritchie et al. 2015). COBRA is also able to effective",
+        "evidence_strength": "citation_marker",
+        "section": ""
+      },
+      {
+        "id": "a:linetal",
+        "type": "author",
+        "label": "Lin et al.",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0005",
+        "paragraph_id": "p0005",
+        "locator_type": "jats_paragraph_id",
+        "quote": "e et al. 2015), ComBat (Johnson et al. 2007), and scMerge2 (Lin et al. 2023), gene-wisely estimate batch effects by including batc",
+        "evidence_strength": "citation_marker",
+        "section": ""
+      },
+      {
+        "id": "a:longetal",
+        "type": "author",
+        "label": "Long et al.",
+        "aliases": [],
+        "source_id": "paper-secondary",
+        "locator": "p0017",
+        "paragraph_id": "p0017",
+        "locator_type": "jats_paragraph_id",
+        "quote": "in many deep transfer learning tasks (Ghifary et al. 2014, Long et al. 2017, Ying et al. 2018). The detailed introduction of MMD i",
+        "evidence_strength": "citation_marker",
+        "section": ""
+      },
+      {
+        "id": "a:lopezetal",
+        "type": "author",
+        "label": "Lopez et al.",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0005",
+        "paragraph_id": "p0005",
+        "locator_type": "jats_paragraph_id",
+        "quote": "rge datasets. Generative model-based methods, such as scVI (Lopez et al. 2018), produce a batch-corrected gene expression matrix by",
+        "evidence_strength": "citation_marker",
+        "section": ""
+      },
+      {
+        "id": "a:lueckenetal",
+        "type": "author",
+        "label": "Luecken et al.",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0038",
+        "paragraph_id": "p0038",
+        "locator_type": "jats_paragraph_id",
+        "quote": "is computed by treating batch labels as clusters. Following Luecken et al. (2022), ASW is calculated as a weighted average across all",
+        "evidence_strength": "citation_marker",
+        "section": ""
+      },
+      {
+        "id": "a:macoskoetal",
+        "type": "author",
+        "label": "Macosko et al.",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0029",
+        "paragraph_id": "p0029",
+        "locator_type": "jats_paragraph_id",
+        "quote": "ined using drop-seq technology from two independent groups (Macosko et al. 2015, Shekhar et al. 2016), comprising 26 830 cells in the",
+        "evidence_strength": "citation_marker",
+        "section": ""
+      },
+      {
+        "id": "a:muraroetal",
+        "type": "author",
+        "label": "Muraro et al.",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0026",
+        "paragraph_id": "p0026",
+        "locator_type": "jats_paragraph_id",
+        "quote": "was acquired from five distinct sources (Baron et al. 2016, Muraro et al. 2016, Segerstolpe et al. 2016, Wang et al. 2016, Xin et al.",
+        "evidence_strength": "citation_marker",
+        "section": ""
+      },
+      {
+        "id": "a:murisetal",
+        "type": "author",
+        "label": "Muris et al.",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0027",
+        "paragraph_id": "p0027",
+        "locator_type": "jats_paragraph_id",
+        "quote": "-Seq, and the second by the Tabula Muris Consortium (Tabula Muris et al. 2018) using Smart-Seq2 protocols. We integrated a total of",
+        "evidence_strength": "citation_marker",
+        "section": ""
+      },
+      {
+        "id": "a:nestorowaetal",
+        "type": "author",
+        "label": "Nestorowa et al.",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0030",
+        "paragraph_id": "p0030",
+        "locator_type": "jats_paragraph_id",
+        "quote": "etic stem and progenitor cells: The dataset was obtained by Nestorowa et al. (2016) and Paul et al. (2015), which were sequenced using t",
+        "evidence_strength": "citation_marker",
+        "section": ""
+      },
+      {
+        "id": "a:pauletal",
+        "type": "author",
+        "label": "Paul et al.",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0030",
+        "paragraph_id": "p0030",
+        "locator_type": "jats_paragraph_id",
+        "quote": "ls: The dataset was obtained by Nestorowa et al. (2016) and Paul et al. (2015), which were sequenced using the SMART-seq2 and MARS-",
+        "evidence_strength": "citation_marker",
+        "section": ""
+      },
+      {
+        "id": "a:rissoetal",
+        "type": "author",
+        "label": "Risso et al.",
+        "aliases": [],
+        "source_id": "paper-secondary",
+        "locator": "p0005",
+        "paragraph_id": "p0005",
+        "locator_type": "jats_paragraph_id",
+        "quote": "er method proposed for microarray gene expression data, and Risso et al. (2018) applied it to scRNA-seq data. Combat uses an empiric",
+        "evidence_strength": "citation_marker",
+        "section": ""
+      },
+      {
+        "id": "a:ritchieetal",
+        "type": "author",
+        "label": "Ritchie et al.",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0005",
+        "paragraph_id": "p0005",
+        "locator_type": "jats_paragraph_id",
+        "quote": "been developed. Linear model-based methods, such as limma (Ritchie et al. 2015), ComBat (Johnson et al. 2007), and scMerge2 (Lin et a",
+        "evidence_strength": "citation_marker",
+        "section": ""
+      },
+      {
+        "id": "a:rosenbergetal",
+        "type": "author",
+        "label": "Rosenberg et al.",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0031",
+        "paragraph_id": "p0031",
+        "locator_type": "jats_paragraph_id",
+        "quote": "es two mouse brain datasets from Saunders et al. (2018) and Rosenberg et al. (2018) to evaluate the effectiveness of batch correction st",
+        "evidence_strength": "citation_marker",
+        "section": ""
+      },
+      {
+        "id": "a:rozantsevetal",
+        "type": "author",
+        "label": "Rozantsev et al.",
+        "aliases": [],
+        "source_id": "paper-secondary",
+        "locator": "p0028",
+        "paragraph_id": "p0028",
+        "locator_type": "jats_paragraph_id",
+        "quote": "ative power of the method, leading to declined performance (Rozantsev et al. 2018). Rozantsev et al. (2018) proposed a two-stream archit",
+        "evidence_strength": "citation_marker",
+        "section": ""
+      },
+      {
+        "id": "a:russellschwartz",
+        "type": "author",
+        "label": "Russell Schwartz",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0001",
+        "paragraph_id": "p0001",
+        "locator_type": "jats_paragraph_id",
+        "quote": "Single-cell RNA sequencing (scRNA-seq) enables high-resolution profiling of cellular heterogeneity, yet batch effects remain a critical challenge in data integration. ",
+        "evidence_strength": "metadata",
+        "section": ""
+      },
+      {
+        "id": "a:saundersetal",
+        "type": "author",
+        "label": "Saunders et al.",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0031",
+        "paragraph_id": "p0031",
+        "locator_type": "jats_paragraph_id",
+        "quote": "brain: This dataset combines two mouse brain datasets from Saunders et al. (2018) and Rosenberg et al. (2018) to evaluate the effectiv",
+        "evidence_strength": "citation_marker",
+        "section": ""
+      },
+      {
+        "id": "a:segerstolpeetal",
+        "type": "author",
+        "label": "Segerstolpe et al.",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0026",
+        "paragraph_id": "p0026",
+        "locator_type": "jats_paragraph_id",
+        "quote": "ve distinct sources (Baron et al. 2016, Muraro et al. 2016, Segerstolpe et al. 2016, Wang et al. 2016, Xin et al. 2016), consisting of pre",
+        "evidence_strength": "citation_marker",
+        "section": ""
+      },
+      {
+        "id": "a:shekharetal",
+        "type": "author",
+        "label": "Shekhar et al.",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0029",
+        "paragraph_id": "p0029",
+        "locator_type": "jats_paragraph_id",
+        "quote": "echnology from two independent groups (Macosko et al. 2015, Shekhar et al. 2016), comprising 26 830 cells in the first batch and 44 80",
+        "evidence_strength": "citation_marker",
+        "section": ""
+      },
+      {
+        "id": "a:stephensonetal",
+        "type": "author",
+        "label": "Stephenson et al.",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0064",
+        "paragraph_id": "p0064",
+        "locator_type": "jats_paragraph_id",
+        "quote": "and dendritic cells following after the COVID-19 infection (Stephenson et al. 2021). COBRA’s results exhibited a significant enrichment w",
+        "evidence_strength": "citation_marker",
+        "section": ""
+      },
+      {
+        "id": "a:streetetal",
+        "type": "author",
+        "label": "Street et al.",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0073",
+        "paragraph_id": "p0073",
+        "locator_type": "jats_paragraph_id",
+        "quote": "ed. After correction, the pseudotime inferred by Slingshot (Street et al. 2018) followed the ground-truth ordering within each linage",
+        "evidence_strength": "citation_marker",
+        "section": ""
+      },
+      {
+        "id": "a:stuartetal",
+        "type": "author",
+        "label": "Stuart et al.",
+        "aliases": [],
+        "source_id": "paper-secondary",
+        "locator": "p0007",
+        "paragraph_id": "p0007",
+        "locator_type": "jats_paragraph_id",
+        "quote": "ed on component analysis and dimension reduction, Seurat 3 (Stuart et al. 2019) is a typical one of them. It uses canonical correlati",
+        "evidence_strength": "citation_marker",
+        "section": ""
+      },
+      {
+        "id": "a:sujinseo",
+        "type": "author",
+        "label": "Sujin Seo",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0001",
+        "paragraph_id": "p0001",
+        "locator_type": "jats_paragraph_id",
+        "quote": "Single-cell RNA sequencing (scRNA-seq) enables high-resolution profiling of cellular heterogeneity, yet batch effects remain a critical challenge in data integration. ",
+        "evidence_strength": "metadata",
+        "section": ""
+      },
+      {
+        "id": "a:sunghowon",
+        "type": "author",
+        "label": "Sungho Won",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0001",
+        "paragraph_id": "p0001",
+        "locator_type": "jats_paragraph_id",
+        "quote": "Single-cell RNA sequencing (scRNA-seq) enables high-resolution profiling of cellular heterogeneity, yet batch effects remain a critical challenge in data integration. ",
+        "evidence_strength": "metadata",
+        "section": ""
+      },
+      {
+        "id": "a:tianetal",
+        "type": "author",
+        "label": "Tian et al.",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0032",
+        "paragraph_id": "p0032",
+        "locator_type": "jats_paragraph_id",
+        "quote": "COVID-19: The FRED HUTCH (Tian et al. 2022) provides standardized scRNA-seq datasets from publish",
+        "evidence_strength": "citation_marker",
+        "section": ""
+      },
+      {
+        "id": "a:tranetal",
+        "type": "author",
+        "label": "Tran et al.",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0024",
+        "paragraph_id": "p0024",
+        "locator_type": "jats_paragraph_id",
+        "quote": "ct-removal-benchmarking which were originally introduced in Tran et al. (2020). Annotated cell types from these datasets were used",
+        "evidence_strength": "citation_marker",
+        "section": ""
+      },
+      {
+        "id": "a:wangetal",
+        "type": "author",
+        "label": "Wang et al.",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0026",
+        "paragraph_id": "p0026",
+        "locator_type": "jats_paragraph_id",
+        "quote": "n et al. 2016, Muraro et al. 2016, Segerstolpe et al. 2016, Wang et al. 2016, Xin et al. 2016), consisting of pre-processed count d",
+        "evidence_strength": "citation_marker",
+        "section": ""
+      },
+      {
+        "id": "a:xiangxinzhan",
+        "type": "author",
+        "label": "Xiangxin Zhan",
+        "aliases": [],
+        "source_id": "paper-secondary",
+        "locator": "p0001",
+        "paragraph_id": "p0001",
+        "locator_type": "jats_paragraph_id",
+        "quote": "Removal of batch effect between multiple datasets from different experimental platforms has become an urgent problem, since single-cell RNA sequencing (scRNA-seq) techniques developed rapidly. ",
+        "evidence_strength": "metadata",
+        "section": ""
+      },
+      {
+        "id": "a:xinetal",
+        "type": "author",
+        "label": "Xin et al.",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0026",
+        "paragraph_id": "p0026",
+        "locator_type": "jats_paragraph_id",
+        "quote": "aro et al. 2016, Segerstolpe et al. 2016, Wang et al. 2016, Xin et al. 2016), consisting of pre-processed count data with a total",
+        "evidence_strength": "citation_marker",
+        "section": ""
+      },
+      {
+        "id": "a:xiongetal",
+        "type": "author",
+        "label": "Xiong et al.",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0046",
+        "paragraph_id": "p0046",
+        "locator_type": "jats_paragraph_id",
+        "quote": "Specifically, we used COVID-19 associated genes reported in Xiong et al. (2020) and T2D associated genes obtained from DisGeNET (ID:",
+        "evidence_strength": "citation_marker",
+        "section": ""
+      },
+      {
+        "id": "a:yanbinyin",
+        "type": "author",
+        "label": "Yanbin Yin",
+        "aliases": [],
+        "source_id": "paper-secondary",
+        "locator": "p0001",
+        "paragraph_id": "p0001",
+        "locator_type": "jats_paragraph_id",
+        "quote": "Removal of batch effect between multiple datasets from different experimental platforms has become an urgent problem, since single-cell RNA sequencing (scRNA-seq) techniques developed rapidly. ",
+        "evidence_strength": "metadata",
+        "section": ""
+      },
+      {
+        "id": "a:yingetal",
+        "type": "author",
+        "label": "Ying et al.",
+        "aliases": [],
+        "source_id": "paper-secondary",
+        "locator": "p0017",
+        "paragraph_id": "p0017",
+        "locator_type": "jats_paragraph_id",
+        "quote": "sfer learning tasks (Ghifary et al. 2014, Long et al. 2017, Ying et al. 2018). The detailed introduction of MMD is shown in Supplem",
+        "evidence_strength": "citation_marker",
+        "section": ""
+      },
+      {
+        "id": "a:yosinskietal",
+        "type": "author",
+        "label": "Yosinski et al.",
+        "aliases": [],
+        "source_id": "paper-secondary",
+        "locator": "p0021",
+        "paragraph_id": "p0021",
+        "locator_type": "jats_paragraph_id",
+        "quote": "s should be included in the loss function of our framework. Yosinski et al. (2014) pointed out that the feature transferability of diff",
+        "evidence_strength": "citation_marker",
+        "section": ""
+      },
+      {
+        "id": "a:zappiaetal",
+        "type": "author",
+        "label": "Zappia et al.",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0033",
+        "paragraph_id": "p0033",
+        "locator_type": "jats_paragraph_id",
+        "quote": "ated synthetic scRNA-seq data using the splatter R package (Zappia et al. 2017) to assess performance on two specific challenges: cel",
+        "evidence_strength": "citation_marker",
+        "section": ""
+      },
+      {
+        "id": "a:zhangetal",
+        "type": "author",
+        "label": "Zhang et al.",
+        "aliases": [],
+        "source_id": "paper-secondary",
+        "locator": "p0015",
+        "paragraph_id": "p0015",
+        "locator_type": "jats_paragraph_id",
+        "quote": "sion reduction, feature extraction and data reconstruction (Zhang et al. 2020). Specifically, the basic model of our framework is a",
+        "evidence_strength": "citation_marker",
+        "section": ""
+      },
+      {
+        "id": "a:zhengetal",
+        "type": "author",
+        "label": "Zheng et al.",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0025",
+        "paragraph_id": "p0025",
+        "locator_type": "jats_paragraph_id",
+        "quote": "Cell line: The dataset comprises three sets of data (Zheng et al. 2017, Hie et al. 2019), each with a specific cell type comp",
+        "evidence_strength": "citation_marker",
+        "section": ""
+      },
+      {
+        "id": "a:zuckeretal",
+        "type": "author",
+        "label": "Zucker et al.",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0012",
+        "paragraph_id": "p0012",
+        "locator_type": "jats_paragraph_id",
+        "quote": "variables, we can write Xβg as X∼qψg+X∼p-qζg, as following (Zucker et al. 2000)’s notation. If we transform X∼q into X∼q′, where X∼q′",
+        "evidence_strength": "citation_marker",
+        "section": ""
+      },
+      {
+        "id": "c:paper-prim:usingavarietyofsimulatedandrealscr",
+        "type": "claim",
+        "label": "Using a variety of simulated and real scRNA-seq datasets, including those from studies of T2D and COVID-19",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0071",
+        "paragraph_id": "p0071",
+        "locator_type": "jats_paragraph_id",
+        "quote": "Using a variety of simulated and real scRNA-seq datasets, including those from studies of T2D and COVID-19, we demonstrate that COBRA shows robust performance in removing batch effects while maintaining cell type separation and preserving biologically",
+        "evidence_strength": "author_claim",
+        "section": "4 Discussion"
+      },
+      {
+        "id": "c:paper-prim:weintroducecobraalinearmodel-based",
+        "type": "claim",
+        "label": "we introduce COBRA, a linear model-based batch correction method that explicitly adjusts cell-type-specific batch effect",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0002",
+        "paragraph_id": "p0002",
+        "locator_type": "jats_paragraph_id",
+        "quote": "Here, we introduce COBRA, a linear model-based batch correction method that explicitly adjusts cell-type-specific batch effect.",
+        "evidence_strength": "author_claim",
+        "section": "Abstract"
+      },
+      {
+        "id": "c:paper-prim:weobservedthatpseudo-cellestimatio",
+        "type": "claim",
+        "label": "We observed that pseudo-cell estimation was more sensitive to the choice of PC dimension than to random initialization",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0074",
+        "paragraph_id": "p0074",
+        "locator_type": "jats_paragraph_id",
+        "quote": "We observed that pseudo-cell estimation was more sensitive to the choice of PC dimension than to random initialization.",
+        "evidence_strength": "author_claim",
+        "section": "4 Discussion"
+      },
+      {
+        "id": "c:paper-seco:inthethirdpartweintroducedanotherd",
+        "type": "claim",
+        "label": "In the third part, we introduced another dataset Seger (Segerstolpe et al",
+        "aliases": [],
+        "source_id": "paper-secondary",
+        "locator": "p0035",
+        "paragraph_id": "p0035",
+        "locator_type": "jats_paragraph_id",
+        "quote": "In the third part, we introduced another dataset Seger (Segerstolpe et al. 2016) with a different sequencing technique called SMART-Seq2.",
+        "evidence_strength": "author_claim",
+        "section": "3 Results 3.2 Pancreas data"
+      },
+      {
+        "id": "c:paper-seco:inthisarticleweproposeanovelmulti-",
+        "type": "claim",
+        "label": "In this article, we propose a novel multi-layer adaptation autoencoder with dual-channel framework to address the under-correction and over-correction problems in batch e",
+        "aliases": [],
+        "source_id": "paper-secondary",
+        "locator": "p0002",
+        "paragraph_id": "p0002",
+        "locator_type": "jats_paragraph_id",
+        "quote": "In this article, we propose a novel multi-layer adaptation autoencoder with dual-channel framework to address the under-correction and over-correction problems in batch effect removal, which is called BERMAD and can achieve better results of scRNA-seq data",
+        "evidence_strength": "author_claim",
+        "section": "Abstract"
+      },
+      {
+        "id": "c:paper-seco:onthecontrarydeeplearning-basedmet",
+        "type": "claim",
+        "label": "On the contrary, deep learning-based methods are able to perform data integration and batch correction appropriately",
+        "aliases": [],
+        "source_id": "paper-secondary",
+        "locator": "p0036",
+        "paragraph_id": "p0036",
+        "locator_type": "jats_paragraph_id",
+        "quote": "On the contrary, deep learning-based methods are able to perform data integration and batch correction appropriately, and our method achieved the most compact and considerable visualization result among these four methods.",
+        "evidence_strength": "author_claim",
+        "section": "3 Results 3.2 Pancreas data"
+      },
+      {
+        "id": "c:paper-seco:specificallywefindandconstrainthes",
+        "type": "claim",
+        "label": "Specifically, we find and constrain the similar cluster pairs among all the batches simultaneously",
+        "aliases": [],
+        "source_id": "paper-secondary",
+        "locator": "p0045",
+        "paragraph_id": "p0045",
+        "locator_type": "jats_paragraph_id",
+        "quote": "Specifically, we find and constrain the similar cluster pairs among all the batches simultaneously.",
+        "evidence_strength": "author_claim",
+        "section": "3 Results 3.4 Multiple batch"
+      },
+      {
+        "id": "d:paper-prim:covid-19",
+        "type": "dataset",
+        "label": "COVID-19",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0061",
+        "paragraph_id": "p0061",
+        "locator_type": "jats_paragraph_id",
+        "quote": "COVID-19 dataset. Prior to batch correction, cells were clearly separated by batch. After applying COBRA, these batch-specific clusters were integrated, while maintaini",
+        "evidence_strength": "author_claim_direct",
+        "section": "3 Results 3.4 Detection of differential cell states for multi-condition data"
+      },
+      {
+        "id": "d:paper-prim:humanpancreas",
+        "type": "dataset",
+        "label": "Human pancreas",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0026",
+        "paragraph_id": "p0026",
+        "locator_type": "jats_paragraph_id",
+        "quote": "human pancreas dataset was acquired from five distinct sources (Baron et al. 2016, Muraro et al. 2016, Segerstolpe et al. 2016, Wang et al. 2016, Xin et al. 2016), consisting",
+        "evidence_strength": "methods_section",
+        "section": "2 Materials and methods 2.3 Datasets 2.3.1 Benchmark datasets"
+      },
+      {
+        "id": "d:paper-prim:murine",
+        "type": "dataset",
+        "label": "Murine",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0027",
+        "paragraph_id": "p0027",
+        "locator_type": "jats_paragraph_id",
+        "quote": "Murine atlas: Two distinct mouse cell atlas datasets were independently generated by different research groups using different scRNA-seq technologies. The first datas",
+        "evidence_strength": "methods_section",
+        "section": "2 Materials and methods 2.3 Datasets 2.3.1 Benchmark datasets"
+      },
+      {
+        "id": "d:paper-seco:pancreas",
+        "type": "dataset",
+        "label": "Pancreas",
+        "aliases": [],
+        "source_id": "paper-secondary",
+        "locator": "p0040",
+        "paragraph_id": "p0040",
+        "locator_type": "jats_paragraph_id",
+        "quote": "Pancreas dataset, PBMC dataset has a larger scale, making batch correction tasks on it more challenging.",
+        "evidence_strength": "author_claim_direct",
+        "section": "3 Results 3.3 PBMC data"
+      },
+      {
+        "id": "d:paper-seco:pbmc",
+        "type": "dataset",
+        "label": "PBMC",
+        "aliases": [],
+        "source_id": "paper-secondary",
+        "locator": "p0040",
+        "paragraph_id": "p0040",
+        "locator_type": "jats_paragraph_id",
+        "quote": "PBMC dataset. This is a human peripheral blood monocular cells dataset (Kang et al. 2018) where technical variations are confounded with biological signals. 24 679",
+        "evidence_strength": "author_claim_direct",
+        "section": "3 Results 3.3 PBMC data"
+      },
+      {
+        "id": "m:covid-19peripheralbloodmononuclearce",
+        "type": "dataset",
+        "label": "COVID-19 peripheral blood mononuclear cell",
+        "aliases": [
+          "PBMC"
+        ],
+        "source_id": "paper-primary",
+        "locator": "p0062",
+        "paragraph_id": "p0062",
+        "locator_type": "jats_paragraph_id",
+        "quote": "COVID-19 peripheral blood mononuclear cell (PBMC) single-cell RNA-seq dataset before (top) and after (bottom) batch correction using COBRA. Cells are colored by batch (left), cell type (middle), and COV",
+        "evidence_strength": "author_claim_direct",
+        "section": "3 Results 3.4 Detection of differential cell states for multi-condition data"
+      },
+      {
+        "id": "m:seger",
+        "type": "dataset",
+        "label": "Seger",
+        "aliases": [],
+        "source_id": "paper-secondary",
+        "locator": "p0035",
+        "paragraph_id": "p0035",
+        "locator_type": "jats_paragraph_id",
+        "quote": "Seger (Segerstolpe et al. 2016) with a different sequencing technique called SMART-Seq2. We removed the alpha type from Muraro and removed the beta type from Seger,",
+        "evidence_strength": "author_claim_direct",
+        "section": "3 Results 3.2 Pancreas data"
+      },
+      {
+        "id": "m:tabula",
+        "type": "dataset",
+        "label": "Tabula",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0027",
+        "paragraph_id": "p0027",
+        "locator_type": "jats_paragraph_id",
+        "quote": "Tabula Muris Consortium (Tabula Muris et al. 2018) using Smart-Seq2 protocols. We integrated a total of 6945 cells representing common 11 cell types from diverse orga",
+        "evidence_strength": "methods_section",
+        "section": "2 Materials and methods 2.3 Datasets 2.3.1 Benchmark datasets"
+      },
+      {
+        "id": "m:bbknn",
+        "type": "method",
+        "label": "BBKNN",
+        "aliases": [],
+        "source_id": "paper-secondary",
+        "locator": "p0006",
+        "paragraph_id": "p0006",
+        "locator_type": "jats_paragraph_id",
+        "quote": "BBKNN (Polański et al. 2020) uses the neighborhood graph of cells in batches to perform data integration and batch correction. Scanorama (Hie et al. 2019) is analogo",
+        "evidence_strength": "background_mention",
+        "section": "1 Introduction"
+      },
+      {
+        "id": "m:bermad",
+        "type": "method",
+        "label": "BERMAD",
+        "aliases": [],
+        "source_id": "paper-secondary",
+        "locator": "p0035",
+        "paragraph_id": "p0035",
+        "locator_type": "jats_paragraph_id",
+        "quote": "BERMAD to human Pancreas scRNA-seq dataset. The dataset consists of two batches called Muraro (Muraro et al. 2016) and Baron (Baron et al. 2016), generated by differe",
+        "evidence_strength": "author_claim_direct",
+        "section": "3 Results 3.2 Pancreas data"
+      },
+      {
+        "id": "m:bermuda",
+        "type": "method",
+        "label": "BERMUDA",
+        "aliases": [],
+        "source_id": "paper-secondary",
+        "locator": "p0008",
+        "paragraph_id": "p0008",
+        "locator_type": "jats_paragraph_id",
+        "quote": "BERMUDA either pay excessive attention to bridge the distribution difference between datasets or focus too much on the alignment of similar cell clusters, which may le",
+        "evidence_strength": "background_mention",
+        "section": "1 Introduction"
+      },
+      {
+        "id": "m:cobra",
+        "type": "method",
+        "label": "COBRA",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0051",
+        "paragraph_id": "p0051",
+        "locator_type": "jats_paragraph_id",
+        "quote": "COBRA and other existing batch correction methods to various benchmark datasets (see datasets section in Sect. 2), and the key results are described in the subsequen",
+        "evidence_strength": "author_claim_direct",
+        "section": "3 Results 3.1 COBRA: cell-type-specific, orthogonal batch effect removal algorithm"
+      },
+      {
+        "id": "m:combat",
+        "type": "method",
+        "label": "ComBat",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0020",
+        "paragraph_id": "p0020",
+        "locator_type": "jats_paragraph_id",
+        "quote": "ComBat (Johnson et al. 2007) is a linear model-based batch correction method, we applied identical preprocessing steps as for COBRA, such as batch-wise normalization",
+        "evidence_strength": "methods_section",
+        "section": "2 Materials and methods 2.2 Other integration methods 2.2.4 ComBat"
+      },
+      {
+        "id": "m:findmarkers",
+        "type": "method",
+        "label": "FindMarkers",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0045",
+        "paragraph_id": "p0045",
+        "locator_type": "jats_paragraph_id",
+        "quote": "FindMarkers function from the Seurat R package, with implementing the MAST algorithm (Finak et al. 2015). Genes were considered DEGs if they met the criteria of an adjuste",
+        "evidence_strength": "methods_section",
+        "section": "2 Materials and methods 2.5 Analysis of DEGs"
+      },
+      {
+        "id": "m:harmony",
+        "type": "method",
+        "label": "Harmony",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0018",
+        "paragraph_id": "p0018",
+        "locator_type": "jats_paragraph_id",
+        "quote": "Harmony (Korsunsky et al. 2019) integration pipeline followed the standard approach as typically implemented in Seurat. The initial steps involved normalizing data and",
+        "evidence_strength": "methods_section",
+        "section": "2 Materials and methods 2.2 Other integration methods 2.2.2 Harmony"
+      },
+      {
+        "id": "m:hdmc",
+        "type": "method",
+        "label": "HDMC",
+        "aliases": [],
+        "source_id": "paper-secondary",
+        "locator": "p0008",
+        "paragraph_id": "p0008",
+        "locator_type": "jats_paragraph_id",
+        "quote": "HDMC (Wang et al. 2022) address batch effect problem through a hierarchical distribution-matching framework as well as contrastive learning. iMAP (Wang et al. 2021)",
+        "evidence_strength": "background_mention",
+        "section": "1 Introduction"
+      },
+      {
+        "id": "m:integratelayers",
+        "type": "method",
+        "label": "IntegrateLayers",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0018",
+        "paragraph_id": "p0018",
+        "locator_type": "jats_paragraph_id",
+        "quote": "IntegrateLayers function with the method = HarmonyIntegration option within the Seurat package. Similar to Seurat, the integrated output was a reduced-dimensional embedding, w",
+        "evidence_strength": "methods_section",
+        "section": "2 Materials and methods 2.2 Other integration methods 2.2.2 Harmony"
+      },
+      {
+        "id": "m:k-means",
+        "type": "method",
+        "label": "K-means",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0008",
+        "paragraph_id": "p0008",
+        "locator_type": "jats_paragraph_id",
+        "quote": "K-means algorithm removes cluster-specific batch effects on dimension reduced matrix. The estimated clusters, referred to as pseudo-cell-types, are then incorporated i",
+        "evidence_strength": "methods_section",
+        "section": "2 Materials and methods 2.1 Cobra 2.1.1 Batch effect estimation"
+      },
+      {
+        "id": "m:kolmogorov-smirnov",
+        "type": "method",
+        "label": "Kolmogorov-Smirnov",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0047",
+        "paragraph_id": "p0047",
+        "locator_type": "jats_paragraph_id",
+        "quote": "Kolmogorov-Smirnov (KS) test implemented in the topGO R package (Alexa and Rahnenführer 2009).",
+        "evidence_strength": "methods_section",
+        "section": "2 Materials and methods 2.6 Gene-set enrichment analysis"
+      },
+      {
+        "id": "m:louvain",
+        "type": "method",
+        "label": "Louvain",
+        "aliases": [],
+        "source_id": "paper-secondary",
+        "locator": "p0018",
+        "paragraph_id": "p0018",
+        "locator_type": "jats_paragraph_id",
+        "quote": "Louvain algorithm. Since the cell types contained in different batches may not be identical and only the distribution difference between similar cell clusters contribu",
+        "evidence_strength": "methods_section",
+        "section": "2 Materials and methods 2.2 Multi-layer adaptation 2.2.1 The calculation of transfer loss"
+      },
+      {
+        "id": "m:mast",
+        "type": "method",
+        "label": "MAST",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0045",
+        "paragraph_id": "p0045",
+        "locator_type": "jats_paragraph_id",
+        "quote": "MAST algorithm (Finak et al. 2015). Genes were considered DEGs if they met the criteria of an adjusted P-value < .05 and |log_2FC| > 1.5.",
+        "evidence_strength": "methods_section",
+        "section": "2 Materials and methods 2.5 Analysis of DEGs"
+      },
+      {
+        "id": "m:metaneighbor",
+        "type": "method",
+        "label": "MetaNeighbor",
+        "aliases": [],
+        "source_id": "paper-secondary",
+        "locator": "p0018",
+        "paragraph_id": "p0018",
+        "locator_type": "jats_paragraph_id",
+        "quote": "MetaNeighbor algorithm of Crow et al. (2018) to calculate the similarity score of the cell cluster pairs between different batches. We briefly describe the working principl",
+        "evidence_strength": "methods_section",
+        "section": "2 Materials and methods 2.2 Multi-layer adaptation 2.2.1 The calculation of transfer loss"
+      },
+      {
+        "id": "m:mnns",
+        "type": "method",
+        "label": "MNNs",
+        "aliases": [],
+        "source_id": "paper-secondary",
+        "locator": "p0006",
+        "paragraph_id": "p0006",
+        "locator_type": "jats_paragraph_id",
+        "quote": "MNNs between batches to remove batch effect. They use the identified MNN pairs to compute the batch correction vector and apply it to all cells in the dataset. Late",
+        "evidence_strength": "background_mention",
+        "section": "1 Introduction"
+      },
+      {
+        "id": "m:principalcomponentanalysis",
+        "type": "method",
+        "label": "Principal component analysis",
+        "aliases": [
+          "PCA"
+        ],
+        "source_id": "paper-primary",
+        "locator": "p0017",
+        "paragraph_id": "p0017",
+        "locator_type": "jats_paragraph_id",
+        "quote": "Principal component analysis (PCA) was then performed across all batches. These dimension-reduced datasets were then used to identify anchors for integration. During anchor identification,",
+        "evidence_strength": "methods_section",
+        "section": "2 Materials and methods 2.2 Other integration methods 2.2.1 Seurat"
+      },
+      {
+        "id": "m:rpca",
+        "type": "method",
+        "label": "RPCA",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0017",
+        "paragraph_id": "p0017",
+        "locator_type": "jats_paragraph_id",
+        "quote": "RPCA for comparison. The output was a batch integrated dataset in a low-dimensional space, which was subsequently projected into UMAP space for visualization and as",
+        "evidence_strength": "methods_section",
+        "section": "2 Materials and methods 2.2 Other integration methods 2.2.1 Seurat"
+      },
+      {
+        "id": "m:scanorama",
+        "type": "method",
+        "label": "Scanorama",
+        "aliases": [],
+        "source_id": "paper-secondary",
+        "locator": "p0030",
+        "paragraph_id": "p0030",
+        "locator_type": "jats_paragraph_id",
+        "quote": "Scanorama (Hie et al. 2019), Harmony (Korsunsky et al. 2019), scVI (Lopez et al. 2018), BERMUDA (Wang et al. 2019), HDMC (Wang et al. 2022), and iMAP (Wang et al. 2021),",
+        "evidence_strength": "author_claim_direct",
+        "section": "3 Results 3.1 Simulated data"
+      },
+      {
+        "id": "m:seurat",
+        "type": "method",
+        "label": "Seurat",
+        "aliases": [],
+        "source_id": "paper-secondary",
+        "locator": "p0018",
+        "paragraph_id": "p0018",
+        "locator_type": "jats_paragraph_id",
+        "quote": "Seurat package provided by Butler et al. (2018), which perform graph-based clustering on the data with Louvain algorithm. Since the cell types contained in different",
+        "evidence_strength": "methods_section",
+        "section": "2 Materials and methods 2.2 Multi-layer adaptation 2.2.1 The calculation of transfer loss"
+      },
+      {
+        "id": "m:smart-seq2",
+        "type": "method",
+        "label": "Smart-Seq2",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0027",
+        "paragraph_id": "p0027",
+        "locator_type": "jats_paragraph_id",
+        "quote": "Smart-Seq2 protocols. We integrated a total of 6945 cells representing common 11 cell types from diverse organ systems and 15 006 shared genes across both datasets. Moreo",
+        "evidence_strength": "methods_section",
+        "section": "2 Materials and methods 2.3 Datasets 2.3.1 Benchmark datasets"
+      },
+      {
+        "id": "m:umap",
+        "type": "method",
+        "label": "UMAP",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0017",
+        "paragraph_id": "p0017",
+        "locator_type": "jats_paragraph_id",
+        "quote": "UMAP space for visualization and assessment. Comparing the phenotypic effect between integration methods requires a full gene-by-cell expression matrix for downstre",
+        "evidence_strength": "methods_section",
+        "section": "2 Materials and methods 2.2 Other integration methods 2.2.1 Seurat"
+      },
+      {
+        "id": "k:ari",
+        "type": "metric",
+        "label": "ARI",
+        "aliases": [
+          "Rand index",
+          "Adjusted Rand Index"
+        ],
+        "source_id": "paper-primary",
+        "locator": "p0053",
+        "paragraph_id": "p0053",
+        "locator_type": "jats_paragraph_id",
+        "quote": "ARI). COBRA achieves a favorable balance between removing batch effects and maintaining cell type, compared to existing methods including Seurat, limma, ComBat, sc",
+        "evidence_strength": "author_claim_direct",
+        "section": "3 Results 3.2 Cell-type-specific batch effect correction"
+      },
+      {
+        "id": "k:aswgroup",
+        "type": "metric",
+        "label": "ASWgroup",
+        "aliases": [
+          "AWS for biological group separation"
+        ],
+        "source_id": "paper-primary",
+        "locator": "p0057",
+        "paragraph_id": "p0057",
+        "locator_type": "jats_paragraph_id",
+        "quote": "ASWgroup), and differential expression analysis accuracy: precision, AUC, and correlation of log_2FC for differentially expressed genes (DEGs) between before and after",
+        "evidence_strength": "author_claim_direct",
+        "section": "3 Results 3.3 Effective distinction of true biological signals from unwanted variations"
+      },
+      {
+        "id": "k:cca",
+        "type": "metric",
+        "label": "CCA",
+        "aliases": [
+          "Seurat- canonical correlation analysis",
+          "It uses canonical correlation analysis"
+        ],
+        "source_id": "paper-primary",
+        "locator": "p0005",
+        "paragraph_id": "p0005",
+        "locator_type": "jats_paragraph_id",
+        "quote": "CCA) and reciprocal PCA (RPCA) (Hao et al. 2024), fastMNN (Haghverdi et al. 2018), and Harmony (Korsunsky et al. 2019), first embed cells in a shared low-dimension",
+        "evidence_strength": "background_mention",
+        "section": "1 Introduction"
+      },
+      {
+        "id": "m:asw",
+        "type": "metric",
+        "label": "ASW",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0035",
+        "paragraph_id": "p0035",
+        "locator_type": "jats_paragraph_id",
+        "quote": "ASW, precision, AUC and correlation of log_2FCs for DEGs between before and after batch correction.",
+        "evidence_strength": "methods_section",
+        "section": "2 Materials and methods 2.3 Datasets 2.3.2 Simulation datasets"
+      },
+      {
+        "id": "m:bayesianinformationcriterion",
+        "type": "metric",
+        "label": "Bayesian information criterion",
+        "aliases": [
+          "BIC"
+        ],
+        "source_id": "paper-primary",
+        "locator": "p0015",
+        "paragraph_id": "p0015",
+        "locator_type": "jats_paragraph_id",
+        "quote": "Bayesian information criterion (BIC), no longer improves or until a maximum of 20 iterations is reached. Once a stopping criterion is met, the algorithm outputs the final pseudo-cell type as",
+        "evidence_strength": "methods_section",
+        "section": "2 Materials and methods 2.1 Cobra 2.1.2 Pseudo-cell type estimation"
+      },
+      {
+        "id": "m:jurkat",
+        "type": "sample",
+        "label": "Jurkat",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0025",
+        "paragraph_id": "p0025",
+        "locator_type": "jats_paragraph_id",
+        "quote": "Jurkat cells, and the third dataset consists of a 50:50 ratio of Jurkat to 293 T cells, totaling 3388 cells. A total of 32 738 genes were obtained using the 10× Genom",
+        "evidence_strength": "methods_section",
+        "section": "2 Materials and methods 2.3 Datasets 2.3.1 Benchmark datasets"
+      },
+      {
+        "id": "s:paper-primary",
+        "type": "study",
+        "label": "COBRA: cell-type-specific orthogonal batch effect removal algorithm in single cell RNA-sequencing data",
+        "aliases": [],
+        "source_id": "paper-primary",
+        "locator": "p0001",
+        "paragraph_id": "p0001",
+        "locator_type": "jats_paragraph_id",
+        "quote": "Single-cell RNA sequencing (scRNA-seq) enables high-resolution profiling of cellular heterogeneity, yet batch effects remain a critical challenge in data integration. ",
+        "evidence_strength": "metadata+abstract",
+        "section": ""
+      },
+      {
+        "id": "s:paper-secondary",
+        "type": "study",
+        "label": "BERMAD: batch effect removal for single-cell RNA-seq data using a multi-layer adaptation autoencoder with dual-channel framework",
+        "aliases": [],
+        "source_id": "paper-secondary",
+        "locator": "p0001",
+        "paragraph_id": "p0001",
+        "locator_type": "jats_paragraph_id",
+        "quote": "Removal of batch effect between multiple datasets from different experimental platforms has become an urgent problem, since single-cell RNA sequencing (scRNA-seq) techniques developed rapidly. ",
+        "evidence_strength": "metadata+abstract",
+        "section": ""
+      }
+    ],
+    "edges": [
+      {
+        "id": "R0001",
+        "source": "s:paper-primary",
+        "target": "d:paper-prim:covid-19",
+        "relation": "evaluates_on",
+        "direction": "study->dataset",
+        "conditions": "not stated in the evidencing sentence",
+        "source_id": "paper-primary",
+        "paragraph_id": "p0061",
+        "locator_type": "jats_paragraph_id",
+        "evidence": "COVID-19 dataset. Prior to batch correction, cells were clearly separated by batch. After applying COBRA, these batch-specific clusters were integrated, while maintaini",
+        "strength": "author_claim_direct",
+        "value": ""
+      },
+      {
+        "id": "R0002",
+        "source": "s:paper-primary",
+        "target": "d:paper-prim:humanpancreas",
+        "relation": "evaluates_on",
+        "direction": "study->dataset",
+        "conditions": "scope: a total of 14 767",
+        "source_id": "paper-primary",
+        "paragraph_id": "p0026",
+        "locator_type": "jats_paragraph_id",
+        "evidence": "human pancreas dataset was acquired from five distinct sources (Baron et al. 2016, Muraro et al. 2016, Segerstolpe et al. 2016, Wang et al. 2016, Xin et al. 2016), consisting",
+        "strength": "methods_section",
+        "value": ""
+      },
+      {
+        "id": "R0003",
+        "source": "s:paper-primary",
+        "target": "d:paper-prim:murine",
+        "relation": "evaluates_on",
+        "direction": "study->dataset",
+        "conditions": "not stated in the evidencing sentence",
+        "source_id": "paper-primary",
+        "paragraph_id": "p0027",
+        "locator_type": "jats_paragraph_id",
+        "evidence": "Murine atlas: Two distinct mouse cell atlas datasets were independently generated by different research groups using different scRNA-seq technologies. The first datas",
+        "strength": "methods_section",
+        "value": ""
+      },
+      {
+        "id": "R0004",
+        "source": "s:paper-primary",
+        "target": "m:asw",
+        "relation": "uses",
+        "direction": "study->method",
+        "conditions": "scope: DEGs between before and after",
+        "source_id": "paper-primary",
+        "paragraph_id": "p0035",
+        "locator_type": "jats_paragraph_id",
+        "evidence": "ASW, precision, AUC and correlation of log_2FCs for DEGs between before and after batch correction.",
+        "strength": "methods_section",
+        "value": ""
+      },
+      {
+        "id": "R0005",
+        "source": "s:paper-primary",
+        "target": "m:bayesianinformationcriterion",
+        "relation": "uses",
+        "direction": "study->method",
+        "conditions": "not stated in the evidencing sentence",
+        "source_id": "paper-primary",
+        "paragraph_id": "p0015",
+        "locator_type": "jats_paragraph_id",
+        "evidence": "Bayesian information criterion (BIC), no longer improves or until a maximum of 20 iterations is reached. Once a stopping criterion is met, the algorithm outputs the final pseudo-cell type as",
+        "strength": "methods_section",
+        "value": ""
+      },
+      {
+        "id": "R0006",
+        "source": "s:paper-primary",
+        "target": "m:cobra",
+        "relation": "uses",
+        "direction": "study->method",
+        "conditions": "not stated in the evidencing sentence",
+        "source_id": "paper-primary",
+        "paragraph_id": "p0008",
+        "locator_type": "jats_paragraph_id",
+        "evidence": "COBRA algorithm. (a) Conceptual overview of the COBRA framework. A design matrix is constructed to include batch, cell type, interaction terms, and other covariates",
+        "strength": "methods_section",
+        "value": ""
+      },
+      {
+        "id": "R0007",
+        "source": "s:paper-primary",
+        "target": "m:combat",
+        "relation": "uses",
+        "direction": "study->method",
+        "conditions": "scope: COBRA",
+        "source_id": "paper-primary",
+        "paragraph_id": "p0020",
+        "locator_type": "jats_paragraph_id",
+        "evidence": "ComBat (Johnson et al. 2007) is a linear model-based batch correction method, we applied identical preprocessing steps as for COBRA, such as batch-wise normalization",
+        "strength": "methods_section",
+        "value": ""
+      },
+      {
+        "id": "R0009",
+        "source": "s:paper-primary",
+        "target": "m:findmarkers",
+        "relation": "uses",
+        "direction": "study->method",
+        "conditions": "scope: implementing the MAST algorithm",
+        "source_id": "paper-primary",
+        "paragraph_id": "p0045",
+        "locator_type": "jats_paragraph_id",
+        "evidence": "FindMarkers function from the Seurat R package, with implementing the MAST algorithm (Finak et al. 2015). Genes were considered DEGs if they met the criteria of an adjuste",
+        "strength": "methods_section",
+        "value": ""
+      },
+      {
+        "id": "R0011",
+        "source": "s:paper-primary",
+        "target": "m:harmony",
+        "relation": "uses",
+        "direction": "study->method",
+        "conditions": "scope: Seurat",
+        "source_id": "paper-primary",
+        "paragraph_id": "p0018",
+        "locator_type": "jats_paragraph_id",
+        "evidence": "Harmony (Korsunsky et al. 2019) integration pipeline followed the standard approach as typically implemented in Seurat. The initial steps involved normalizing data and",
+        "strength": "methods_section",
+        "value": ""
+      },
+      {
+        "id": "R0012",
+        "source": "s:paper-primary",
+        "target": "m:integratelayers",
+        "relation": "uses",
+        "direction": "study->method",
+        "conditions": "scope: method",
+        "source_id": "paper-primary",
+        "paragraph_id": "p0018",
+        "locator_type": "jats_paragraph_id",
+        "evidence": "IntegrateLayers function with the method = HarmonyIntegration option within the Seurat package. Similar to Seurat, the integrated output was a reduced-dimensional embedding, w",
+        "strength": "methods_section",
+        "value": ""
+      },
+      {
+        "id": "R0013",
+        "source": "s:paper-primary",
+        "target": "m:jurkat",
+        "relation": "uses",
+        "direction": "study->method",
+        "conditions": "not stated in the evidencing sentence",
+        "source_id": "paper-primary",
+        "paragraph_id": "p0025",
+        "locator_type": "jats_paragraph_id",
+        "evidence": "Jurkat cells, and the third dataset consists of a 50:50 ratio of Jurkat to 293 T cells, totaling 3388 cells. A total of 32 738 genes were obtained using the 10× Genom",
+        "strength": "methods_section",
+        "value": ""
+      },
+      {
+        "id": "R0014",
+        "source": "s:paper-primary",
+        "target": "m:k-means",
+        "relation": "uses",
+        "direction": "study->method",
+        "conditions": "scope: dimension reduced matrix",
+        "source_id": "paper-primary",
+        "paragraph_id": "p0008",
+        "locator_type": "jats_paragraph_id",
+        "evidence": "K-means algorithm removes cluster-specific batch effects on dimension reduced matrix. The estimated clusters, referred to as pseudo-cell-types, are then incorporated i",
+        "strength": "methods_section",
+        "value": ""
+      },
+      {
+        "id": "R0015",
+        "source": "s:paper-primary",
+        "target": "m:kolmogorov-smirnov",
+        "relation": "uses",
+        "direction": "study->method",
+        "conditions": "scope: Gene Ontology",
+        "source_id": "paper-primary",
+        "paragraph_id": "p0047",
+        "locator_type": "jats_paragraph_id",
+        "evidence": "Kolmogorov-Smirnov (KS) test implemented in the topGO R package (Alexa and Rahnenführer 2009).",
+        "strength": "methods_section",
+        "value": ""
+      },
+      {
+        "id": "R0016",
+        "source": "s:paper-primary",
+        "target": "m:mast",
+        "relation": "uses",
+        "direction": "study->method",
+        "conditions": "scope: implementing the MAST algorithm",
+        "source_id": "paper-primary",
+        "paragraph_id": "p0045",
+        "locator_type": "jats_paragraph_id",
+        "evidence": "MAST algorithm (Finak et al. 2015). Genes were considered DEGs if they met the criteria of an adjusted P-value < .05 and |log_2FC| > 1.5.",
+        "strength": "methods_section",
+        "value": ""
+      },
+      {
+        "id": "R0017",
+        "source": "s:paper-primary",
+        "target": "m:covid-19peripheralbloodmononuclearce",
+        "relation": "uses",
+        "direction": "study->method",
+        "conditions": "not stated in the evidencing sentence",
+        "source_id": "paper-primary",
+        "paragraph_id": "p0062",
+        "locator_type": "jats_paragraph_id",
+        "evidence": "COVID-19 peripheral blood mononuclear cell (PBMC) single-cell RNA-seq dataset before (top) and after (bottom) batch correction using COBRA. Cells are colored by batch (left), cell type (middle), and COV",
+        "strength": "author_claim_direct",
+        "value": ""
+      },
+      {
+        "id": "R0018",
+        "source": "s:paper-primary",
+        "target": "m:principalcomponentanalysis",
+        "relation": "uses",
+        "direction": "study->method",
+        "conditions": "scope: all batches",
+        "source_id": "paper-primary",
+        "paragraph_id": "p0017",
+        "locator_type": "jats_paragraph_id",
+        "evidence": "Principal component analysis (PCA) was then performed across all batches. These dimension-reduced datasets were then used to identify anchors for integration. During anchor identification,",
+        "strength": "methods_section",
+        "value": ""
+      },
+      {
+        "id": "R0019",
+        "source": "s:paper-primary",
+        "target": "m:rpca",
+        "relation": "compares_with",
+        "direction": "study->method",
+        "conditions": "scope: comparison",
+        "source_id": "paper-primary",
+        "paragraph_id": "p0017",
+        "locator_type": "jats_paragraph_id",
+        "evidence": "RPCA for comparison. The output was a batch integrated dataset in a low-dimensional space, which was subsequently projected into UMAP space for visualization and as",
+        "strength": "methods_section",
+        "value": ""
+      },
+      {
+        "id": "R0021",
+        "source": "s:paper-primary",
+        "target": "m:smart-seq2",
+        "relation": "uses",
+        "direction": "study->method",
+        "conditions": "not stated in the evidencing sentence",
+        "source_id": "paper-primary",
+        "paragraph_id": "p0027",
+        "locator_type": "jats_paragraph_id",
+        "evidence": "Smart-Seq2 protocols. We integrated a total of 6945 cells representing common 11 cell types from diverse organ systems and 15 006 shared genes across both datasets. Moreo",
+        "strength": "methods_section",
+        "value": ""
+      },
+      {
+        "id": "R0022",
+        "source": "s:paper-primary",
+        "target": "m:tabula",
+        "relation": "uses",
+        "direction": "study->method",
+        "conditions": "not stated in the evidencing sentence",
+        "source_id": "paper-primary",
+        "paragraph_id": "p0027",
+        "locator_type": "jats_paragraph_id",
+        "evidence": "Tabula Muris Consortium (Tabula Muris et al. 2018) using Smart-Seq2 protocols. We integrated a total of 6945 cells representing common 11 cell types from diverse orga",
+        "strength": "methods_section",
+        "value": ""
+      },
+      {
+        "id": "R0023",
+        "source": "s:paper-primary",
+        "target": "m:umap",
+        "relation": "uses",
+        "direction": "study->method",
+        "conditions": "scope: a low-dimensional space",
+        "source_id": "paper-primary",
+        "paragraph_id": "p0017",
+        "locator_type": "jats_paragraph_id",
+        "evidence": "UMAP space for visualization and assessment. Comparing the phenotypic effect between integration methods requires a full gene-by-cell expression matrix for downstre",
+        "strength": "methods_section",
+        "value": ""
+      },
+      {
+        "id": "R0024",
+        "source": "s:paper-primary",
+        "target": "k:ari",
+        "relation": "reports",
+        "direction": "study->metric",
+        "conditions": "not stated in the evidencing sentence",
+        "source_id": "paper-primary",
+        "paragraph_id": "p0053",
+        "locator_type": "jats_paragraph_id",
+        "evidence": "ARI). COBRA achieves a favorable balance between removing batch effects and maintaining cell type, compared to existing methods including Seurat, limma, ComBat, sc",
+        "strength": "author_claim_direct",
+        "value": ""
+      },
+      {
+        "id": "R0025",
+        "source": "s:paper-primary",
+        "target": "k:aswgroup",
+        "relation": "reports",
+        "direction": "study->metric",
+        "conditions": "scope: batch within each group",
+        "source_id": "paper-primary",
+        "paragraph_id": "p0057",
+        "locator_type": "jats_paragraph_id",
+        "evidence": "ASWgroup), and differential expression analysis accuracy: precision, AUC, and correlation of log_2FC for differentially expressed genes (DEGs) between before and after",
+        "strength": "author_claim_direct",
+        "value": ""
+      },
+      {
+        "id": "R0026",
+        "source": "s:paper-primary",
+        "target": "c:paper-prim:weintroducecobraalinearmodel-based",
+        "relation": "supports",
+        "direction": "study->claim",
+        "conditions": "not stated in the evidencing sentence",
+        "source_id": "paper-primary",
+        "paragraph_id": "p0002",
+        "locator_type": "jats_paragraph_id",
+        "evidence": "Here, we introduce COBRA, a linear model-based batch correction method that explicitly adjusts cell-type-specific batch effect.",
+        "strength": "author_claim",
+        "value": ""
+      },
+      {
+        "id": "R0027",
+        "source": "s:paper-primary",
+        "target": "c:paper-prim:usingavarietyofsimulatedandrealscr",
+        "relation": "supports",
+        "direction": "study->claim",
+        "conditions": "scope: removing batch effects while maintaining",
+        "source_id": "paper-primary",
+        "paragraph_id": "p0071",
+        "locator_type": "jats_paragraph_id",
+        "evidence": "Using a variety of simulated and real scRNA-seq datasets, including those from studies of T2D and COVID-19, we demonstrate that COBRA shows robust performance in removing batch effects while maintaining cell type separation and preserving biologically",
+        "strength": "author_claim",
+        "value": ""
+      },
+      {
+        "id": "R0028",
+        "source": "s:paper-primary",
+        "target": "c:paper-prim:weobservedthatpseudo-cellestimatio",
+        "relation": "supports",
+        "direction": "study->claim",
+        "conditions": "not stated in the evidencing sentence",
+        "source_id": "paper-primary",
+        "paragraph_id": "p0074",
+        "locator_type": "jats_paragraph_id",
+        "evidence": "We observed that pseudo-cell estimation was more sensitive to the choice of PC dimension than to random initialization.",
+        "strength": "author_claim",
+        "value": ""
+      },
+      {
+        "id": "R0029",
+        "source": "s:paper-secondary",
+        "target": "d:paper-seco:pancreas",
+        "relation": "evaluates_on",
+        "direction": "study->dataset",
+        "conditions": "scope: it more challenging",
+        "source_id": "paper-secondary",
+        "paragraph_id": "p0040",
+        "locator_type": "jats_paragraph_id",
+        "evidence": "Pancreas dataset, PBMC dataset has a larger scale, making batch correction tasks on it more challenging.",
+        "strength": "author_claim_direct",
+        "value": ""
+      },
+      {
+        "id": "R0030",
+        "source": "s:paper-secondary",
+        "target": "d:paper-seco:pbmc",
+        "relation": "evaluates_on",
+        "direction": "study->dataset",
+        "conditions": "scope: more complex scRNA-seq datasets",
+        "source_id": "paper-secondary",
+        "paragraph_id": "p0040",
+        "locator_type": "jats_paragraph_id",
+        "evidence": "PBMC dataset. This is a human peripheral blood monocular cells dataset (Kang et al. 2018) where technical variations are confounded with biological signals. 24 679",
+        "strength": "author_claim_direct",
+        "value": ""
+      },
+      {
+        "id": "R0032",
+        "source": "s:paper-secondary",
+        "target": "m:bbknn",
+        "relation": "cites_as_background",
+        "direction": "study->method",
+        "conditions": "scope: batches to perform data integration",
+        "source_id": "paper-secondary",
+        "paragraph_id": "p0006",
+        "locator_type": "jats_paragraph_id",
+        "evidence": "BBKNN (Polański et al. 2020) uses the neighborhood graph of cells in batches to perform data integration and batch correction. Scanorama (Hie et al. 2019) is analogo",
+        "strength": "background_mention",
+        "value": ""
+      },
+      {
+        "id": "R0033",
+        "source": "s:paper-secondary",
+        "target": "m:bermad",
+        "relation": "uses",
+        "direction": "study->method",
+        "conditions": "not stated in the evidencing sentence",
+        "source_id": "paper-secondary",
+        "paragraph_id": "p0013",
+        "locator_type": "jats_paragraph_id",
+        "evidence": "BERMAD. The basic architecture is a deep autoencoder with four components and three intermediate outputs. The inherent reconstruction loss of the autoencoder is used",
+        "strength": "methods_section",
+        "value": ""
+      },
+      {
+        "id": "R0034",
+        "source": "s:paper-secondary",
+        "target": "m:bermad",
+        "relation": "uses",
+        "direction": "study->method",
+        "conditions": "scope: others on real data",
+        "source_id": "paper-secondary",
+        "paragraph_id": "p0035",
+        "locator_type": "jats_paragraph_id",
+        "evidence": "BERMAD to human Pancreas scRNA-seq dataset. The dataset consists of two batches called Muraro (Muraro et al. 2016) and Baron (Baron et al. 2016), generated by differe",
+        "strength": "author_claim_direct",
+        "value": ""
+      },
+      {
+        "id": "R0035",
+        "source": "s:paper-secondary",
+        "target": "m:bermuda",
+        "relation": "cites_as_background",
+        "direction": "study->method",
+        "conditions": "scope: alignment of similar cell clusters",
+        "source_id": "paper-secondary",
+        "paragraph_id": "p0008",
+        "locator_type": "jats_paragraph_id",
+        "evidence": "BERMUDA either pay excessive attention to bridge the distribution difference between datasets or focus too much on the alignment of similar cell clusters, which may le",
+        "strength": "background_mention",
+        "value": ""
+      },
+      {
+        "id": "R0036",
+        "source": "s:paper-secondary",
+        "target": "m:harmony",
+        "relation": "cites_as_background",
+        "direction": "study->method",
+        "conditions": "scope: help of PCA",
+        "source_id": "paper-secondary",
+        "paragraph_id": "p0007",
+        "locator_type": "jats_paragraph_id",
+        "evidence": "Harmony (Korsunsky et al. 2019), which first projects all batches into a dimension-reduced space with the help of PCA, and then iterates between cell clustering and ba",
+        "strength": "background_mention",
+        "value": ""
+      },
+      {
+        "id": "R0037",
+        "source": "s:paper-secondary",
+        "target": "m:hdmc",
+        "relation": "cites_as_background",
+        "direction": "study->method",
+        "conditions": "not stated in the evidencing sentence",
+        "source_id": "paper-secondary",
+        "paragraph_id": "p0008",
+        "locator_type": "jats_paragraph_id",
+        "evidence": "HDMC (Wang et al. 2022) address batch effect problem through a hierarchical distribution-matching framework as well as contrastive learning. iMAP (Wang et al. 2021)",
+        "strength": "background_mention",
+        "value": ""
+      },
+      {
+        "id": "R0038",
+        "source": "s:paper-secondary",
+        "target": "m:louvain",
+        "relation": "uses",
+        "direction": "study->method",
+        "conditions": "scope: data with Louvain algorithm",
+        "source_id": "paper-secondary",
+        "paragraph_id": "p0018",
+        "locator_type": "jats_paragraph_id",
+        "evidence": "Louvain algorithm. Since the cell types contained in different batches may not be identical and only the distribution difference between similar cell clusters contribu",
+        "strength": "methods_section",
+        "value": ""
+      },
+      {
+        "id": "R0039",
+        "source": "s:paper-secondary",
+        "target": "m:metaneighbor",
+        "relation": "uses",
+        "direction": "study->method",
+        "conditions": "not stated in the evidencing sentence",
+        "source_id": "paper-secondary",
+        "paragraph_id": "p0018",
+        "locator_type": "jats_paragraph_id",
+        "evidence": "MetaNeighbor algorithm of Crow et al. (2018) to calculate the similarity score of the cell cluster pairs between different batches. We briefly describe the working principl",
+        "strength": "methods_section",
+        "value": ""
+      },
+      {
+        "id": "R0040",
+        "source": "s:paper-secondary",
+        "target": "m:mnns",
+        "relation": "cites_as_background",
+        "direction": "study->method",
+        "conditions": "not stated in the evidencing sentence",
+        "source_id": "paper-secondary",
+        "paragraph_id": "p0006",
+        "locator_type": "jats_paragraph_id",
+        "evidence": "MNNs between batches to remove batch effect. They use the identified MNN pairs to compute the batch correction vector and apply it to all cells in the dataset. Late",
+        "strength": "background_mention",
+        "value": ""
+      },
+      {
+        "id": "R0041",
+        "source": "s:paper-secondary",
+        "target": "m:scanorama",
+        "relation": "uses",
+        "direction": "study->method",
+        "conditions": "scope: MNN",
+        "source_id": "paper-secondary",
+        "paragraph_id": "p0030",
+        "locator_type": "jats_paragraph_id",
+        "evidence": "Scanorama (Hie et al. 2019), Harmony (Korsunsky et al. 2019), scVI (Lopez et al. 2018), BERMUDA (Wang et al. 2019), HDMC (Wang et al. 2022), and iMAP (Wang et al. 2021),",
+        "strength": "author_claim_direct",
+        "value": ""
+      },
+      {
+        "id": "R0042",
+        "source": "s:paper-secondary",
+        "target": "m:seurat",
+        "relation": "uses",
+        "direction": "study->method",
+        "conditions": "scope: data with Louvain algorithm",
+        "source_id": "paper-secondary",
+        "paragraph_id": "p0018",
+        "locator_type": "jats_paragraph_id",
+        "evidence": "Seurat package provided by Butler et al. (2018), which perform graph-based clustering on the data with Louvain algorithm. Since the cell types contained in different",
+        "strength": "methods_section",
+        "value": ""
+      },
+      {
+        "id": "R0043",
+        "source": "s:paper-secondary",
+        "target": "k:ari",
+        "relation": "reports",
+        "direction": "study->metric",
+        "conditions": "not stated in the evidencing sentence",
+        "source_id": "paper-secondary",
+        "paragraph_id": "p0033",
+        "locator_type": "jats_paragraph_id",
+        "evidence": "ARI) to evaluate our method and other comparison methods from different perspectives. Divergence is used to measure the distribution discrepancy between batches, s",
+        "strength": "author_claim_direct",
+        "value": ""
+      },
+      {
+        "id": "R0044",
+        "source": "s:paper-secondary",
+        "target": "c:paper-seco:inthisarticleweproposeanovelmulti-",
+        "relation": "supports",
+        "direction": "study->claim",
+        "conditions": "scope: dual-channel framework to address the",
+        "source_id": "paper-secondary",
+        "paragraph_id": "p0002",
+        "locator_type": "jats_paragraph_id",
+        "evidence": "In this article, we propose a novel multi-layer adaptation autoencoder with dual-channel framework to address the under-correction and over-correction problems in batch effect removal, which is called BERMAD and can achieve better results of scRNA-seq data",
+        "strength": "author_claim",
+        "value": ""
+      },
+      {
+        "id": "R0045",
+        "source": "s:paper-secondary",
+        "target": "c:paper-seco:inthethirdpartweintroducedanotherd",
+        "relation": "supports",
+        "direction": "study->claim",
+        "conditions": "scope: a different sequencing technique called",
+        "source_id": "paper-secondary",
+        "paragraph_id": "p0035",
+        "locator_type": "jats_paragraph_id",
+        "evidence": "In the third part, we introduced another dataset Seger (Segerstolpe et al. 2016) with a different sequencing technique called SMART-Seq2.",
+        "strength": "author_claim",
+        "value": ""
+      },
+      {
+        "id": "R0046",
+        "source": "s:paper-secondary",
+        "target": "c:paper-seco:onthecontrarydeeplearning-basedmet",
+        "relation": "supports",
+        "direction": "study->claim",
+        "conditions": "not stated in the evidencing sentence",
+        "source_id": "paper-secondary",
+        "paragraph_id": "p0036",
+        "locator_type": "jats_paragraph_id",
+        "evidence": "On the contrary, deep learning-based methods are able to perform data integration and batch correction appropriately, and our method achieved the most compact and considerable visualization result among these four methods.",
+        "strength": "author_claim",
+        "value": ""
+      },
+      {
+        "id": "R0047",
+        "source": "s:paper-secondary",
+        "target": "c:paper-seco:specificallywefindandconstrainthes",
+        "relation": "supports",
+        "direction": "study->claim",
+        "conditions": "not stated in the evidencing sentence",
+        "source_id": "paper-secondary",
+        "paragraph_id": "p0045",
+        "locator_type": "jats_paragraph_id",
+        "evidence": "Specifically, we find and constrain the similar cluster pairs among all the batches simultaneously.",
+        "strength": "author_claim",
+        "value": ""
+      },
+      {
+        "id": "R0048",
+        "source": "d:paper-prim:humanpancreas",
+        "target": "d:paper-seco:pancreas",
+        "relation": "same_name_as",
+        "direction": "dataset->dataset",
+        "conditions": "name identity only; no shared accession, sample list or preprocessing reported",
+        "source_id": "paper-secondary",
+        "paragraph_id": "p0040",
+        "locator_type": "jats_paragraph_id",
+        "evidence": "Pancreas dataset, PBMC dataset has a larger scale, making batch correction tasks on it more challenging.",
+        "strength": "name_only",
+        "value": ""
+      }
+    ],
+    "alignments": [
+      {
+        "alias": "BIC",
+        "canonical_id": "m:bayesianinformationcriterion",
+        "basis": "parenthetical definition in paper-primary/p0015: BIC = Bayesian information criterion",
+        "action": "merge_within_source",
+        "source_id": "paper-primary",
+        "paragraph_id": "p0015"
+      },
+      {
+        "alias": "PBMC",
+        "canonical_id": "m:covid-19peripheralbloodmononuclearce",
+        "basis": "parenthetical definition in paper-primary/p0062: PBMC = COVID-19 peripheral blood mononuclear cell",
+        "action": "merge_within_source",
+        "source_id": "paper-primary",
+        "paragraph_id": "p0062"
+      },
+      {
+        "alias": "PCA",
+        "canonical_id": "m:principalcomponentanalysis",
+        "basis": "parenthetical definition in paper-primary/p0017: PCA = Principal component analysis",
+        "action": "merge_within_source",
+        "source_id": "paper-primary",
+        "paragraph_id": "p0017"
+      },
+      {
+        "alias": "SEGs",
+        "canonical_id": "m:stablyexpressedgenes",
+        "basis": "parenthetical definition in paper-primary/p0022: SEGs = Stably expressed genes",
+        "action": "merge_within_source",
+        "source_id": "paper-primary",
+        "paragraph_id": "p0022"
+      },
+      {
+        "alias": "Rand index",
+        "canonical_id": "k:ari",
+        "basis": "expansion defined in paper-primary/p0053",
+        "action": "merge_alias_expansion",
+        "source_id": "paper-primary",
+        "paragraph_id": "p0053"
+      },
+      {
+        "alias": "AWS for biological group separation",
+        "canonical_id": "k:aswgroup",
+        "basis": "expansion defined in paper-primary/p0057",
+        "action": "merge_alias_expansion",
+        "source_id": "paper-primary",
+        "paragraph_id": "p0057"
+      },
+      {
+        "alias": "Seurat- canonical correlation analysis",
+        "canonical_id": "k:cca",
+        "basis": "expansion defined in paper-primary/p0005",
+        "action": "merge_alias_expansion",
+        "source_id": "paper-primary",
+        "paragraph_id": "p0005"
+      },
+      {
+        "alias": "Harmony",
+        "canonical_id": "m:harmony",
+        "basis": "same method term, identical normalized surface form 'harmony', in paper-primary/p0018 and paper-secondary/p0007; neither mention carries a source-specific qualifier",
+        "action": "merge_cross_source",
+        "source_id": "paper-secondary",
+        "paragraph_id": "p0007"
+      },
+      {
+        "alias": "ARI",
+        "canonical_id": "k:ari",
+        "basis": "same metric term, identical normalized surface form 'ari', in paper-primary/p0053 and paper-secondary/p0033; neither mention carries a source-specific qualifier",
+        "action": "merge_cross_source",
+        "source_id": "paper-secondary",
+        "paragraph_id": "p0033"
+      },
+      {
+        "alias": "Adjusted Rand Index",
+        "canonical_id": "k:ari",
+        "basis": "expansion defined in paper-secondary/p0033",
+        "action": "merge_alias_expansion",
+        "source_id": "paper-secondary",
+        "paragraph_id": "p0033"
+      },
+      {
+        "alias": "CCA",
+        "canonical_id": "k:cca",
+        "basis": "same metric term, identical normalized surface form 'cca', in paper-primary/p0005 and paper-secondary/p0007; neither mention carries a source-specific qualifier",
+        "action": "merge_cross_source",
+        "source_id": "paper-secondary",
+        "paragraph_id": "p0007"
+      },
+      {
+        "alias": "It uses canonical correlation analysis",
+        "canonical_id": "k:cca",
+        "basis": "expansion defined in paper-secondary/p0007",
+        "action": "merge_alias_expansion",
+        "source_id": "paper-secondary",
+        "paragraph_id": "p0007"
+      }
+    ],
+    "queries": [
+      {
+        "id": "Q1",
+        "query": "Which methods appear in both papers, and under what conditions was each used?",
+        "intent": "cross-paper method overlap without pooling conditions",
+        "engine": "litkg.query/2.0.0",
+        "params": {
+          "relation": [
+            "uses",
+            "compares_with"
+          ],
+          "match": "normalized label"
+        },
+        "executed": true,
+        "results": [
+          {
+            "method": "Harmony",
+            "method_id": "m:harmony",
+            "per_study": [
+              {
+                "source_id": "s:paper-primary",
+                "role": "uses",
+                "paragraph_id": "p0018",
+                "quote": "Harmony (Korsunsky et al. 2019) integration pipeline followed the standard approach as typically implemented in Seurat. The initial steps involved normalizing data and"
+              },
+              {
+                "source_id": "s:paper-secondary",
+                "role": "cites_as_background",
+                "paragraph_id": "p0007",
+                "quote": "Harmony (Korsunsky et al. 2019), which first projects all batches into a dimension-reduced space with the help of PCA, and then iterates between cell clustering and ba"
+              }
+            ],
+            "comparable_conditions": false,
+            "note": "same method term; each study's datasets, preprocessing and hyper-parameters are its own and were not pooled"
+          }
+        ],
+        "evidence": [
+          {
+            "source_id": "s:paper-primary",
+            "paragraph_id": "p0018",
+            "quote": "Harmony (Korsunsky et al. 2019) integration pipeline followed the standard approach as typically implemented in Seurat. The initial steps involved normalizing data and"
+          },
+          {
+            "source_id": "s:paper-secondary",
+            "paragraph_id": "p0007",
+            "quote": "Harmony (Korsunsky et al. 2019), which first projects all batches into a dimension-reduced space with the help of PCA, and then iterates between cell clustering and ba"
+          }
+        ],
+        "undetermined": []
+      },
+      {
+        "id": "Q2",
+        "query": "What value does each paper report for a shared metric, and can those values be combined?",
+        "intent": "surface numbers with provenance and refuse to pool them",
+        "engine": "litkg.query/2.0.0",
+        "params": {
+          "relation": "reports"
+        },
+        "executed": true,
+        "results": [
+          {
+            "metric": "ARI",
+            "metric_id": "k:ari",
+            "reported": [
+              {
+                "source_id": "paper-primary",
+                "paragraph_id": "p0053",
+                "value": "",
+                "quote": "ARI). COBRA achieves a favorable balance between removing batch effects and maintaining cell type, compared to existing methods including Seurat, limma, ComBat, sc"
+              },
+              {
+                "source_id": "paper-secondary",
+                "paragraph_id": "p0033",
+                "value": "",
+                "quote": "ARI) to evaluate our method and other comparison methods from different perspectives. Divergence is used to measure the distribution discrepancy between batches, s"
+              }
+            ],
+            "pooled_value": null,
+            "note": "values stay per source; the graph deliberately reports no combined score"
+          },
+          {
+            "metric": "ASWgroup",
+            "metric_id": "k:aswgroup",
+            "reported": [
+              {
+                "source_id": "paper-primary",
+                "paragraph_id": "p0057",
+                "value": "",
+                "quote": "ASWgroup), and differential expression analysis accuracy: precision, AUC, and correlation of log_2FC for differentially expressed genes (DEGs) between before and after"
+              }
+            ],
+            "pooled_value": null,
+            "note": "values stay per source; the graph deliberately reports no combined score"
+          }
+        ],
+        "evidence": [
+          {
+            "source_id": "paper-primary",
+            "paragraph_id": "p0053",
+            "quote": "ARI). COBRA achieves a favorable balance between removing batch effects and maintaining cell type, compared to existing methods including Seurat, limma, ComBat, sc"
+          },
+          {
+            "source_id": "paper-secondary",
+            "paragraph_id": "p0033",
+            "quote": "ARI) to evaluate our method and other comparison methods from different perspectives. Divergence is used to measure the distribution discrepancy between batches, s"
+          },
+          {
+            "source_id": "paper-primary",
+            "paragraph_id": "p0057",
+            "quote": "ASWgroup), and differential expression analysis accuracy: precision, AUC, and correlation of log_2FC for differentially expressed genes (DEGs) between before and after"
+          }
+        ],
+        "undetermined": []
+      },
+      {
+        "id": "Q3",
+        "query": "Do identically named datasets in the two papers refer to the same data?",
+        "intent": "block false merging of same-named datasets",
+        "engine": "litkg.query/2.0.0",
+        "params": {
+          "relation": "same_name_as"
+        },
+        "executed": true,
+        "results": [
+          {
+            "conflict": "dataset identity: 'Human pancreas'",
+            "detail": "paper-primary/p0026 and paper-secondary/p0040 both use the name, but the two papers report neither a shared accession nor a shared sample/cell list",
+            "resolution": "kept as two dataset nodes linked by same_name_as; not merged"
+          }
+        ],
+        "evidence": [
+          {
+            "source_id": "paper-secondary",
+            "paragraph_id": "p0040",
+            "quote": "Pancreas dataset, PBMC dataset has a larger scale, making batch correction tasks on it more challenging."
+          }
+        ],
+        "undetermined": []
+      },
+      {
+        "id": "Q4",
+        "query": "Which method does each paper claim to outperform, in what direction and under what condition?",
+        "intent": "directional, evidence-bound comparative claims",
+        "engine": "litkg.query/2.0.0",
+        "params": {
+          "relation": "outperforms"
+        },
+        "executed": true,
+        "results": [],
+        "evidence": [],
+        "undetermined": [
+          "no sentence states a comparison direction between two committed method nodes"
+        ]
+      },
+      {
+        "id": "Q5",
+        "query": "Which relations are unresolved, conflicting, or only background hearsay?",
+        "intent": "explicit honesty surface for the reviewer",
+        "engine": "litkg.query/2.0.0",
+        "params": {
+          "relations": [
+            "conflicts_with",
+            "cites_as_background"
+          ]
+        },
+        "executed": true,
+        "results": [
+          {
+            "topic": "dataset identity: 'Human pancreas'",
+            "detail": "paper-primary/p0026 and paper-secondary/p0040 both use the name, but the two papers report neither a shared accession nor a shared sample/cell list",
+            "resolution": "kept as two dataset nodes linked by same_name_as; not merged",
+            "kind": "same_name_different_instance"
+          },
+          {
+            "topic": "background-only mentions",
+            "detail": "5 method mentions carry only background or third-party citation evidence and are not counted as this study's usage",
+            "resolution": "typed as cites_as_background; excluded from Q1 usage answers"
+          }
+        ],
+        "evidence": [
+          {
+            "source_id": "paper-secondary",
+            "paragraph_id": "p0040",
+            "quote": "Pancreas dataset, PBMC dataset has a larger scale, making batch correction tasks on it more challenging."
+          },
+          {
+            "source_id": "paper-secondary",
+            "paragraph_id": "p0006",
+            "quote": "BBKNN (Polański et al. 2020) uses the neighborhood graph of cells in batches to perform data integration and batch correction. Scanorama (Hie et al. 2019) is analogo"
+          },
+          {
+            "source_id": "paper-secondary",
+            "paragraph_id": "p0008",
+            "quote": "BERMUDA either pay excessive attention to bridge the distribution difference between datasets or focus too much on the alignment of similar cell clusters, which may le"
+          },
+          {
+            "source_id": "paper-secondary",
+            "paragraph_id": "p0007",
+            "quote": "Harmony (Korsunsky et al. 2019), which first projects all batches into a dimension-reduced space with the help of PCA, and then iterates between cell clustering and ba"
+          },
+          {
+            "source_id": "paper-secondary",
+            "paragraph_id": "p0008",
+            "quote": "HDMC (Wang et al. 2022) address batch effect problem through a hierarchical distribution-matching framework as well as contrastive learning. iMAP (Wang et al. 2021)"
+          },
+          {
+            "source_id": "paper-secondary",
+            "paragraph_id": "p0006",
+            "quote": "MNNs between batches to remove batch effect. They use the identified MNN pairs to compute the batch correction vector and apply it to all cells in the dataset. Late"
+          }
+        ],
+        "undetermined": []
+      },
+      {
+        "id": "Q6",
+        "query": "What changed when the second paper entered the graph?",
+        "intent": "auditable incremental update",
+        "engine": "litkg.query/2.0.0",
+        "params": {
+          "compare": "stage1 vs stage2"
+        },
+        "executed": true,
+        "results": [
+          {
+            "stage1_nodes": 72,
+            "stage2_nodes": 103,
+            "added_nodes": [
+              "a:anthonymathelier",
+              "a:crowetal",
+              "a:duanetal",
+              "a:farahanietal",
+              "a:ghifaryetal",
+              "a:grettonetal",
+              "a:hanzhang",
+              "a:kangetal",
+              "a:longetal",
+              "a:rissoetal",
+              "a:rozantsevetal",
+              "a:stuartetal",
+              "a:xiangxinzhan",
+              "a:yanbinyin",
+              "a:yingetal",
+              "a:yosinskietal",
+              "a:zhangetal",
+              "c:paper-seco:inthethirdpartweintroducedanotherd",
+              "c:paper-seco:inthisarticleweproposeanovelmulti-",
+              "c:paper-seco:onthecontrarydeeplearning-basedmet",
+              "c:paper-seco:specificallywefindandconstrainthes",
+              "d:paper-seco:pancreas",
+              "d:paper-seco:pbmc",
+              "m:bbknn",
+              "m:bermad",
+              "m:bermuda",
+              "m:hdmc",
+              "m:louvain",
+              "m:metaneighbor",
+              "m:mnns",
+              "m:scanorama",
+              "m:seger",
+              "m:seurat",
+              "s:paper-secondary"
+            ],
+            "added_count": 34,
+            "preserved_ids": 69,
+            "preserved_pct": 95.8,
+            "removed_ids": [
+              "m:disgenet",
+              "m:gtp2",
+              "m:stablyexpressedgenes"
+            ],
+            "merged_across_sources": [
+              {
+                "alias": "Harmony",
+                "canonical_id": "m:harmony",
+                "basis": "same method term, identical normalized surface form 'harmony', in paper-primary/p0018 and paper-secondary/p0007; neither mention carries a source-specific qualifier"
+              },
+              {
+                "alias": "ARI",
+                "canonical_id": "k:ari",
+                "basis": "same metric term, identical normalized surface form 'ari', in paper-primary/p0053 and paper-secondary/p0033; neither mention carries a source-specific qualifier"
+              },
+              {
+                "alias": "CCA",
+                "canonical_id": "k:cca",
+                "basis": "same metric term, identical normalized surface form 'cca', in paper-primary/p0005 and paper-secondary/p0007; neither mention carries a source-specific qualifier"
+              }
+            ],
+            "new_conflicts": 1,
+            "note": "stage 1 = primary paper only; stage 2 = primary + secondary. Node ids of stage 1 are kept verbatim; new ids are only added, never renumbered."
+          }
+        ],
+        "evidence": [],
+        "undetermined": []
+      }
+    ],
+    "conflicts": [
+      {
+        "topic": "dataset identity: 'Human pancreas'",
+        "detail": "paper-primary/p0026 and paper-secondary/p0040 both use the name, but the two papers report neither a shared accession nor a shared sample/cell list",
+        "resolution": "kept as two dataset nodes linked by same_name_as; not merged",
+        "kind": "same_name_different_instance"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "source_id": "paper-primary",
+      "locator": "p0001",
+      "locator_type": "jats_paragraph_id",
+      "quote": "Single-cell RNA sequencing (scRNA-seq) enables high-resolution profiling of cellular heterogeneity, yet batch effects remain a critical challenge in data integration. ",
+      "note": "cited by node s:paper-primary ()"
+    },
+    {
+      "source_id": "paper-secondary",
+      "locator": "p0001",
+      "locator_type": "jats_paragraph_id",
+      "quote": "Removal of batch effect between multiple datasets from different experimental platforms has become an urgent problem, since single-cell RNA sequencing (scRNA-seq) techniques developed rapidly. ",
+      "note": "cited by node s:paper-secondary ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0061",
+      "locator_type": "jats_paragraph_id",
+      "quote": "COVID-19 dataset. Prior to batch correction, cells were clearly separated by batch. After applying COBRA, these batch-specific clusters were integrated, while maintaini",
+      "note": "cited by node d:paper-prim:covid-19 ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0026",
+      "locator_type": "jats_paragraph_id",
+      "quote": "human pancreas dataset was acquired from five distinct sources (Baron et al. 2016, Muraro et al. 2016, Segerstolpe et al. 2016, Wang et al. 2016, Xin et al. 2016), consisting",
+      "note": "cited by node d:paper-prim:humanpancreas ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0027",
+      "locator_type": "jats_paragraph_id",
+      "quote": "Murine atlas: Two distinct mouse cell atlas datasets were independently generated by different research groups using different scRNA-seq technologies. The first datas",
+      "note": "cited by node d:paper-prim:murine ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0035",
+      "locator_type": "jats_paragraph_id",
+      "quote": "ASW, precision, AUC and correlation of log_2FCs for DEGs between before and after batch correction.",
+      "note": "cited by node m:asw ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0015",
+      "locator_type": "jats_paragraph_id",
+      "quote": "Bayesian information criterion (BIC), no longer improves or until a maximum of 20 iterations is reached. Once a stopping criterion is met, the algorithm outputs the final pseudo-cell type as",
+      "note": "cited by node m:bayesianinformationcriterion ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0051",
+      "locator_type": "jats_paragraph_id",
+      "quote": "COBRA and other existing batch correction methods to various benchmark datasets (see datasets section in Sect. 2), and the key results are described in the subsequen",
+      "note": "cited by node m:cobra ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0020",
+      "locator_type": "jats_paragraph_id",
+      "quote": "ComBat (Johnson et al. 2007) is a linear model-based batch correction method, we applied identical preprocessing steps as for COBRA, such as batch-wise normalization",
+      "note": "cited by node m:combat ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0045",
+      "locator_type": "jats_paragraph_id",
+      "quote": "FindMarkers function from the Seurat R package, with implementing the MAST algorithm (Finak et al. 2015). Genes were considered DEGs if they met the criteria of an adjuste",
+      "note": "cited by node m:findmarkers ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0018",
+      "locator_type": "jats_paragraph_id",
+      "quote": "Harmony (Korsunsky et al. 2019) integration pipeline followed the standard approach as typically implemented in Seurat. The initial steps involved normalizing data and",
+      "note": "cited by node m:harmony ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0018",
+      "locator_type": "jats_paragraph_id",
+      "quote": "IntegrateLayers function with the method = HarmonyIntegration option within the Seurat package. Similar to Seurat, the integrated output was a reduced-dimensional embedding, w",
+      "note": "cited by node m:integratelayers ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0025",
+      "locator_type": "jats_paragraph_id",
+      "quote": "Jurkat cells, and the third dataset consists of a 50:50 ratio of Jurkat to 293 T cells, totaling 3388 cells. A total of 32 738 genes were obtained using the 10× Genom",
+      "note": "cited by node m:jurkat ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0008",
+      "locator_type": "jats_paragraph_id",
+      "quote": "K-means algorithm removes cluster-specific batch effects on dimension reduced matrix. The estimated clusters, referred to as pseudo-cell-types, are then incorporated i",
+      "note": "cited by node m:k-means ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0047",
+      "locator_type": "jats_paragraph_id",
+      "quote": "Kolmogorov-Smirnov (KS) test implemented in the topGO R package (Alexa and Rahnenführer 2009).",
+      "note": "cited by node m:kolmogorov-smirnov ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0045",
+      "locator_type": "jats_paragraph_id",
+      "quote": "MAST algorithm (Finak et al. 2015). Genes were considered DEGs if they met the criteria of an adjusted P-value < .05 and |log_2FC| > 1.5.",
+      "note": "cited by node m:mast ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0062",
+      "locator_type": "jats_paragraph_id",
+      "quote": "COVID-19 peripheral blood mononuclear cell (PBMC) single-cell RNA-seq dataset before (top) and after (bottom) batch correction using COBRA. Cells are colored by batch (left), cell type (middle), and COV",
+      "note": "cited by node m:covid-19peripheralbloodmononuclearce ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0017",
+      "locator_type": "jats_paragraph_id",
+      "quote": "Principal component analysis (PCA) was then performed across all batches. These dimension-reduced datasets were then used to identify anchors for integration. During anchor identification,",
+      "note": "cited by node m:principalcomponentanalysis ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0017",
+      "locator_type": "jats_paragraph_id",
+      "quote": "RPCA for comparison. The output was a batch integrated dataset in a low-dimensional space, which was subsequently projected into UMAP space for visualization and as",
+      "note": "cited by node m:rpca ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0027",
+      "locator_type": "jats_paragraph_id",
+      "quote": "Smart-Seq2 protocols. We integrated a total of 6945 cells representing common 11 cell types from diverse organ systems and 15 006 shared genes across both datasets. Moreo",
+      "note": "cited by node m:smart-seq2 ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0027",
+      "locator_type": "jats_paragraph_id",
+      "quote": "Tabula Muris Consortium (Tabula Muris et al. 2018) using Smart-Seq2 protocols. We integrated a total of 6945 cells representing common 11 cell types from diverse orga",
+      "note": "cited by node m:tabula ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0017",
+      "locator_type": "jats_paragraph_id",
+      "quote": "UMAP space for visualization and assessment. Comparing the phenotypic effect between integration methods requires a full gene-by-cell expression matrix for downstre",
+      "note": "cited by node m:umap ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0053",
+      "locator_type": "jats_paragraph_id",
+      "quote": "ARI). COBRA achieves a favorable balance between removing batch effects and maintaining cell type, compared to existing methods including Seurat, limma, ComBat, sc",
+      "note": "cited by node k:ari ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0057",
+      "locator_type": "jats_paragraph_id",
+      "quote": "ASWgroup), and differential expression analysis accuracy: precision, AUC, and correlation of log_2FC for differentially expressed genes (DEGs) between before and after",
+      "note": "cited by node k:aswgroup ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0005",
+      "locator_type": "jats_paragraph_id",
+      "quote": "CCA) and reciprocal PCA (RPCA) (Hao et al. 2024), fastMNN (Haghverdi et al. 2018), and Harmony (Korsunsky et al. 2019), first embed cells in a shared low-dimension",
+      "note": "cited by node k:cca ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0002",
+      "locator_type": "jats_paragraph_id",
+      "quote": "Here, we introduce COBRA, a linear model-based batch correction method that explicitly adjusts cell-type-specific batch effect.",
+      "note": "cited by node c:paper-prim:weintroducecobraalinearmodel-based ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0071",
+      "locator_type": "jats_paragraph_id",
+      "quote": "Using a variety of simulated and real scRNA-seq datasets, including those from studies of T2D and COVID-19, we demonstrate that COBRA shows robust performance in removing batch effects while maintaining cell type separation and preserving biologically",
+      "note": "cited by node c:paper-prim:usingavarietyofsimulatedandrealscr ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0074",
+      "locator_type": "jats_paragraph_id",
+      "quote": "We observed that pseudo-cell estimation was more sensitive to the choice of PC dimension than to random initialization.",
+      "note": "cited by node c:paper-prim:weobservedthatpseudo-cellestimatio ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0004",
+      "locator_type": "jats_paragraph_id",
+      "quote": "encing platforms, and data processing steps across batches (Hsiao et al. 2020). Without proper correction of these nuisance variatio",
+      "note": "cited by node a:hsiaoetal ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0004",
+      "locator_type": "jats_paragraph_id",
+      "quote": "e nuisance variations, misleading conclusions may be drawn (Butler et al. 2018). Moreover, inherent biological heterogeneity contribu",
+      "note": "cited by node a:butleretal ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0005",
+      "locator_type": "jats_paragraph_id",
+      "quote": "been developed. Linear model-based methods, such as limma (Ritchie et al. 2015), ComBat (Johnson et al. 2007), and scMerge2 (Lin et a",
+      "note": "cited by node a:ritchieetal ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0005",
+      "locator_type": "jats_paragraph_id",
+      "quote": "based methods, such as limma (Ritchie et al. 2015), ComBat (Johnson et al. 2007), and scMerge2 (Lin et al. 2023), gene-wisely estimate",
+      "note": "cited by node a:johnsonetal ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0005",
+      "locator_type": "jats_paragraph_id",
+      "quote": "e et al. 2015), ComBat (Johnson et al. 2007), and scMerge2 (Lin et al. 2023), gene-wisely estimate batch effects by including batc",
+      "note": "cited by node a:linetal ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0005",
+      "locator_type": "jats_paragraph_id",
+      "quote": "nical correlation analysis (CCA) and reciprocal PCA (RPCA) (Hao et al. 2024), fastMNN (Haghverdi et al. 2018), and Harmony (Korsun",
+      "note": "cited by node a:haoetal ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0005",
+      "locator_type": "jats_paragraph_id",
+      "quote": "(CCA) and reciprocal PCA (RPCA) (Hao et al. 2024), fastMNN (Haghverdi et al. 2018), and Harmony (Korsunsky et al. 2019), first embed cel",
+      "note": "cited by node a:haghverdietal ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0005",
+      "locator_type": "jats_paragraph_id",
+      "quote": "et al. 2024), fastMNN (Haghverdi et al. 2018), and Harmony (Korsunsky et al. 2019), first embed cells in a shared low-dimensional space",
+      "note": "cited by node a:korsunskyetal ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0005",
+      "locator_type": "jats_paragraph_id",
+      "quote": "rge datasets. Generative model-based methods, such as scVI (Lopez et al. 2018), produce a batch-corrected gene expression matrix by",
+      "note": "cited by node a:lopezetal ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0012",
+      "locator_type": "jats_paragraph_id",
+      "quote": "variables, we can write Xβg as X∼qψg+X∼p-qζg, as following (Zucker et al. 2000)’s notation. If we transform X∼q into X∼q′, where X∼q′",
+      "note": "cited by node a:zuckeretal ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0024",
+      "locator_type": "jats_paragraph_id",
+      "quote": "ct-removal-benchmarking which were originally introduced in Tran et al. (2020). Annotated cell types from these datasets were used",
+      "note": "cited by node a:tranetal ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0025",
+      "locator_type": "jats_paragraph_id",
+      "quote": "Cell line: The dataset comprises three sets of data (Zheng et al. 2017, Hie et al. 2019), each with a specific cell type comp",
+      "note": "cited by node a:zhengetal ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0025",
+      "locator_type": "jats_paragraph_id",
+      "quote": "he dataset comprises three sets of data (Zheng et al. 2017, Hie et al. 2019), each with a specific cell type composition. The firs",
+      "note": "cited by node a:hieetal ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0026",
+      "locator_type": "jats_paragraph_id",
+      "quote": "n pancreas dataset was acquired from five distinct sources (Baron et al. 2016, Muraro et al. 2016, Segerstolpe et al. 2016, Wang et",
+      "note": "cited by node a:baronetal ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0026",
+      "locator_type": "jats_paragraph_id",
+      "quote": "was acquired from five distinct sources (Baron et al. 2016, Muraro et al. 2016, Segerstolpe et al. 2016, Wang et al. 2016, Xin et al.",
+      "note": "cited by node a:muraroetal ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0026",
+      "locator_type": "jats_paragraph_id",
+      "quote": "ve distinct sources (Baron et al. 2016, Muraro et al. 2016, Segerstolpe et al. 2016, Wang et al. 2016, Xin et al. 2016), consisting of pre",
+      "note": "cited by node a:segerstolpeetal ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0026",
+      "locator_type": "jats_paragraph_id",
+      "quote": "n et al. 2016, Muraro et al. 2016, Segerstolpe et al. 2016, Wang et al. 2016, Xin et al. 2016), consisting of pre-processed count d",
+      "note": "cited by node a:wangetal ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0026",
+      "locator_type": "jats_paragraph_id",
+      "quote": "aro et al. 2016, Segerstolpe et al. 2016, Wang et al. 2016, Xin et al. 2016), consisting of pre-processed count data with a total",
+      "note": "cited by node a:xinetal ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0027",
+      "locator_type": "jats_paragraph_id",
+      "quote": "t scRNA-seq technologies. The first dataset was produced by Han et al. (2018) through Microwell-Seq, and the second by the Tabula",
+      "note": "cited by node a:hanetal ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0027",
+      "locator_type": "jats_paragraph_id",
+      "quote": "-Seq, and the second by the Tabula Muris Consortium (Tabula Muris et al. 2018) using Smart-Seq2 protocols. We integrated a total of",
+      "note": "cited by node a:murisetal ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0029",
+      "locator_type": "jats_paragraph_id",
+      "quote": "ined using drop-seq technology from two independent groups (Macosko et al. 2015, Shekhar et al. 2016), comprising 26 830 cells in the",
+      "note": "cited by node a:macoskoetal ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0029",
+      "locator_type": "jats_paragraph_id",
+      "quote": "echnology from two independent groups (Macosko et al. 2015, Shekhar et al. 2016), comprising 26 830 cells in the first batch and 44 80",
+      "note": "cited by node a:shekharetal ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0030",
+      "locator_type": "jats_paragraph_id",
+      "quote": "etic stem and progenitor cells: The dataset was obtained by Nestorowa et al. (2016) and Paul et al. (2015), which were sequenced using t",
+      "note": "cited by node a:nestorowaetal ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0030",
+      "locator_type": "jats_paragraph_id",
+      "quote": "ls: The dataset was obtained by Nestorowa et al. (2016) and Paul et al. (2015), which were sequenced using the SMART-seq2 and MARS-",
+      "note": "cited by node a:pauletal ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0031",
+      "locator_type": "jats_paragraph_id",
+      "quote": "brain: This dataset combines two mouse brain datasets from Saunders et al. (2018) and Rosenberg et al. (2018) to evaluate the effectiv",
+      "note": "cited by node a:saundersetal ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0031",
+      "locator_type": "jats_paragraph_id",
+      "quote": "es two mouse brain datasets from Saunders et al. (2018) and Rosenberg et al. (2018) to evaluate the effectiveness of batch correction st",
+      "note": "cited by node a:rosenbergetal ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0032",
+      "locator_type": "jats_paragraph_id",
+      "quote": "COVID-19: The FRED HUTCH (Tian et al. 2022) provides standardized scRNA-seq datasets from publish",
+      "note": "cited by node a:tianetal ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0033",
+      "locator_type": "jats_paragraph_id",
+      "quote": "ated synthetic scRNA-seq data using the splatter R package (Zappia et al. 2017) to assess performance on two specific challenges: cel",
+      "note": "cited by node a:zappiaetal ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0035",
+      "locator_type": "jats_paragraph_id",
+      "quote": ". Using parameters derived from the Camp reference dataset (Camp et al. 2015), we simulated 5000 cells across 1000 genes, distribut",
+      "note": "cited by node a:campetal ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0038",
+      "locator_type": "jats_paragraph_id",
+      "quote": "is computed by treating batch labels as clusters. Following Luecken et al. (2022), ASW is calculated as a weighted average across all",
+      "note": "cited by node a:lueckenetal ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0045",
+      "locator_type": "jats_paragraph_id",
+      "quote": "the Seurat R package, with implementing the MAST algorithm (Finak et al. 2015). Genes were considered DEGs if they met the criteria",
+      "note": "cited by node a:finaketal ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0046",
+      "locator_type": "jats_paragraph_id",
+      "quote": "Specifically, we used COVID-19 associated genes reported in Xiong et al. (2020) and T2D associated genes obtained from DisGeNET (ID:",
+      "note": "cited by node a:xiongetal ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0064",
+      "locator_type": "jats_paragraph_id",
+      "quote": "and dendritic cells following after the COVID-19 infection (Stephenson et al. 2021). COBRA’s results exhibited a significant enrichment w",
+      "note": "cited by node a:stephensonetal ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0064",
+      "locator_type": "jats_paragraph_id",
+      "quote": "healthy and severe patients, consistent with findings from Edahiro et al. (2023) (Fig. 4e).",
+      "note": "cited by node a:edahiroetal ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0071",
+      "locator_type": "jats_paragraph_id",
+      "quote": "es comparable or superior performance to the other methods (Law et al. 2014, Ritchie et al. 2015). COBRA is also able to effective",
+      "note": "cited by node a:lawetal ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0073",
+      "locator_type": "jats_paragraph_id",
+      "quote": "ed. After correction, the pseudotime inferred by Slingshot (Street et al. 2018) followed the ground-truth ordering within each linage",
+      "note": "cited by node a:streetetal ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0074",
+      "locator_type": "jats_paragraph_id",
+      "quote": "other biological effects dominate the clustering structure (Hicks et al. 2015). Specifically, when strong phenotypic or environmenta",
+      "note": "cited by node a:hicksetal ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0074",
+      "locator_type": "jats_paragraph_id",
+      "quote": "pping algorithms to publicly available single-cell atlases (Chen et al. 2021) could improve accuracy of clustering and downstream c",
+      "note": "cited by node a:chenetal ()"
+    },
+    {
+      "source_id": "paper-secondary",
+      "locator": "p0040",
+      "locator_type": "jats_paragraph_id",
+      "quote": "Pancreas dataset, PBMC dataset has a larger scale, making batch correction tasks on it more challenging.",
+      "note": "cited by node d:paper-seco:pancreas ()"
+    },
+    {
+      "source_id": "paper-secondary",
+      "locator": "p0040",
+      "locator_type": "jats_paragraph_id",
+      "quote": "PBMC dataset. This is a human peripheral blood monocular cells dataset (Kang et al. 2018) where technical variations are confounded with biological signals. 24 679",
+      "note": "cited by node d:paper-seco:pbmc ()"
+    },
+    {
+      "source_id": "paper-secondary",
+      "locator": "p0006",
+      "locator_type": "jats_paragraph_id",
+      "quote": "BBKNN (Polański et al. 2020) uses the neighborhood graph of cells in batches to perform data integration and batch correction. Scanorama (Hie et al. 2019) is analogo",
+      "note": "cited by node m:bbknn ()"
+    },
+    {
+      "source_id": "paper-secondary",
+      "locator": "p0035",
+      "locator_type": "jats_paragraph_id",
+      "quote": "BERMAD to human Pancreas scRNA-seq dataset. The dataset consists of two batches called Muraro (Muraro et al. 2016) and Baron (Baron et al. 2016), generated by differe",
+      "note": "cited by node m:bermad ()"
+    },
+    {
+      "source_id": "paper-secondary",
+      "locator": "p0008",
+      "locator_type": "jats_paragraph_id",
+      "quote": "BERMUDA either pay excessive attention to bridge the distribution difference between datasets or focus too much on the alignment of similar cell clusters, which may le",
+      "note": "cited by node m:bermuda ()"
+    },
+    {
+      "source_id": "paper-secondary",
+      "locator": "p0008",
+      "locator_type": "jats_paragraph_id",
+      "quote": "HDMC (Wang et al. 2022) address batch effect problem through a hierarchical distribution-matching framework as well as contrastive learning. iMAP (Wang et al. 2021)",
+      "note": "cited by node m:hdmc ()"
+    },
+    {
+      "source_id": "paper-secondary",
+      "locator": "p0018",
+      "locator_type": "jats_paragraph_id",
+      "quote": "Louvain algorithm. Since the cell types contained in different batches may not be identical and only the distribution difference between similar cell clusters contribu",
+      "note": "cited by node m:louvain ()"
+    },
+    {
+      "source_id": "paper-secondary",
+      "locator": "p0018",
+      "locator_type": "jats_paragraph_id",
+      "quote": "MetaNeighbor algorithm of Crow et al. (2018) to calculate the similarity score of the cell cluster pairs between different batches. We briefly describe the working principl",
+      "note": "cited by node m:metaneighbor ()"
+    },
+    {
+      "source_id": "paper-secondary",
+      "locator": "p0006",
+      "locator_type": "jats_paragraph_id",
+      "quote": "MNNs between batches to remove batch effect. They use the identified MNN pairs to compute the batch correction vector and apply it to all cells in the dataset. Late",
+      "note": "cited by node m:mnns ()"
+    },
+    {
+      "source_id": "paper-secondary",
+      "locator": "p0030",
+      "locator_type": "jats_paragraph_id",
+      "quote": "Scanorama (Hie et al. 2019), Harmony (Korsunsky et al. 2019), scVI (Lopez et al. 2018), BERMUDA (Wang et al. 2019), HDMC (Wang et al. 2022), and iMAP (Wang et al. 2021),",
+      "note": "cited by node m:scanorama ()"
+    },
+    {
+      "source_id": "paper-secondary",
+      "locator": "p0035",
+      "locator_type": "jats_paragraph_id",
+      "quote": "Seger (Segerstolpe et al. 2016) with a different sequencing technique called SMART-Seq2. We removed the alpha type from Muraro and removed the beta type from Seger,",
+      "note": "cited by node m:seger ()"
+    },
+    {
+      "source_id": "paper-secondary",
+      "locator": "p0018",
+      "locator_type": "jats_paragraph_id",
+      "quote": "Seurat package provided by Butler et al. (2018), which perform graph-based clustering on the data with Louvain algorithm. Since the cell types contained in different",
+      "note": "cited by node m:seurat ()"
+    },
+    {
+      "source_id": "paper-secondary",
+      "locator": "p0002",
+      "locator_type": "jats_paragraph_id",
+      "quote": "In this article, we propose a novel multi-layer adaptation autoencoder with dual-channel framework to address the under-correction and over-correction problems in batch effect removal, which is called BERMAD and can achieve better results of scRNA-seq data",
+      "note": "cited by node c:paper-seco:inthisarticleweproposeanovelmulti- ()"
+    },
+    {
+      "source_id": "paper-secondary",
+      "locator": "p0035",
+      "locator_type": "jats_paragraph_id",
+      "quote": "In the third part, we introduced another dataset Seger (Segerstolpe et al. 2016) with a different sequencing technique called SMART-Seq2.",
+      "note": "cited by node c:paper-seco:inthethirdpartweintroducedanotherd ()"
+    },
+    {
+      "source_id": "paper-secondary",
+      "locator": "p0036",
+      "locator_type": "jats_paragraph_id",
+      "quote": "On the contrary, deep learning-based methods are able to perform data integration and batch correction appropriately, and our method achieved the most compact and considerable visualization result among these four methods.",
+      "note": "cited by node c:paper-seco:onthecontrarydeeplearning-basedmet ()"
+    },
+    {
+      "source_id": "paper-secondary",
+      "locator": "p0045",
+      "locator_type": "jats_paragraph_id",
+      "quote": "Specifically, we find and constrain the similar cluster pairs among all the batches simultaneously.",
+      "note": "cited by node c:paper-seco:specificallywefindandconstrainthes ()"
+    },
+    {
+      "source_id": "paper-secondary",
+      "locator": "p0005",
+      "locator_type": "jats_paragraph_id",
+      "quote": "er method proposed for microarray gene expression data, and Risso et al. (2018) applied it to scRNA-seq data. Combat uses an empiric",
+      "note": "cited by node a:rissoetal ()"
+    },
+    {
+      "source_id": "paper-secondary",
+      "locator": "p0007",
+      "locator_type": "jats_paragraph_id",
+      "quote": "ed on component analysis and dimension reduction, Seurat 3 (Stuart et al. 2019) is a typical one of them. It uses canonical correlati",
+      "note": "cited by node a:stuartetal ()"
+    },
+    {
+      "source_id": "paper-secondary",
+      "locator": "p0008",
+      "locator_type": "jats_paragraph_id",
+      "quote": "eep autoencoders and generative adversarial networks. mtSC (Duan et al. 2021) regards each dataset as an individual task to train a",
+      "note": "cited by node a:duanetal ()"
+    },
+    {
+      "source_id": "paper-secondary",
+      "locator": "p0014",
+      "locator_type": "jats_paragraph_id",
+      "quote": "by minimizing the distribution difference between domains (Farahani et al. 2021). The mainstream method of domain adaptation is to per",
+      "note": "cited by node a:farahanietal ()"
+    },
+    {
+      "source_id": "paper-secondary",
+      "locator": "p0015",
+      "locator_type": "jats_paragraph_id",
+      "quote": "sion reduction, feature extraction and data reconstruction (Zhang et al. 2020). Specifically, the basic model of our framework is a",
+      "note": "cited by node a:zhangetal ()"
+    },
+    {
+      "source_id": "paper-secondary",
+      "locator": "p0017",
+      "locator_type": "jats_paragraph_id",
+      "quote": "autoencoder. We choose the maximum mean discrepancy (MMD) (Gretton et al. 2012) between different batches as the measure of distribut",
+      "note": "cited by node a:grettonetal ()"
+    },
+    {
+      "source_id": "paper-secondary",
+      "locator": "p0017",
+      "locator_type": "jats_paragraph_id",
+      "quote": "S), and performs well in many deep transfer learning tasks (Ghifary et al. 2014, Long et al. 2017, Ying et al. 2018). The detailed int",
+      "note": "cited by node a:ghifaryetal ()"
+    },
+    {
+      "source_id": "paper-secondary",
+      "locator": "p0017",
+      "locator_type": "jats_paragraph_id",
+      "quote": "in many deep transfer learning tasks (Ghifary et al. 2014, Long et al. 2017, Ying et al. 2018). The detailed introduction of MMD i",
+      "note": "cited by node a:longetal ()"
+    },
+    {
+      "source_id": "paper-secondary",
+      "locator": "p0017",
+      "locator_type": "jats_paragraph_id",
+      "quote": "sfer learning tasks (Ghifary et al. 2014, Long et al. 2017, Ying et al. 2018). The detailed introduction of MMD is shown in Supplem",
+      "note": "cited by node a:yingetal ()"
+    },
+    {
+      "source_id": "paper-secondary",
+      "locator": "p0018",
+      "locator_type": "jats_paragraph_id",
+      "quote": "en batches. Therefore, we run the MetaNeighbor algorithm of Crow et al. (2018) to calculate the similarity score of the cell cluste",
+      "note": "cited by node a:crowetal ()"
+    },
+    {
+      "source_id": "paper-secondary",
+      "locator": "p0021",
+      "locator_type": "jats_paragraph_id",
+      "quote": "s should be included in the loss function of our framework. Yosinski et al. (2014) pointed out that the feature transferability of diff",
+      "note": "cited by node a:yosinskietal ()"
+    },
+    {
+      "source_id": "paper-secondary",
+      "locator": "p0028",
+      "locator_type": "jats_paragraph_id",
+      "quote": "ative power of the method, leading to declined performance (Rozantsev et al. 2018). Rozantsev et al. (2018) proposed a two-stream archit",
+      "note": "cited by node a:rozantsevetal ()"
+    },
+    {
+      "source_id": "paper-secondary",
+      "locator": "p0040",
+      "locator_type": "jats_paragraph_id",
+      "quote": ". This is a human peripheral blood monocular cells dataset (Kang et al. 2018) where technical variations are confounded with biolog",
+      "note": "cited by node a:kangetal ()"
+    },
+    {
+      "source_id": "paper-primary",
+      "locator": "p0008",
+      "locator_type": "jats_paragraph_id",
+      "quote": "COBRA algorithm. (a) Conceptual overview of the COBRA framework. A design matrix is constructed to include batch, cell type, interaction terms, and other covariates",
+      "note": "cited by edge R0006 (methods_section)"
+    },
+    {
+      "source_id": "paper-secondary",
+      "locator": "p0013",
+      "locator_type": "jats_paragraph_id",
+      "quote": "BERMAD. The basic architecture is a deep autoencoder with four components and three intermediate outputs. The inherent reconstruction loss of the autoencoder is used",
+      "note": "cited by edge R0033 (methods_section)"
+    },
+    {
+      "source_id": "paper-secondary",
+      "locator": "p0007",
+      "locator_type": "jats_paragraph_id",
+      "quote": "Harmony (Korsunsky et al. 2019), which first projects all batches into a dimension-reduced space with the help of PCA, and then iterates between cell clustering and ba",
+      "note": "cited by edge R0036 (background_mention)"
+    },
+    {
+      "source_id": "paper-secondary",
+      "locator": "p0033",
+      "locator_type": "jats_paragraph_id",
+      "quote": "ARI) to evaluate our method and other comparison methods from different perspectives. Divergence is used to measure the distribution discrepancy between batches, s",
+      "note": "cited by edge R0043 (author_claim_direct)"
+    }
+  ],
+  "uncertainty": [
+    {
+      "item": "dataset identity: 'Human pancreas'",
+      "reason": "paper-primary/p0026 and paper-secondary/p0040 both use the name, but the two papers report neither a shared accession nor a shared sample/cell list",
+      "action_required": "kept as two dataset nodes linked by same_name_as; not merged"
+    }
+  ],
+  "changes": [
+    {
+      "step": "1",
+      "action": "read case.json",
+      "note": "case_id=DEMO-SC-BATCH-001, 2 sources"
+    },
+    {
+      "step": "2",
+      "action": "build stage-1 graph from primary paper only",
+      "note": "72 nodes / 28 edges"
+    },
+    {
+      "step": "3",
+      "action": "add secondary paper to the same graph",
+      "note": "108 nodes / 48 edges, ids preserved"
+    },
+    {
+      "step": "3b",
+      "action": "apply curation decisions",
+      "note": "11 decisions applied from decisions.json"
+    },
+    {
+      "step": "4",
+      "action": "align across papers",
+      "note": "12 alignment records, 1 conflicts"
+    },
+    {
+      "step": "5",
+      "action": "verify every quote against its paragraph",
+      "note": "checked=156 failed=0"
+    },
+    {
+      "step": "6",
+      "action": "execute graph queries",
+      "note": "6 queries executed: Q1, Q2, Q3, Q4, Q5, Q6"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "kg.json",
+      "kind": "graph",
+      "note": "canonical graph with evidence fields"
+    },
+    {
+      "path": "nodes.csv",
+      "kind": "table",
+      "note": "one row per node"
+    },
+    {
+      "path": "edges.csv",
+      "kind": "table",
+      "note": "one row per edge"
+    },
+    {
+      "path": "kg.graphml",
+      "kind": "graph",
+      "note": "Gephi/Cytoscape import"
+    },
+    {
+      "path": "kg.cypher",
+      "kind": "graph",
+      "note": "Neo4j import"
+    },
+    {
+      "path": "kg.html",
+      "kind": "report",
+      "note": "human-readable evidence browser"
+    },
+    {
+      "path": "queries.json",
+      "kind": "query_log",
+      "note": "executed queries, rows and evidence"
+    },
+    {
+      "path": "qc.json",
+      "kind": "qc",
+      "note": "mechanical checks and dropped candidates"
+    },
+    {
+      "path": "incremental_diff.json",
+      "kind": "diff",
+      "note": "stage1 -> stage2 id-level diff"
+    }
+  ],
+  "metadata": {
+    "skill_name": "litkg-evidence",
+    "skill_version": "2.0.0",
+    "model": "",
+    "runtime": "python 3.13.18",
+    "generated_at": "2026-11-30T23:09:07+08:00",
+    "pid_scheme": {
+      "paper-primary": "derived_sequential",
+      "paper-secondary": "derived_sequential"
+    },
+    "qc_counts": {
+      "nodes": 103,
+      "edges": 44,
+      "alignments": 12,
+      "conflicts": 1,
+      "evidence": 0
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "version": "2.0.0",
+  "relations": {
+    "uses": {"from": "study", "to": "method", "meaning": "this study actually used the method (first person, or a methods/materials section)", "note": "the only relation that counts as 'this paper's method'"},
+    "compares_with": {"from": "study", "to": "method", "meaning": "the method appears only as a baseline or comparison target", "note": "no direction is implied"},
+    "cites_as_background": {"from": "study", "to": "method", "meaning": "mentioned in introduction/related work or in a third-party citation, not used here", "note": "kept so co-occurrence is not mistaken for evidence"},
+    "evaluates_on": {"from": "study", "to": "dataset", "meaning": "the study evaluates on that dataset", "note": "dataset identity stays per paper"},
+    "reports": {"from": "study", "to": "metric", "meaning": "the study reports a value for that metric", "note": "value stays per source, never pooled"},
+    "outperforms": {"from": "method", "to": "method", "meaning": "a sentence states a direction (outperform / better than / superior to / improved over)", "note": "no edge without an explicit cue"},
+    "has_task": {"from": "study|method", "to": "task", "meaning": "the study or method addresses the task", "note": "task is a kind, safe to merge across papers"},
+    "supports": {"from": "study|method", "to": "claim", "meaning": "the study asserts the claim with its own evidence", "note": "claims are never merged"},
+    "same_name_as": {"from": "dataset|sample", "to": "dataset|sample", "meaning": "identical surface name, deliberately not merged", "note": "paired with a conflicts record"},
+    "conflicts_with": {"from": "claim", "to": "claim", "meaning": "two claims cannot both hold as stated", "note": "reserved; the mechanical pass records conflicts in conflicts[] instead of inventing edges"}
+  }
+}

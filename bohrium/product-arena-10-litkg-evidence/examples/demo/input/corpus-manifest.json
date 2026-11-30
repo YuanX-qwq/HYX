@@ -1,0 +1,45 @@
+{
+  "case_id": "DEMO-SC-BATCH-001",
+  "topic": "single-cell RNA-seq batch-effect correction method comparison",
+  "sources": [
+    {
+      "source_id": "paper-primary",
+      "role": "primary",
+      "doi": "10.1093/bioinformatics/btag660",
+      "title": "COBRA: cell-type-specific orthogonal batch effect removal algorithm in single cell RNA-sequencing data",
+      "authors": [
+        "Sujin Seo",
+        "Sungho Won",
+        "Kyungtaek Park",
+        "Russell Schwartz"
+      ],
+      "year": "2026",
+      "journal": "Bioinformatics",
+      "license": "This is an Open Access article distributed under the terms of the Creative Commons Attribution License (https://creative",
+      "source_hash": "cae108dda4d837f9716433b0a4704f7381c16c0f2b96e2dc2df1f6e063b3b137",
+      "paragraph_count": 84,
+      "file": "primary-material.json"
+    },
+    {
+      "source_id": "paper-secondary",
+      "role": "secondary",
+      "doi": "10.1093/bioinformatics/btae127",
+      "title": "BERMAD: batch effect removal for single-cell RNA-seq data using a multi-layer adaptation autoencoder with dual-channel framework",
+      "authors": [
+        "Xiangxin Zhan",
+        "Yanbin Yin",
+        "Han Zhang",
+        "Anthony Mathelier"
+      ],
+      "year": "2024",
+      "journal": "Bioinformatics",
+      "license": "This is an Open Access article distributed under the terms of the Creative Commons Attribution License (https://creative",
+      "source_hash": "50447f05c785d47c7566e40cf46a9623cfcfc88a804fd22cd1f589962c5b8ae3",
+      "paragraph_count": 57,
+      "file": "secondary-material.json"
+    }
+  ],
+  "pid_scheme": "derived_sequential",
+  "root_source": "paper-primary",
+  "note": "root DOI/title/authors belong to the primary source only"
+}

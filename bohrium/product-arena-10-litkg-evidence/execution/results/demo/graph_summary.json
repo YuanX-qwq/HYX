@@ -1,0 +1,14 @@
+{
+  "case_id": "DEMO-SC-BATCH-001",
+  "nodes": 103,
+  "edges": 44,
+  "alignments": 12,
+  "conflicts": 1,
+  "queries_executed": 6,
+  "quotes_checked": 147,
+  "quotes_failed": 0,
+  "checks_passed": 10,
+  "checks_total": 10,
+  "stage1_nodes": 72,
+  "ids_preserved_pct": 95.8
+}

@@ -1,0 +1,67 @@
+{
+  "stage1_nodes": 72,
+  "stage2_nodes": 103,
+  "added_nodes": [
+    "a:anthonymathelier",
+    "a:crowetal",
+    "a:duanetal",
+    "a:farahanietal",
+    "a:ghifaryetal",
+    "a:grettonetal",
+    "a:hanzhang",
+    "a:kangetal",
+    "a:longetal",
+    "a:rissoetal",
+    "a:rozantsevetal",
+    "a:stuartetal",
+    "a:xiangxinzhan",
+    "a:yanbinyin",
+    "a:yingetal",
+    "a:yosinskietal",
+    "a:zhangetal",
+    "c:paper-seco:inthethirdpartweintroducedanotherd",
+    "c:paper-seco:inthisarticleweproposeanovelmulti-",
+    "c:paper-seco:onthecontrarydeeplearning-basedmet",
+    "c:paper-seco:specificallywefindandconstrainthes",
+    "d:paper-seco:pancreas",
+    "d:paper-seco:pbmc",
+    "m:bbknn",
+    "m:bermad",
+    "m:bermuda",
+    "m:hdmc",
+    "m:louvain",
+    "m:metaneighbor",
+    "m:mnns",
+    "m:scanorama",
+    "m:seger",
+    "m:seurat",
+    "s:paper-secondary"
+  ],
+  "added_count": 34,
+  "preserved_ids": 69,
+  "preserved_pct": 95.8,
+  "removed_ids": [
+    "m:disgenet",
+    "m:gtp2",
+    "m:stablyexpressedgenes"
+  ],
+  "merged_across_sources": [
+    {
+      "alias": "Harmony",
+      "canonical_id": "m:harmony",
+      "basis": "same method term, identical normalized surface form 'harmony', in paper-primary/p0018 and paper-secondary/p0007; neither mention carries a source-specific qualifier"
+    },
+    {
+      "alias": "ARI",
+      "canonical_id": "k:ari",
+      "basis": "same metric term, identical normalized surface form 'ari', in paper-primary/p0053 and paper-secondary/p0033; neither mention carries a source-specific qualifier"
+    },
+    {
+      "alias": "CCA",
+      "canonical_id": "k:cca",
+      "basis": "same metric term, identical normalized surface form 'cca', in paper-primary/p0005 and paper-secondary/p0007; neither mention carries a source-specific qualifier"
+    }
+  ],
+  "new_conflicts": 1,
+  "note": "stage 1 = primary paper only; stage 2 = primary + secondary. Node ids of stage 1 are kept verbatim; new ids are only added, never renumbered."
+}

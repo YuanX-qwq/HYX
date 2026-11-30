@@ -1,0 +1,78 @@
+{
+  "case_id": "string, copied verbatim from case.json",
+  "task_id": "string",
+  "status": "success | partial | failed",
+  "results": {
+    "nodes": [
+      {
+        "id": "stable id, type-prefixed (m: method, d: dataset, k: metric, t: task, s: study, c: claim, a: author)",
+        "type": "study | author | method | dataset | metric | task | sample | claim",
+        "label": "surface form used in the paper",
+        "aliases": ["other surface forms merged into this node"],
+        "source_id": "paper-primary | paper-secondary",
+        "locator": "JATS paragraph id, e.g. p0018",
+        "paragraph_id": "same value as locator (kept for contract compatibility)",
+        "locator_type": "jats_paragraph_id",
+        "quote": "verbatim substring of that paragraph",
+        "evidence_strength": "methods_section | author_claim_direct | author_claim_abstract | reported_by_others | background_mention | metadata | name_only",
+        "section": "section title as delivered by the case"
+      }
+    ],
+    "edges": [
+      {
+        "id": "R0001",
+        "source": "node id",
+        "target": "node id",
+        "relation": "one of vocab/relation_types.json",
+        "direction": "source->target",
+        "conditions": "scope stated in the evidencing sentence, or 'not stated in the evidencing sentence'",
+        "source_id": "paper id",
+        "paragraph_id": "JATS paragraph id",
+        "evidence": "verbatim substring of that paragraph",
+        "strength": "same scale as nodes",
+        "value": "only for relation=reports"
+      }
+    ],
+    "alignments": [
+      {
+        "alias": "surface form",
+        "canonical_id": "node it maps to, empty for do_not_merge records",
+        "basis": "why the merge is allowed / why it is refused",
+        "action": "merge_within_source | merge_alias_expansion | merge_cross_source | do_not_merge_type_collision",
+        "source_id": "where the alias occurs",
+        "paragraph_id": "where the alias occurs"
+      }
+    ],
+    "queries": [
+      {
+        "id": "Q1..Q6",
+        "query": "natural-language question",
+        "intent": "what the query is meant to prove",
+        "engine": "litkg.query/2.0.0",
+        "params": {},
+        "executed": true,
+        "results": ["rows, each with source_id/paragraph_id/quote where a fact is asserted"],
+        "evidence": [{"source_id": "", "paragraph_id": "", "quote": ""}],
+        "undetermined": ["relations the graph cannot decide"]
+      }
+    ],
+    "conflicts": [
+      {"topic": "", "detail": "", "resolution": "", "kind": "same_name_different_instance | values_not_pooled"}
+    ]
+  },
+  "sources": [
+    {"source_id": "", "locator": "paragraph id", "locator_type": "jats_paragraph_id", "quote": "", "note": ""}
+  ],
+  "uncertainty": [{"item": "", "reason": "", "action_required": ""}],
+  "changes": [{"step": "", "action": "", "note": ""}],
+  "artifacts": [{"path": "", "kind": "", "note": ""}],
+  "metadata": {
+    "skill_name": "litkg-evidence",
+    "skill_version": "2.0.0",
+    "model": "",
+    "runtime": "",
+    "generated_at": "",
+    "pid_scheme": {"paper-primary": "provided | derived_sequential"},
+    "qc_counts": {}
+  }
+}

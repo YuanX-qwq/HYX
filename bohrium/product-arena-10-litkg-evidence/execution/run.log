@@ -1,0 +1,79 @@
+# litkg-evidence demo run
+# started 2026-11-30T23:09:07.382+08:00
+# case DEMO-SC-BATCH-001
+# python 3.13.18
+
+[01] PLAN        Two real papers, one graph; prove every fact with a JATS paragraph and a verbatim quote
+      case: DEMO-SC-BATCH-001 (COBRA / BERMAD, both CC-BY, Bioinformatics)
+      deliverables: result.json + kg.{json,csv,graphml,cypher,html} + queries + qc + diff
+[02] READ        case.json + corpus-manifest.json
+      {
+        "case_id": "DEMO-SC-BATCH-001",
+        "sources": [
+          {
+            "source_id": "paper-primary",
+            "doi": "10.1093/bioinformatics/btag660",
+            "license": "This is an Open Access article distributed under the terms of the Creative Commons Attribution License (https://creative",
+            "paragraphs": 84
+          },
+          {
+            "source_id": "paper-secondary",
+            "doi": "10.1093/bioinformatics/btae127",
+            "license": "This is an Open Access article distributed under the terms of the Creative Commons Attribution License (https://creative",
+            "paragraphs": 57
+          }
+        ]
+      }
+[03] TOOL_CALL   run_case {"case": "case_stage1.json", "out": "execution/results/stage1"}
+      obs: failed: no input paragraphs
+[05] READ        stage-1 graph (primary paper only)
+[06] TOOL_CALL   run_case {"case": "examples/demo/case.json", "out": "execution/results/demo"}
+      obs: {
+      obs:   "case_id": "DEMO-SC-BATCH-001",
+      obs:   "status": "success",
+      obs:   "nodes": 108,
+      obs:   "edges": 48,
+      obs:   "alignments": 12,
+      obs:   "conflicts": 1,
+      obs:   "queries_executed": 6,
+      obs:   "quote_checked": 156,
+      obs:   "quote_failed": 0,
+      obs:   "checks_pass": true,
+      obs:   "out": "C:\\Users\\Mio\\Doubao\\chats\\2026-11-26\\new-chat\\litkg-evidence\\execution\\results\\demo"
+[08] DECISION    apply one curation round: 5 fragment nodes dropped, 6 retyped
+      retypes: ASW/BIC -> metric, Jurkat -> sample, Tabula/Seger/COVID-19 PBMC -> dataset; drops: GTp2, CD14, Stably expressed genes, Bayes, DisGeNET
+      rule: curation may only delete or retype; a new node needs its own quote
+[09] TOOL_CALL   run_case {"case": "examples/demo/case.json", "decisions": "examples/decisions.json"}
+      obs: {
+      obs:   "case_id": "DEMO-SC-BATCH-001",
+      obs:   "status": "success",
+      obs:   "nodes": 103,
+      obs:   "edges": 44,
+      obs:   "alignments": 12,
+      obs:   "conflicts": 1,
+      obs:   "queries_executed": 6,
+      obs:   "quote_checked": 156,
+      obs:   "quote_failed": 0,
+      obs:   "checks_pass": true,
+      obs:   "out": "C:\\Users\\Mio\\Doubao\\chats\\2026-11-26\\new-chat\\litkg-evidence\\execution\\results\\demo"
+[11] VERIFY      re-check every quote outside the pipeline
+      items=147 failed=0
+[12] TOOL_CALL   tests/selftest.py
+      6/6 checks passed
+[13] ARTIFACT    write result.json and readables
+      {
+        "edges.csv": 13477,
+        "incremental_diff.json": 2050,
+        "kg.cypher": 41570,
+        "kg.graphml": 20503,
+        "kg.html": 55453,
+        "kg.json": 83764,
+        "nodes.csv": 24370,
+        "qc.json": 2171,
+        "queries.json": 11585,
+        "result.json": 139068
+      }
+[14] ARTIFACT    summary.json written
+      {"nodes": 103, "edges": 44, "queries_executed": 6, "quotes_failed": 0, "wall_time_s": 2.89}
+[15] REPORT      state limits instead of rounding them up
+      limits: (1) method recall depends on cue phrases, plain capitalised tool names are only taken when repeated in method context; (2) claims are capped at 6 per paper; (3) Q4 returns no row when no sentence states a comparison direction — the run says so in undetermined instead of inventing a winner

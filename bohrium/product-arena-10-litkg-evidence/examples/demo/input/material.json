@@ -1,0 +1,17 @@
+{
+  "sources": [
+    {
+      "source_id": "paper-primary",
+      "role": "primary",
+      "paragraph_count": 84,
+      "file": "primary-material.json"
+    },
+    {
+      "source_id": "paper-secondary",
+      "role": "secondary",
+      "paragraph_count": 57,
+      "file": "secondary-material.json"
+    }
+  ],
+  "total_paragraphs": 141
+}

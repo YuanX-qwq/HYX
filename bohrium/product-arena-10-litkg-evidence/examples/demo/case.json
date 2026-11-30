@@ -1,0 +1,10 @@
+{
+  "case_id": "DEMO-SC-BATCH-001",
+  "task_id": "product-arena-10-760d1a0b",
+  "title": "阅读15｜文献知识图谱构建 (demo corpus)",
+  "topic": "single-cell RNA-seq batch-effect correction method comparison",
+  "input_dir": "input",
+  "primary": "primary-material.json",
+  "secondary": "secondary-material.json",
+  "manifest": "corpus-manifest.json"
+}

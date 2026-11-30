@@ -1,0 +1,98 @@
+{
+  "case_id": "DEMO-SC-BATCH-001",
+  "nodes": 103,
+  "edges": 44,
+  "alignments": 12,
+  "conflicts": 1,
+  "quotes_failed": 0,
+  "checks_passed": 10,
+  "checks_total": 10,
+  "counts": {
+    "nodes": 103,
+    "edges": 44,
+    "alignments": 12,
+    "conflicts": 1,
+    "evidence": 0
+  },
+  "nodes_per_source": {
+    "paper-primary": {
+      "nodes": 69,
+      "with_quote": 69
+    },
+    "paper-secondary": {
+      "nodes": 34,
+      "with_quote": 34
+    }
+  },
+  "edges_per_source": {
+    "paper-primary": 25,
+    "paper-secondary": 19
+  },
+  "checks": [
+    {
+      "check": "case_id preserved",
+      "pass": true,
+      "value": "DEMO-SC-BATCH-001"
+    },
+    {
+      "check": "two independent sources loaded",
+      "pass": true,
+      "value": [
+        "paper-primary",
+        "paper-secondary"
+      ]
+    },
+    {
+      "check": "every node has source_id + paragraph_id",
+      "pass": true,
+      "value": 103
+    },
+    {
+      "check": "every edge has source_id + paragraph_id",
+      "pass": true,
+      "value": 44
+    },
+    {
+      "check": "quotes verified verbatim",
+      "pass": true,
+      "value": {
+        "checked": 156,
+        "failed": 0
+      }
+    },
+    {
+      "check": "no duplicate node ids",
+      "pass": true,
+      "value": 0
+    },
+    {
+      "check": "no orphan edges",
+      "pass": true,
+      "value": []
+    },
+    {
+      "check": "at least 3 executed queries",
+      "pass": true,
+      "value": "see queries.json"
+    },
+    {
+      "check": "merge and no-merge decisions recorded",
+      "pass": true,
+      "value": 12
+    },
+    {
+      "check": "unresolved conflicts preserved",
+      "pass": true,
+      "value": 1
+    }
+  ],
+  "dropped": [],
+  "notes": [
+    "type collision on 'covid-19': kept dataset node d:paper-prim:covid-19, dropped method candidate m:covid-19 in paper-primary",
+    "type collision on 'pbmc': kept dataset node d:paper-seco:pbmc, dropped method candidate m:pbmc in paper-secondary"
+  ],
+  "pid_scheme": {
+    "paper-primary": "derived_sequential",
+    "paper-secondary": "derived_sequential"
+  }
+}

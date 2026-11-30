@@ -1,0 +1,23 @@
+{
+  "version": "2.0.0",
+  "types": {
+    "study": "one paper as a unit; label is its title; never merged",
+    "author": "author from the metadata, or an 'X et al.' citation group; never merged across papers",
+    "method": "named tool, algorithm, package, pipeline or method family; cross-paper merge allowed on identical surface form",
+    "dataset": "named dataset, cohort, corpus, benchmark or atlas; never merged across papers",
+    "metric": "evaluation metric or index; cross-paper merge allowed, values stay per source",
+    "task": "scientific task or objective; cross-paper merge allowed",
+    "sample": "physical sample, cell line, specimen or material instance; never merged",
+    "claim": "a finding stated by one paper; never merged, may conflict"
+  },
+  "prefix": {
+    "study": "s:",
+    "author": "a:",
+    "method": "m:",
+    "dataset": "d:",
+    "metric": "k:",
+    "task": "t:",
+    "sample": "x:",
+    "claim": "c:"
+  }
+}

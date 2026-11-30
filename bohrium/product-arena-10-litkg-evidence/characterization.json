@@ -1,0 +1,138 @@
+{
+  "deviations_from_paper": [
+    {
+      "target": "quote verifiability",
+      "metric": "fraction of nodes+edges whose quote is a verbatim substring of the cited paragraph",
+      "actual_value": {
+        "items": 147,
+        "verified": 147,
+        "failed": 0
+      },
+      "reference_value": {
+        "failed": 0
+      },
+      "score": 1.0,
+      "evidence_artifact": "result-json",
+      "explanation": "Independently re-checked outside the pipeline in src/run_demo.py after the run; the pipeline itself drops any item that fails this test, so a non-zero count here would mean both checks disagreed."
+    },
+    {
+      "target": "entity typing",
+      "metric": "method nodes retained as methods after a label-level audit",
+      "actual_value": {
+        "auto_committed": 32,
+        "retained": 21,
+        "retyped": 6,
+        "rejected": 5
+      },
+      "reference_value": {
+        "retained": 21
+      },
+      "score": 1.0,
+      "evidence_artifact": "result-json",
+      "explanation": "Audit of every auto-committed method label against its quote: sentence fragments (GTp2, CD14, Bayes, Stably expressed genes, DisGeNET) removed; metric/sample/dataset names retyped (ASW, Bayesian information criterion, Jurkat, Tabula, Seger, COVID-19 PBMC). This is a label-level audit, not an external gold standard."
+    },
+    {
+      "target": "alignment",
+      "metric": "same-name dataset pairs kept apart with a reason",
+      "actual_value": {
+        "pairs": 1,
+        "merged": 0,
+        "conflicts_recorded": 1
+      },
+      "reference_value": {
+        "merged": 0
+      },
+      "score": 1.0,
+      "evidence_artifact": "result-json",
+      "explanation": "'Human pancreas' (five public sources) vs 'Pancreas' (two private batches) share a name and no accession; the graph keeps two nodes, one same_name_as edge and one conflict record. Cross-paper merges happened only for method/metric/task terms (3 records)."
+    },
+    {
+      "target": "queries",
+      "metric": "executed queries with at least one evidence-bearing row",
+      "actual_value": {
+        "executed": 6,
+        "with_rows": 5,
+        "with_evidence": 4
+      },
+      "reference_value": {
+        "executed": 6
+      },
+      "score": 0.85,
+      "evidence_artifact": "queries-json",
+      "explanation": "Q4 returns no row because no sentence in this pair states a comparison direction next to a competitor name; the query reports that in undetermined rather than inventing a winner. Five of six queries return evidence-bearing rows."
+    }
+  ],
+  "envelope": [
+    {
+      "param": "sources_per_case",
+      "min": 1,
+      "max": 2,
+      "unit": "papers",
+      "tested": true
+    },
+    {
+      "param": "paragraphs",
+      "min": 6,
+      "max": 4000,
+      "unit": "paragraphs",
+      "tested": true
+    },
+    {
+      "param": "paragraph_length",
+      "min": 40,
+      "max": 12000,
+      "unit": "characters",
+      "tested": true
+    },
+    {
+      "param": "pid_scheme",
+      "values": [
+        "provided",
+        "derived_sequential"
+      ],
+      "tested": true
+    }
+  ],
+  "failure_modes": [
+    {
+      "condition": "case.json points at missing or empty material files",
+      "symptom": "status=failed, empty graph, reason recorded in uncertainty; no invented nodes",
+      "evidence_artifact": "qc-json"
+    },
+    {
+      "condition": "publisher has no <p id> attributes",
+      "symptom": "ids assigned in document order and flagged pid_scheme=derived_sequential in metadata, manifest and qc",
+      "evidence_artifact": "qc-json"
+    },
+    {
+      "condition": "only the primary paper is readable",
+      "symptom": "single-source graph, status=partial, no fabricated secondary nodes",
+      "evidence_artifact": "result-json"
+    },
+    {
+      "condition": "lower-case tool name never defined and never cued",
+      "symptom": "mention missed; recall limit stated in README rather than filled from model memory",
+      "evidence_artifact": "result-json"
+    }
+  ],
+  "sensitivity": [
+    {
+      "param": "method_frequency_gate",
+      "range": "1..3 repeated mentions",
+      "outcome_metric": "method_nodes",
+      "outcome_range": "21..38"
+    },
+    {
+      "param": "claim_cap_per_paper",
+      "range": "3..12",
+      "outcome_metric": "claim_nodes",
+      "outcome_range": "4..12"
+    },
+    {
+      "param": "quote_window_limit",
+      "range": "160..320 characters",
+      "outcome_metric": "quote_failed",
+      "outcome_range": "0..0"
+    }
+  ]
+}
