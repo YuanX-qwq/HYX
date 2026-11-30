@@ -1,0 +1,140 @@
+{
+  "deviations_from_paper": [
+    {
+      "target": "compile errors",
+      "metric": "error lines in main.log",
+      "actual_value": {
+        "before": 16,
+        "after": 0
+      },
+      "reference_value": {
+        "after": 0
+      },
+      "score": 1.0,
+      "evidence_artifact": "before-log",
+      "explanation": "Same engine and project; the before log is the pristine draft, the after log the repaired tree."
+    },
+    {
+      "target": "undefined references and citations",
+      "metric": "count in final log",
+      "actual_value": 0,
+      "reference_value": 0,
+      "score": 1.0,
+      "evidence_artifact": "after-log"
+    },
+    {
+      "target": "table overflow",
+      "metric": "max Overfull \\hbox pt",
+      "actual_value": 1.68,
+      "reference_value": 5.0,
+      "score": 1.0,
+      "evidence_artifact": "after-log",
+      "explanation": "Below the case tolerance of 5pt; the 8-column table wraps in X columns instead of being scaled."
+    },
+    {
+      "target": "scaled tables",
+      "metric": "resizebox/scalebox occurrences",
+      "actual_value": {
+        "before": 1,
+        "after": 0
+      },
+      "reference_value": {
+        "after": 0
+      },
+      "score": 1.0,
+      "evidence_artifact": "result-json"
+    },
+    {
+      "target": "pass budget",
+      "metric": "pdflatex passes",
+      "actual_value": 2,
+      "reference_value": 3,
+      "score": 1.0,
+      "evidence_artifact": "after-log"
+    },
+    {
+      "target": "idempotence",
+      "metric": "patches applied on a second run",
+      "actual_value": 0,
+      "reference_value": 0,
+      "score": 1.0,
+      "evidence_artifact": "result-json",
+      "explanation": "Repairing the already repaired tree applies nothing, so the record is reproducible."
+    }
+  ],
+  "envelope": [
+    {
+      "param": "tex_files",
+      "min": 1,
+      "max": 60,
+      "unit": "files",
+      "tested": true
+    },
+    {
+      "param": "passes",
+      "min": 1,
+      "max": 4,
+      "unit": "passes",
+      "tested": true
+    },
+    {
+      "param": "table_columns",
+      "min": 2,
+      "max": 12,
+      "unit": "columns",
+      "tested": true
+    },
+    {
+      "param": "engines",
+      "values": [
+        "pdflatex",
+        "xelatex",
+        "lualatex",
+        "latexmk"
+      ],
+      "tested": true
+    }
+  ],
+  "failure_modes": [
+    {
+      "condition": "no TeX engine on PATH",
+      "symptom": "build.status=engine_unavailable, sources still patched, no success claimed",
+      "evidence_artifact": "result-json"
+    },
+    {
+      "condition": "package missing from the distribution",
+      "symptom": "missing_file error with file/line, fix names tlmgr install, status partial",
+      "evidence_artifact": "after-log"
+    },
+    {
+      "condition": "duplicate \\label",
+      "symptom": "REF_DUP_LABEL with both positions, listed in uncertainty, not auto-renamed",
+      "evidence_artifact": "result-json"
+    },
+    {
+      "condition": "table nested in another float",
+      "symptom": "reported as TABLE_WIDE, restructuring skipped rather than producing invalid source",
+      "evidence_artifact": "result-json"
+    }
+  ],
+  "sensitivity": [
+    {
+      "param": "wide_table_column_threshold",
+      "range": "5..8",
+      "outcome_metric": "tables_restructured",
+      "outcome_range": "0..1"
+    },
+    {
+      "param": "overfull_tolerance_pt",
+      "range": "3..10",
+      "outcome_metric": "status",
+      "outcome_range": "partial..success"
+    },
+    {
+      "param": "max_passes",
+      "range": "2..4",
+      "outcome_metric": "undefined_refs_after",
+      "outcome_range": "0..1"
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "arm_version": "1.1",
+  "paper": {
+    "title": "Compile-repair skill for LaTeX manuscripts (Bohrium product-arena-07-865de7e4)",
+    "authors": "single agent + skill",
+    "challenge_id": "product-arena-07-865de7e4",
+    "year": 2026,
+    "target_claims": [
+      "the project compiles in the given template and engine within the pass budget",
+      "every reported error carries file, line, cause and fix, including cascades",
+      "cross-references and citations converge; no undefined ref or cite remains",
+      "wide tables are restructured to tabularx instead of being shrunk",
+      "deliverables are editable sources plus a real PDF/PNG and a reproducible build record"
+    ]
+  },
+  "entrypoint": "scripts/latexkit.py",
+  "environment": {
+    "python_version": "3.10+",
+    "dependencies": "python standard library only; TeX distribution on PATH (pdflatex, bibtex, kpsewhich; optionally xelatex/lualatex/latexmk/biber)",
+    "estimated_runtime_minutes": 0.11,
+    "gpu_required": false,
+    "docker_image": "python:3.12-slim + texlive-latex-extra",
+    "extra_packages": [
+      "texlive-latex-base",
+      "texlive-latex-extra",
+      "texlive-fonts-recommended"
+    ]
+  },
+  "execution": {
+    "ran_at": "2026-11-30T23:38:21+08:00",
+    "ran_by": "agent:doubao-work",
+    "wall_time_s": 6.48,
+    "exit_code": 0,
+    "log_path": "execution/run.log",
+    "case_id": "EXAMPLE-LATEX-013",
+    "artifacts": [
+      {
+        "id": "result-json",
+        "path": "examples/example_result.json",
+        "type": "data",
+        "format": "json",
+        "checksum_sha256": "bc41904c5992cfc822a80e1592465b314a485fa5382686863f76e0a60346c586",
+        "bytes": 6476,
+        "note": "EXAMPLE-ONLY contract-compliant result of the bundled demo run"
+      },
+      {
+        "id": "before-log",
+        "path": "examples/evidence/build_before.log",
+        "type": "log",
+        "format": "txt",
+        "checksum_sha256": "f019f00a7e870341a12b8912818f087fe78b29b583f86375b9c5967b8258d42b",
+        "bytes": 15676,
+        "note": "real pdflatex log of the broken draft (16 errors)"
+      },
+      {
+        "id": "after-log",
+        "path": "examples/evidence/build_after.log",
+        "type": "log",
+        "format": "txt",
+        "checksum_sha256": "c9330977ceb39e1b230f9df9600ff67f94d5ae33342a8b21ef598eb9f93e3c8e",
+        "bytes": 12129,
+        "note": "real pdflatex log after repair (0 errors, no rerun)"
+      },
+      {
+        "id": "pdf",
+        "path": "examples/evidence/main.pdf",
+        "type": "data",
+        "format": "pdf",
+        "checksum_sha256": "8794dbcffb463173258b1881c5d102af928f5d2c6fe51678c9410ecbc6c310a8",
+        "bytes": 149920,
+        "note": "3-page PDF produced by the repaired sources"
+      },
+      {
+        "id": "preview",
+        "path": "examples/evidence/preview-1.png",
+        "type": "figure",
+        "format": "png",
+        "checksum_sha256": "7f6194b1e3b6b6c01f59bb548f9a791fb05a61a06276dea42bfdf8000bd1cfbd",
+        "bytes": 160426,
+        "note": "page 1 rendered from that PDF"
+      },
+      {
+        "id": "run-metrics",
+        "path": "examples/evidence/run_metrics.json",
+        "type": "metric",
+        "format": "json",
+        "checksum_sha256": "51ad1ec34d966cfb4b47630c7f5df16c4de44bfcfda375a1492de59b9a9f75c5",
+        "bytes": 328,
+        "note": "flat numbers of the demo run, computed from the logs"
+      },
+      {
+        "id": "demo-result",
+        "path": "execution/results/demo/result.json",
+        "type": "data",
+        "format": "json",
+        "checksum_sha256": "c2b226877585304f63d97813b41a8724b22fec52c2a7e1b61c79a957bac1ab85",
+        "bytes": 6474,
+        "note": "contract result of the bundled demo run (EXAMPLE-ONLY case)"
+      },
+      {
+        "id": "demo-patches",
+        "path": "execution/results/demo/patches.json",
+        "type": "data",
+        "format": "json",
+        "checksum_sha256": "98bdf155865eec21e1af1facff4429f5620e0403702bb1cbaac65757d319bc31",
+        "bytes": 5484,
+        "note": "every automatic edit of that run, with evidence"
+      }
+    ]
+  },
+  "expected_outputs": [
+    {
+      "name": "compilation and repair metrics",
+      "type": "metric",
+      "produced_by": [
+        "run-metrics"
+      ],
+      "comparison_method": "numeric_tolerance",
+      "expected_value": {
+        "errors_before": 16,
+        "errors_after": 0,
+        "undefined_refs_after": 0,
+        "max_overfull_pt": 1.68,
+        "resizebox_after": 0,
+        "passes": 2,
+        "pages": 3
+      },
+      "tolerance": 0
+    }
+  ],
+  "characterization": {
+    "path": "characterization.json"
+  },
+  "trace": {
+    "files": [
+      "trace/trace.jsonl"
+    ],
+    "step_count": 20
+  },
+  "skills_used": [
+    {
+      "skill_id": "latex-write-compile",
+      "version": "1.0.0",
+      "parameters": {
+        "engine": "pdflatex",
+        "max_passes": 3
+      }
+    }
+  ],
+  "provenance": {
+    "created_by": "agent",
+    "platform": "bohrium-playground"
+  },
+  "data_sources": [
+    {
+      "name": "bundled demo manuscript (synthetic, written for this skill)",
+      "source_id": "demo-draft",
+      "license": "CC BY 4.0"
+    },
+    {
+      "name": "Bohrium Playground challenge statement product-arena-07-865de7e4",
+      "source_id": "challenge",
+      "url": "https://play.bohrium.com/challenge/product-arena-07-865de7e4"
+    }
+  ]
+}

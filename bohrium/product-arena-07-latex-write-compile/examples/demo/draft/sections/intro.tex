@@ -1,0 +1,23 @@
+\section{Introduction}
+\label{sec:intro}
+
+Single-cell foundation models now consume expression profiles of tens of
+thousands of genes per cell, and the quadratic cost of dense attention dominates
+training time \citep{chen2023}. Sparse routing attention keeps a learned subset of
+key--value pairs per query, which should make the cost linear in sequence length.
+
+Existing work reports gains on short contexts but rarely audits whether the
+routing masks survive a change of atlas \citep{li2021,wang2024}. We therefore ask
+three questions: does routing preserve accuracy, does it reduce cost, and does it
+reproduce across atlases? Figure~\ref{fig:pipeline} summarises the pipeline; Section~\ref{sec:methods}
+gives the routing equations.
+
+\begin{figure}[tbp]
+  \centering
+  \fbox{\parbox{0.8\textwidth}{\centering Pipeline sketch (placeholder for the
+  real vector figure delivered with the source).}}
+  \caption{End-to-end pipeline: tokenisation, routing mask prediction, sparse
+  attention, and atlas-level evaluation.}
+  \label{fig:pipeline}
+\end{figure}
+

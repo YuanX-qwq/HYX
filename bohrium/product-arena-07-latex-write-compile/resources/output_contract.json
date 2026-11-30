@@ -1,0 +1,74 @@
+{
+  "_note": "EXAMPLE ONLY。演示本 Skill 产出的 result.json 结构；正式结果必须由 /input/case.json 真实运行得到。",
+  "case_id": "EXAMPLE-LATEX-013",
+  "task_id": "latex-writing-compilation",
+  "status": "success",
+  "results": {
+    "latex_sources": [
+      {"path": "main.tex", "role": "main", "lines": 30},
+      {"path": "sections/method.tex", "role": "section", "lines": 27},
+      {"path": "refs.bib", "role": "bibliography"}
+    ],
+    "build": {
+      "engine": "pdflatex",
+      "passes": "3",
+      "status": "success",
+      "logs": "Output written on main.pdf (3 pages, 149920 bytes).",
+      "errors": [
+        {"file": "sections/experiments.tex", "line": "13",
+         "cause": "environment tabularx comes from tabularx.sty, not loaded",
+         "fix": "\\usepackage{tabularx}"}
+      ],
+      "pages": 3,
+      "overfull": [],
+      "rounds": [{"pass": 1, "status": "partial", "errors": 2},
+                 {"pass": 2, "status": "partial", "errors": 0},
+                 {"pass": 3, "status": "success", "errors": 0}]
+    },
+    "artifacts": [
+      {"path": "output/main.pdf", "type": "pdf", "bytes": 149920},
+      {"path": "output/preview-1.png", "type": "png", "bytes": 160426},
+      {"path": "output/main.log", "type": "log"},
+      {"path": "output/project", "type": "source_tree"},
+      {"path": "output/patches.json", "type": "json"}
+    ],
+    "template_compliance": {
+      "required_fields": ["title", "author", "abstract", "keywords", "bibliography"],
+      "found": ["title", "author", "abstract", "keywords", "bibliography"],
+      "missing": [],
+      "layout_ok": true
+    },
+    "reproduction_notes": {
+      "distro": "pdfTeX 3.141592653-2.6-1.40.28 (TeX Live 2025)",
+      "package_versions": "geometry 2020/01/02 v5.9; graphicx 2024/12/31 v1.2e; amsmath 2025/07/09 v2.17z; booktabs 2020/01/12 v1.61803398; tabularx 2023/12/11 v2.12a",
+      "font_versions": "cmr10.pfb, cmmi10.pfb, cmex10.pfb, cmbx10.pfb",
+      "commands": "pdflatex -interaction=nonstopmode -file-line-error main.tex (x3)"
+    }
+  },
+  "sources": [
+    {"source_id": "compile-log", "locator": "main.log: Environment tabularx undefined",
+     "locator_type": "log_line",
+     "quote": "./sections/experiments.tex:13: Environment tabularx undefined.",
+     "note": "sections/experiments.tex:13 - tabularx is defined by tabularx.sty"},
+    {"source_id": "patch", "locator": "main.tex:",
+     "locator_type": "source_line",
+     "quote": "\\usepackage{tabularx}  % latexkit: tabularx.sty provides \\begin{tabularx} used at sections/experiments.tex:13",
+     "note": "package added with the evidence that required it"}
+  ],
+  "uncertainty": [
+    {"item": "REF_DUP_LABEL at sections/method.tex:23",
+     "reason": "duplicate \\label makes \\ref resolve to the last definition",
+     "action_required": "keep the label at sections/method.tex:16 and rename the other"}
+  ],
+  "changes": [
+    {"step": "scan", "action": "read project structure", "note": "main=main.tex, 6 files, 8 packages"},
+    {"step": "fix", "action": "add-pkg-amsmath", "file": "main.tex", "note": "operatorname needs amsmath"},
+    {"step": "table", "action": "tabularx-sections/experiments.tex-13", "file": "sections/experiments.tex", "note": "8 fixed columns overflow, X columns wrap"}
+  ],
+  "artifacts": [],
+  "metadata": {
+    "skill_name": "latex-write-compile",
+    "skill_version": "1.0.0",
+    "generated_at": "2026-11-30T00:00:00+00:00"
+  }
+}

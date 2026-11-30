@@ -1,0 +1,19 @@
+{
+  "_note": "示例案例（EXAMPLE ONLY）。演示输入形状；正式评测由平台在三份固定案例上运行。",
+  "case_id": "EXAMPLE-LATEX-013",
+  "task_id": "latex-writing-compilation",
+  "project_root": "draft",
+  "template": {
+    "name": "article",
+    "required_fields": ["title", "author", "abstract", "keywords", "bibliography"]
+  },
+  "constraints": {
+    "engine": "pdflatex",
+    "max_passes": 3,
+    "textwidth_pt": 453.0,
+    "overfull_tolerance_pt": 5.0,
+    "forbid": ["resizebox", "scalebox", "screenshot of a rendered page"],
+    "require": ["compile success", "no undefined refs", "three-line tables",
+                "reproduction notes filled"]
+  }
+}

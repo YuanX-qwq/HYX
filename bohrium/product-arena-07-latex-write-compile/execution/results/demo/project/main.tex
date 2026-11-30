@@ -1,0 +1,40 @@
+\documentclass[11pt]{article}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{graphicx}
+\usepackage{amssymb}
+\usepackage{url}
+\usepackage{natbib}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{tabularx}  % latexkit: tabularx.sty provides \begin{tabularx} used at sections/experiments.tex:13
+  % latexkit: booktabs.sty provides \toprule used at sections/experiments.tex:14
+  % latexkit: amsmath.sty provides \operatorname used at sections/method.tex:9
+
+
+\providecommand{\keywords}[1]{\par\noindent\textbf{Keywords:} #1\par}
+
+\title{Sparse Routing Attention for Long-Context Single-Cell Modelling}
+\author{A. Researcher \and B. Collaborator}
+\date{2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We study sparse routing attention over long single-cell expression sequences.
+On three public atlases the routing layer reduces attention cost by 41\% while
+matching dense baselines within 0.6 macro-F1, and we release the routing masks
+and training scripts for reproduction.
+\end{abstract}
+
+\keywords{single-cell; sparse attention; long context; reproducibility}
+
+\input{sections/intro}
+\input{sections/method}
+\input{sections/experiments}
+\input{sections/conclusion}
+
+\bibliographystyle{plainnat}
+\bibliography{refs}
+
+\end{document}

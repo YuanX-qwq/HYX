@@ -1,0 +1,3 @@
+# no third-party dependencies; the skill uses the Python standard library only
+# TeX distribution (TeX Live / MiKTeX) must be on PATH: pdflatex, bibtex, kpsewhich
+

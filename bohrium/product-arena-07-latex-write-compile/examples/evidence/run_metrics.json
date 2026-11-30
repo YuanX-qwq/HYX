@@ -1,0 +1,15 @@
+{
+  "case_id": "EXAMPLE-LATEX-013",
+  "errors_before": 16,
+  "errors_after": 0,
+  "undefined_refs_after": 0,
+  "max_overfull_pt": 1.68314,
+  "resizebox_before": 1,
+  "resizebox_after": 0,
+  "passes": 2,
+  "pages": 3,
+  "patches_applied": 6,
+  "selftest_checks": 22,
+  "selftest_passed": 22,
+  "wall_time_s": 6.48
+}

@@ -1,0 +1,86 @@
+{
+  "rounds": [
+    {
+      "pass": 2,
+      "status": "success",
+      "errors": [],
+      "overfull": [
+        {
+          "file": "unknown",
+          "pt": 1.68314,
+          "line": 24,
+          "end_line": 24,
+          "raw": "Overfull \\hbox (1.68314pt too wide) in paragraph at lines 24--24",
+          "cause": "content wider than \\textwidth; LaTeX prints it into the margin",
+          "fix": "wrap in tabularx X columns, add p{} widths, or rephrase"
+        },
+        {
+          "file": "unknown",
+          "pt": 1.68314,
+          "line": 24,
+          "end_line": 24,
+          "raw": "Overfull \\hbox (1.68314pt too wide) in paragraph at lines 24--24",
+          "cause": "content wider than \\textwidth; LaTeX prints it into the margin",
+          "fix": "wrap in tabularx X columns, add p{} widths, or rephrase"
+        }
+      ],
+      "parsed": {
+        "errors": [],
+        "overfull": [
+          {
+            "file": "unknown",
+            "pt": 1.68314,
+            "line": 24,
+            "end_line": 24,
+            "raw": "Overfull \\hbox (1.68314pt too wide) in paragraph at lines 24--24",
+            "cause": "content wider than \\textwidth; LaTeX prints it into the margin",
+            "fix": "wrap in tabularx X columns, add p{} widths, or rephrase"
+          },
+          {
+            "file": "unknown",
+            "pt": 1.68314,
+            "line": 24,
+            "end_line": 24,
+            "raw": "Overfull \\hbox (1.68314pt too wide) in paragraph at lines 24--24",
+            "cause": "content wider than \\textwidth; LaTeX prints it into the margin",
+            "fix": "wrap in tabularx X columns, add p{} widths, or rephrase"
+          }
+        ],
+        "warnings": [],
+        "unresolved_refs": [],
+        "unresolved_cites": [],
+        "multiply_defined": [],
+        "rerun": false,
+        "pages": 3,
+        "output_line": "Output written on main.pdf (3 pages, 149920 bytes).",
+        "pdf": "main.pdf",
+        "pdf_exists": true,
+        "pdf_bytes": 149920
+      }
+    }
+  ],
+  "final": {
+    "status": "success",
+    "passes": 2,
+    "pages": 3
+  },
+  "issues_after": [],
+  "template": {
+    "required_fields": [
+      "title",
+      "author",
+      "abstract",
+      "keywords",
+      "bibliography"
+    ],
+    "found": [
+      "title",
+      "author",
+      "abstract",
+      "keywords",
+      "bibliography"
+    ],
+    "missing": [],
+    "layout_ok": true
+  }
+}

@@ -1,0 +1,6 @@
+# latex-write-compile demo run  2026-11-30T15:37:54+00:00
+$ python3 scripts/latexkit.py run --case examples/demo/case.json --out execution/results/demo
+exit=0 status=success pages=3 passes=2
+Output written on main.pdf (3 pages, 149920 bytes).
+errors=0 overfull=0
+artifacts: output/main.pdf, output/preview-1.png, output/main.log, output/project, output/patches.json

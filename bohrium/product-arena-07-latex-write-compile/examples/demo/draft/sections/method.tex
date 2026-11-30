@@ -1,0 +1,28 @@
+\section{Method}
+\label{sec:method}
+
+Let $X \in \mathbb{R}^{n \times d}$ be an expression matrix with $n$ cells and
+$d$ genes. A router $r_\theta$ scores every query-key pair and keeps the top-$k$
+entries,
+\begin{align}
+  s_{ij} &= \frac{q_i^{\top} k_j}{\sqrt{d_k}}, \label{eq:score} \\
+  \mathcal{M}_i &= \operatorname{TopK}_{j}\left(s_{ij}, k\right), \label{eq:mask}
+\end{align}
+so that attention only touches the selected pairs. The training objective
+combines a masked reconstruction term with the routing sparsity penalty,
+\begin{equation}
+  \mathcal{L} = \sum_{i=1}^{n} \left( \ell_{\mathrm{rec}}(x_i, \hat{x}_i)
+  + \lambda \lVert \mathcal{M}_i \rVert_1 \right).
+  \label{eq:loss}
+\end{equation}
+We set $k = 64$ and $\lambda = 10^{-3}$ in every experiment.
+
+The same objective is reused for the ablation without routing,
+\begin{equation}
+  \mathcal{L}_{\mathrm{dense}} = \sum_{i=1}^{n} \ell_{\mathrm{rec}}(x_i, \hat{x}_i).
+  \label{eq:lossdense}
+\end{equation}
+Equation~\eqref{eq:mask} defines the mask, Equation~\eqref{eq:score}
+the score used to rank pairs, and Equation~\eqref{eq:lossdense} the ablation
+objective.
+

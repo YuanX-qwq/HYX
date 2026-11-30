@@ -1,0 +1,176 @@
+{
+  "static_proposals": [
+    {
+      "id": "add-pkg-amsmath",
+      "type": "insert",
+      "file": "main.tex",
+      "find": null,
+      "replace": null,
+      "snippet": "\\usepackage{amsmath}  % latexkit: amsmath.sty provides \\operatorname used at sections/method.tex:9",
+      "reason": "operatorname is provided by amsmath.sty, absent from the preamble",
+      "safe": true,
+      "evidence": "`\\operatorname` is used but package `amsmath` is not loaded",
+      "applied": true
+    },
+    {
+      "id": "add-pkg-booktabs",
+      "type": "insert",
+      "file": "main.tex",
+      "find": null,
+      "replace": null,
+      "snippet": "\\usepackage{booktabs}  % latexkit: booktabs.sty provides \\toprule used at sections/experiments.tex:14",
+      "reason": "toprule is provided by booktabs.sty, absent from the preamble",
+      "safe": true,
+      "evidence": "`\\toprule` is used but package `booktabs` is not loaded",
+      "applied": true
+    },
+    {
+      "id": "fix-ref-sec:methods",
+      "type": "replace",
+      "file": "sections/intro.tex",
+      "find": "\\ref{sec:methods}",
+      "replace": "\\ref{sec:method}",
+      "line_hint": 12,
+      "reason": "no \\label{sec:methods}; closest existing label is sec:method",
+      "safe": true,
+      "evidence": "sections/intro.tex:12",
+      "applied": true
+    },
+    {
+      "id": "float-placement-sections/experiments.tex-7",
+      "type": "replace",
+      "file": "sections/experiments.tex",
+      "find": "\\begin{table}[h]",
+      "replace": "\\begin{table}[tbp]",
+      "line_hint": 7,
+      "reason": "[h] can drop the float; [tbp] lets LaTeX place it",
+      "safe": true,
+      "evidence": "sections/experiments.tex:7",
+      "applied": true
+    },
+    {
+      "id": "float-placement-sections/experiments.tex-32",
+      "type": "replace",
+      "file": "sections/experiments.tex",
+      "find": "\\begin{figure}[h]",
+      "replace": "\\begin{figure}[tbp]",
+      "line_hint": 32,
+      "reason": "[h] can drop the float; [tbp] lets LaTeX place it",
+      "safe": true,
+      "evidence": "sections/experiments.tex:32",
+      "applied": true
+    }
+  ],
+  "table_proposals": [
+    {
+      "id": "tabularx-sections/experiments.tex-13",
+      "type": "table_to_tabularx",
+      "file": "sections/experiments.tex",
+      "line_hint": 13,
+      "old_spec": "llrrrrrl",
+      "new_spec": "XXrrrrXX",
+      "reason": "8 columns with fixed widths overflow \\textwidth; X columns wrap instead of scaling",
+      "safe": true,
+      "evidence": "sections/experiments.tex:13 \\begin{tabular}{llrrrrrl}",
+      "columns": 8,
+      "col_widths": [
+        7,
+        9,
+        5,
+        5,
+        4,
+        3,
+        4,
+        8
+      ],
+      "unwrapped": true,
+      "applied": true
+    }
+  ],
+  "applied": [
+    {
+      "id": "add-pkg-amsmath",
+      "type": "insert",
+      "file": "main.tex",
+      "find": null,
+      "replace": null,
+      "snippet": "\\usepackage{amsmath}  % latexkit: amsmath.sty provides \\operatorname used at sections/method.tex:9",
+      "reason": "operatorname is provided by amsmath.sty, absent from the preamble",
+      "safe": true,
+      "evidence": "`\\operatorname` is used but package `amsmath` is not loaded",
+      "applied": true
+    },
+    {
+      "id": "add-pkg-booktabs",
+      "type": "insert",
+      "file": "main.tex",
+      "find": null,
+      "replace": null,
+      "snippet": "\\usepackage{booktabs}  % latexkit: booktabs.sty provides \\toprule used at sections/experiments.tex:14",
+      "reason": "toprule is provided by booktabs.sty, absent from the preamble",
+      "safe": true,
+      "evidence": "`\\toprule` is used but package `booktabs` is not loaded",
+      "applied": true
+    },
+    {
+      "id": "fix-ref-sec:methods",
+      "type": "replace",
+      "file": "sections/intro.tex",
+      "find": "\\ref{sec:methods}",
+      "replace": "\\ref{sec:method}",
+      "line_hint": 12,
+      "reason": "no \\label{sec:methods}; closest existing label is sec:method",
+      "safe": true,
+      "evidence": "sections/intro.tex:12",
+      "applied": true
+    },
+    {
+      "id": "float-placement-sections/experiments.tex-7",
+      "type": "replace",
+      "file": "sections/experiments.tex",
+      "find": "\\begin{table}[h]",
+      "replace": "\\begin{table}[tbp]",
+      "line_hint": 7,
+      "reason": "[h] can drop the float; [tbp] lets LaTeX place it",
+      "safe": true,
+      "evidence": "sections/experiments.tex:7",
+      "applied": true
+    },
+    {
+      "id": "float-placement-sections/experiments.tex-32",
+      "type": "replace",
+      "file": "sections/experiments.tex",
+      "find": "\\begin{figure}[h]",
+      "replace": "\\begin{figure}[tbp]",
+      "line_hint": 32,
+      "reason": "[h] can drop the float; [tbp] lets LaTeX place it",
+      "safe": true,
+      "evidence": "sections/experiments.tex:32",
+      "applied": true
+    },
+    {
+      "id": "tabularx-sections/experiments.tex-13",
+      "type": "table_to_tabularx",
+      "file": "sections/experiments.tex",
+      "line_hint": 13,
+      "old_spec": "llrrrrrl",
+      "new_spec": "XXrrrrXX",
+      "reason": "8 columns with fixed widths overflow \\textwidth; X columns wrap instead of scaling",
+      "safe": true,
+      "evidence": "sections/experiments.tex:13 \\begin{tabular}{llrrrrrl}",
+      "columns": 8,
+      "col_widths": [
+        7,
+        9,
+        5,
+        5,
+        4,
+        3,
+        4,
+        8
+      ],
+      "unwrapped": true,
+      "applied": true
+    }
+  ]
+}
